@@ -1,0 +1,162 @@
+{
+  "fecha": "2026-11-29T13:41:46.783302+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "La participación electoral a las 14:00 horas alcanza el 45,7%, cifra récord y cinco puntos más que en 2023",
+      "section": "Politica",
+      "facts": [
+        "La participación a las 14:00 horas se sitúa en el 45,7% según la mayoría de medios (20minutos indica 45,75%)",
+        "Es la cifra de participación más alta registrada a esa hora",
+        "Supera en cinco puntos la participación registrada en 2023 a la misma hora"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+          "position": 50,
+          "focus": "Formato de directo electoral, destaca el dato de récord y la comparación con 2023"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La participación alcanza récord histórico en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023",
+          "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html",
+          "position": 50,
+          "focus": "Enfatiza que es el primer avance oficial y el carácter histórico del récord"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El dato de participación a las 14.00 horas alcanza el 45,7%, la más alta hasta ahora",
+          "link": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
+          "position": 50,
+          "focus": "Se centra en el dato puntual de las 14:00 sin énfasis adicional en la comparación histórica"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La participación en las elecciones se dispara hasta un récord histórico del 45,7% a las 14:00 horas, cinco puntos más que en 2023",
+          "link": "https://www.eldiario.es/politica/participacion-elecciones-generales-dispara-45-54-cinco-puntos-14-00-horas_1_13702104.html",
+          "position": 50,
+          "focus": "Usa un lenguaje más intenso ('se dispara') pero reporta los mismos datos"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Elecciones generales | Récord de participación a las 14.00: un 45,7%, cinco puntos más que en el 2023",
+          "link": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+          "position": 50,
+          "focus": "Formato de directo electoral, misma cifra y comparación con 2023"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Participación récord a las 14 horas: alcanza el 45,7%, la cifra más alta en unas elecciones de la Democracia a esta hora",
+          "link": "https://www.elespanol.com/espana/politica/20261129/participacion-record-horas-alcanza-cifra-alta-elecciones-democracia-hora/1003744476615_0.html",
+          "position": 50,
+          "focus": "Añade contexto histórico más amplio, comparando con toda la etapa democrática"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La participación a las 14.00 horas es del 45,75% y supera en más de cinco puntos la de 2023",
+          "link": "https://www.20minutos.es/nacional/elecciones-generales-29n-directo-ultima-hora-candidatos-participacion_7067135_6.html",
+          "position": 50,
+          "focus": "Ofrece una cifra ligeramente distinta (45,75%) pero mantiene la misma comparación con 2023"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Previas y análisis de las elecciones generales del 29 de noviembre",
+      "section": "Politica",
+      "facts": [
+        "Hay elecciones generales convocadas para el 29 de noviembre",
+        "Existen encuestas sobre posibles resultados",
+        "Se barajan distintos escenarios de pactos tras el recuento"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
+          "position": 50,
+          "focus": "Se centra en las probabilidades de cada mayoría según encuestas, sin entrar en detalles logísticos ni en pactos concretos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Guía de las elecciones del 29N: horarios, momentos clave y posibles pactos",
+          "link": "https://www.eldiario.es/politica/guia-elecciones-29n-horarios-momentos-clave-posibles-pactos_1_13694877.html",
+          "position": 50,
+          "focus": "Ofrece una guía práctica con horarios y momentos clave de la jornada electoral, mencionando posibles pactos de forma genérica"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Elecciones generales | Los cuatro escenarios posibles para el 29-N",
+          "link": "https://www.lavanguardia.com/politica/20261129/11692590/cuatro-escenarios-29-n.html",
+          "position": 50,
+          "focus": "Plantea cuatro escenarios posibles de resultado, centrado en las combinaciones de gobierno más que en datos de encuestas o logística"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Feijóo cierra campaña electoral pidiendo el voto y Sánchez llama a la movilización",
+      "section": "Politica",
+      "facts": [
+        "Feijóo cierra su segunda campaña electoral a La Moncloa",
+        "Feijóo afirma que 'la campaña ha sido nuestra y solo nuestra' (El Mundo)",
+        "Feijóo anima a votar 'sin miedo' (ABC)",
+        "Feijóo declara que 'nos jugamos el destino de España en la próxima década' (ABC)",
+        "Feijóo pide votar 'con memoria' y no con miedo (El Español)",
+        "Sánchez anima a movilizarse y participar (El Español)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Feijóo como protagonista único del cierre de campaña",
+        "polo_b": "cierre de campaña como contienda entre ambos candidatos",
+        "resumen": "El Mundo y ABC centran la pieza exclusivamente en el mensaje y balance de Feijóo, mientras El Español equilibra la narrativa incluyendo también la llamada a la movilización de Sánchez"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Feijóo cierra su segunda carrera a La Moncloa sin desinflarse y con \"muchos pequeños éxitos\": \"La campaña ha sido nuestra y solo nuestra\"",
+          "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b03b421efa0b6378b4577.html",
+          "position": 15,
+          "focus": "Destaca el balance personal de Feijóo sobre su propia campaña ('nuestra y solo nuestra'), omitiendo cualquier mención a Sánchez"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Feijóo anima a votar «sin miedo»: «Nos jugamos el destino de España en la próxima década»",
+          "link": "https://www.abc.es/espana/feijoo-anima-gente-votar-miedo-jugamos-destino-20261129105424-nt.html",
+          "position": 20,
+          "focus": "Se centra en el mensaje movilizador de Feijóo sobre el 'destino de España', sin mencionar a otros candidatos"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Feijóo pide a los españoles \"que no voten con miedo, sino con memoria\" y Sánchez anima \"a movilizarse y participar\"",
+          "link": "https://www.elespanol.com/espana/politica/20261129/feijoo-pide-espanoles-no-voten-miedo-memoria-sanchez-anima-movilizarse-participar/1003744476437_0.html",
+          "position": 75,
+          "focus": "Combina las declaraciones de ambos candidatos, dando voz tanto a Feijóo como a Sánchez en el cierre de campaña"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
