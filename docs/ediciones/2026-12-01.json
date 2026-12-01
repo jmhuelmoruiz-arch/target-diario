@@ -1,0 +1,573 @@
+{
+  "fecha": "2026-12-01T23:01:38.562889+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Feijóo pide un Gobierno estable y lealtad al Ejecutivo en funciones",
+      "section": "Politica",
+      "facts": [
+        "Feijóo defiende formar un Gobierno estable ante los suyos",
+        "Feijóo pide que el objetivo sea gobernar y no aguantar a toda costa (El País)",
+        "Feijóo promete un Gobierno estable que borre los años oscuros del sanchismo (El Mundo)",
+        "Feijóo pide lealtad al Gobierno en funciones (El Mundo, ABC, La Vanguardia)",
+        "Feijóo mira a Vox para pedir un gobierno estable (ABC)",
+        "Feijóo califica al Gobierno en funciones de derrotado y pide que actúe con responsabilidad (La Vanguardia)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "tono institucional/moderado hacia el Gobierno saliente",
+        "polo_b": "tono combativo/critico hacia el sanchismo",
+        "resumen": "Los medios varian en si enfatizan la peticion institucional de estabilidad o la carga critica de Feijóo contra el Gobierno de Sánchez"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-01/feijoo-defiende-ante-los-suyos-formar-un-gobierno-estable-cuyo-objetivo-sea-gobernar-y-no-aguantar-a-toda-costa.html",
+          "position": 35,
+          "focus": "Destaca el objetivo de gobernar frente a aguantar, con tono mas institucional; omite menciones explicitas al sanchismo o a Vox"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Feijóo promete un \"Gobierno estable\" que borre los \"años oscuros\" del 'sanchismo' y pide \"lealtad\" al Ejecutivo en funciones",
+          "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0ea62bfdddff2b5b8b458f.html",
+          "position": 75,
+          "focus": "Enfatiza la critica directa al sanchismo mediante la expresion 'años oscuros', ademas de la peticion de lealtad"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Feijóo pide «lealtad» al Gobierno en funciones y mira a Vox para pedir «un gobierno estable»",
+          "link": "https://www.abc.es/espana/feijoo-pide-lealtad-gobierno-funciones-mira-vox-20261201134040-nt.html",
+          "position": 50,
+          "focus": "Combina la peticion de lealtad con el foco en una posible alianza con Vox, sin cargar tanto el tono critico"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Feijóo: “Pido lealtad al gobierno en funciones derrotado, debe actuar con responsabilidad”",
+          "link": "https://www.lavanguardia.com/politica/20261201/11698089/feijoo-pide-lealtad-gobierno-funciones-psoe-apuesta-pasar-pagina-perder-memoria-ocurrido.html",
+          "position": 60,
+          "focus": "Usa la cita directa 'gobierno en funciones derrotado', lo que anade una carga valorativa fuerte aunque proviene de la propia declaracion"
+        }
+      ],
+      "rango": 40,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El PSOE ofrece a Francina Armengol presidir la gestora del partido",
+      "section": "Politica",
+      "facts": [
+        "El PSOE ofrece a Francina Armengol presidir la gestora del partido",
+        "La Vanguardia vincula la formación de la gestora a la dimisión de Pedro Sánchez",
+        "El Mundo señala que la gestora pilotará la sucesión de Sánchez",
+        "eldiario.es atribuye la oferta a varias federaciones del PSOE, no a la dirección central",
+        "El Pais y La Vanguardia atribuyen la oferta a Ferraz, la sede central del partido"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "decisión centralizada desde Ferraz",
+        "polo_b": "decisión impulsada por las federaciones territoriales",
+        "resumen": "Los medios difieren en qué actor protagoniza la oferta: la dirección central del partido (Ferraz) o las federaciones territoriales que la integran."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Jornada política del 1 de diciembre de 2026 | Ferraz ofrece presidir la gestora del PSOE a Francina Armengol",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-01/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+          "position": 15,
+          "focus": "Atribuye la iniciativa a Ferraz, enmarcándola como jornada política general; omite mención a federaciones"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El PSOE ofrece a Francina Armengol presidir la gestora que pilotará la sucesión de Sánchez",
+          "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f3cf1fc6c83790f8b457b.html",
+          "position": 50,
+          "focus": "Usa 'El PSOE' de forma genérica y añade que la gestora gestionará la sucesión de Sánchez, sin precisar el actor concreto"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El PSOE ofrece a Francina Armengol presidir la nueva gestora del partido",
+          "link": "https://www.abc.es/espana/psoe-ofrece-francina-armengol-presidir-nueva-gestoria-20261201224151-nt.html",
+          "position": 50,
+          "focus": "Igual que El Mundo, habla de 'El PSOE' sin especificar si es Ferraz o las federaciones"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Varias federaciones del PSOE ofrecen a Francina Armengol presidir la gestora",
+          "link": "https://www.eldiario.es/politica/torro-ofrece-presidir-gestora-psoe-francina-armengol-rechaza_1_13709705.html",
+          "position": 85,
+          "focus": "Destaca que son 'varias federaciones' las que ofrecen el cargo, desplazando el protagonismo desde la dirección central"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Ferraz ofrece a Francina Armengol presidir la gestora del PSOE tras la dimisión de Pedro Sánchez",
+          "link": "https://www.lavanguardia.com/politica/20261201/11698458/ferraz-ofrece-armengol-presidir-gestora-psoe-dimision-sanchez.html",
+          "position": 15,
+          "focus": "Atribuye la oferta a Ferraz y añade explícitamente el contexto de la dimisión de Sánchez"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "Muere el actor británico Michael Caine a los 93 años",
+      "section": "Cultura",
+      "facts": [
+        "Michael Caine ha muerto a los 93 años",
+        "Era un actor británico",
+        "El Espanol señala que ganó dos premios Oscar",
+        "ABC destaca que conquistó Hollywood con su elegancia y su acento de barrio obrero"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Muere el legendario actor inglés Michael Caine a los 93 años",
+          "link": "https://elpais.com/cultura/cine/2026-12-01/muere-el-legendario-actor-michael-caine-a-los-93-anos.html",
+          "position": 50,
+          "focus": "Anuncia la muerte y lo califica de legendario, sin más detalles"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Muere a los 93 años el actor británico Michael Caine, eterno caballero del cine",
+          "link": "https://www.elmundo.es/cultura/cine/2026/12/01/6b0f0095fdddffcb2b8b45a0.html",
+          "position": 50,
+          "focus": "Destaca su nacionalidad y lo describe como 'eterno caballero del cine'"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Muere Michael Caine, el actor que conquistó Hollywood con su elegancia aristocrática y su acento de barrio obrero",
+          "link": "https://www.abc.es/play/cine/noticias/muere-actor-britanico-michael-caine-anos-20261201180906-nt.html",
+          "position": 50,
+          "focus": "Resalta el contraste entre su elegancia aristocrática y su origen de barrio obrero"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Muere el actor Michael Caine a los 93 años",
+          "link": "https://www.eldiario.es/cultura/cine/muere-actor-michael-caine-93-anos_1_13709094.html",
+          "position": 50,
+          "focus": "Informa de forma escueta la muerte y la edad"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Muere Michael Caine, un gigante de la interpretación",
+          "link": "https://www.lavanguardia.com/cultura/20261201/11698337/muere-michael-caine-gigante-interpretacion.html",
+          "position": 50,
+          "focus": "Lo califica como 'un gigante de la interpretación'"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Muere a los 93 años el actor británico Michael Caine, leyenda del cine y ganador de dos Oscar",
+          "link": "https://www.elespanol.com/el-cultural/cine/20261201/muere-actor-michael-caine-anos/1003744479774_0.html",
+          "position": 50,
+          "focus": "Añade el dato de que ganó dos premios Oscar"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Muere Michael Caine a los 93 años, la leyenda del cine británico que nos regaló toda una vida de grandes películas",
+          "link": "https://www.20minutos.es/cinemania/noticias/michael-caine-muere-leyenda-cine-britanico_5703450_0.html",
+          "position": 50,
+          "focus": "Enfatiza su legado de grandes películas a lo largo de su vida"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Voro, restaurante balear, logra su tercera estrella Michelin en la gala 2027",
+      "section": "Cultura",
+      "facts": [
+        "El restaurante Voro obtiene la tercera estrella Michelin en la gala 2027",
+        "Es el único restaurante de España que logra el tres estrellas en esta edición",
+        "Emi, Vandelvira y Villa Retiro logran dos estrellas (El Mundo)",
+        "Cataluña suma cinco estrellas nuevas en esta edición (La Vanguardia)",
+        "La guía reparte en total 33 estrellas, tres de ellas dobles (El Espanol)",
+        "Voro combina recetario andaluz con despensa balear (ABC)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El restaurante Voro, el nuevo tres estrellas Michelin de España",
+          "link": "https://elpais.com/gastronomia/2026-12-01/el-restaurante-voro-el-nuevo-tres-estrellas-michelin-de-espana.html",
+          "position": 50,
+          "focus": "Anuncia el nuevo tres estrellas sin más contexto regional"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Gala Michelin 2027: Voro, nuevo tres estrellas Michelin; Emi, Vandelvira y Villa Retiro logran dos",
+          "link": "https://www.elmundo.es/metropoli/gastronomia/2026/12/01/6b0ee72afc6c83e3738b45a9.html",
+          "position": 50,
+          "focus": "Incluye también los restaurantes que logran dos estrellas en la misma gala"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Así se come en Voro, un restaurante con recetario andaluz y despensa balear",
+          "link": "https://www.abc.es/gastronomia/come-cuesta-voro-nuevo-tres-estrellas-michelin-20261201214245-nt.html",
+          "position": 50,
+          "focus": "Se centra en la propuesta gastronómica concreta de Voro"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Catalunya suma cinco estrellas Michelin y el mallorquín Voro logra la tercera",
+          "link": "https://www.lavanguardia.com/comer/al-dia/20261201/11698390/catalunya-suma-cinco-estrellas-michelin-mallorquin-voro-logra-tercera.html",
+          "position": 50,
+          "focus": "Enmarca la noticia desde el balance regional de Cataluña"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Voro, el nuevo 3 estrellas Michelin de España: la guía reparte 33 estrellas, tres de ellas dobles",
+          "link": "https://www.elespanol.com/viajes/cocinillas-gastro/actualidad-gastronomica/20261201/voro-nuevo-estrellas-michelin-espana-guia-reparte-dobles/1003744476298_0.html",
+          "position": 50,
+          "focus": "Aporta el dato global de estrellas repartidas en la guía"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Voro, el único nuevo restaurante de España triestrellado por la Guía Michelin 2027",
+          "link": "https://www.20minutos.es/gastronomia/sigue-directo-gala-guia-michelin-2027-entrega-las-nuevas-estrellas-los-mejores-restaurantes-espana_7068029_0.html",
+          "position": 50,
+          "focus": "Subraya que es el único nuevo triestrellado del país"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Naufragio de un cayuco con migrantes rumbo a Canarias deja numerosos muertos, con balances que varían según la hora de cierre",
+      "section": "Sociedad",
+      "facts": [
+        "Un cayuco que viajaba de Senegal a Canarias naufragó en aguas cercanas a Mauritania",
+        "El Pais cifra en al menos 118 los fallecidos",
+        "ABC cifra el balance en mas de 220 muertos",
+        "La Vanguardia habla de al menos cien migrantes muertos",
+        "El Espanol cifra en mas de 150 los muertos y senala decenas de desaparecidos",
+        "20minutos habla de mas de un centenar de muertos",
+        "eldiario.es informa de la llegada de mas de 350 personas a Canarias en varios cayucos, con 16 menores a bordo, sin relacionarlo directamente con el naufragio"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Mueren al menos 118 inmigrantes en un cayuco que navegaba de Senegal a Canarias",
+          "link": "https://elpais.com/espana/2026-12-01/mueren-al-menos-un-centenar-personas-en-un-cayuco-que-navegaba-de-senegal-a-canarias.html",
+          "position": 50,
+          "focus": "Da una cifra concreta y relativamente baja (118), probablemente un balance mas temprano o mas verificado"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El vuelco de un cayuco con destino Canarias en aguas de Mauritania podría dejar un balance de más de 220 muertos",
+          "link": "https://www.abc.es/espana/canarias/100-muertos-aguas-mauritania-naufragar-cayuco-iba-20261201171055-nt.html",
+          "position": 50,
+          "focus": "Ofrece la cifra mas alta (220+), posiblemente la actualizacion mas reciente del balance"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Más de 350 personas llegan a Canarias en las últimas horas en varios cayucos con 16 menores a bordo",
+          "link": "https://www.eldiario.es/canariasahora/migraciones/350-personas-llegan-canarias-ultimas-horas-cayucos-16-menores-bordo_1_13709595.html",
+          "position": 50,
+          "focus": "Se centra en llegadas recientes a Canarias, no en el naufragio, aportando un angulo distinto del mismo fenomeno migratorio"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Al menos cien migrantes muertos tras naufragar un cayuco que se dirigía a Canarias",
+          "link": "https://www.lavanguardia.com/politica/20261201/11698278/cien-migrantes-muertos-naufragar-cayuco-dirigia-canarias.html",
+          "position": 50,
+          "focus": "Usa una cifra redonda y conservadora ('al menos cien'), sin precision adicional"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Más de 150 muertos y decenas de desaparecidos al naufragar en Mauritania un barco que iba a Canarias desde Senegal",
+          "link": "https://www.elespanol.com/reportajes/20261201/muertos-decenas-desaparecidos-naufragar-mauritania-barco-iba-canarias-senegal/1003744479664_0.html",
+          "position": 50,
+          "focus": "Da una cifra intermedia-alta (150+) y menciona desaparecidos, sugiriendo un balance aun no cerrado"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Más de un centenar de muertos al naufragar frente a Mauritania un cayuco que se dirigía a España",
+          "link": "https://www.20minutos.es/internacional/menos-50-muertos-naufragar-frente-mauritania-un-cayuco-con-300-migrantes-que-se-dirigia-espana_7068311_0.html",
+          "position": 50,
+          "focus": "Usa una formulacion similar a La Vanguardia ('mas de un centenar'), cifra conservadora"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Detenido un hombre en Vigo tras hallar muerta a su expareja, una mujer de 61 años, en su domicilio",
+      "section": "Sociedad",
+      "facts": [
+        "Un hombre ha sido detenido en Vigo",
+        "La víctima es su expareja, una mujer de 61 años",
+        "El cadáver fue hallado en el domicilio de la víctima",
+        "Según El País, el cuerpo estaba oculto en un canapé"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "afirmación directa de asesinato",
+        "polo_b": "cautela/presunción sobre la causa y autoría",
+        "resumen": "Los medios difieren en si dan por hecho que se trata de un asesinato o mantienen la cautela propia de una investigación en curso."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Detenido un hombre en Vigo por la muerte de su expareja, cuyo cadáver estaba oculto en un canapé",
+          "link": "https://elpais.com/sociedad/2026-12-01/detenido-un-hombre-tras-supuestamente-matar-el-domingo-en-vigo-a-su-expareja.html",
+          "position": 35,
+          "focus": "Detalla el hallazgo del cadáver oculto en un canapé, dato morboso, pero no afirma explícitamente 'asesinato', habla de 'muerte'"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Detenido un hombre tras presuntamente matar a su expareja en Vigo",
+          "link": "https://www.abc.es/espana/galicia/detenido-hombre-tras-presuntamente-matar-expareja-vigo-20261201175356-nt.html",
+          "position": 85,
+          "focus": "Usa explícitamente 'presuntamente' al describir la acción, marcando cautela jurídica sobre la autoría"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Asesinada en Vigo una mujer de 61 años",
+          "link": "https://www.eldiario.es/galicia/asesinada-vigo-mujer-61-anos_1_13708957.html",
+          "position": 10,
+          "focus": "Titula directamente 'Asesinada', dando por hecho la causa violenta sin mencionar la detención ni presunción alguna"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Hallan muerta a una mujer de 61 años en su casa de Vigo y detienen a su expareja",
+          "link": "https://www.elespanol.com/treintayseis/vigo/20261201/detenido-vigo-hombre-presunto-homicidio-expareja-anos-navia/1003744479715_0.html",
+          "position": 75,
+          "focus": "Opta por 'hallan muerta' sin vincular explícitamente la causa de muerte a un crimen, solo señala la detención de la expareja"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Detenido un hombre en Vigo por el asesinato de su expareja, que fue hallada sin vida en su domicilio",
+          "link": "https://www.20minutos.es/galicia/detenido-un-hombre-vigo-por-muerte-su-expareja-que-fue-hallada-sin-vida-su-domicilio_7068320_0.html",
+          "position": 15,
+          "focus": "Afirma directamente 'asesinato' como hecho, combinándolo con la detención y el hallazgo del cuerpo"
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Eisenkot alcanza un acuerdo de coalición con Bennett y Lapid para formar gobierno en Israel y reemplazar a Netanyahu",
+      "section": "Internacional",
+      "facts": [
+        "Gadi Eisenkot, ex jefe del ejército israelí, anuncia un acuerdo de coalición",
+        "El acuerdo involucra a Naftali Bennett (exprimer ministro) y, según El Mundo, también a Yair Lapid",
+        "El objetivo declarado es formar gobierno y sustituir a Netanyahu"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
+          "link": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+          "position": 50,
+          "focus": "Destaca el acuerdo como clave para sacar a Netanyahu, sin mencionar a los socios de coalición"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El ex jefe del ejército Gadi Eisenkot, cada vez más cerca de formar un Gobierno en Israel tras pactar con Bennett y  Lapid",
+          "link": "https://www.elmundo.es/internacional/2026/12/01/6b0ec01afdddff16418b4597.html",
+          "position": 50,
+          "focus": "Detalla a ambos socios del pacto, Bennett y Lapid, y describe el avance como progresivo"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Eisenkot anuncia un acuerdo de coalición y allana su camino para sustituir a Netanyahu",
+          "link": "https://www.lavanguardia.com/internacional/20261201/11698215/eisenkot-anuncia-acuerdo-coalicion-allana-camino-sustituir-netanyahu.html",
+          "position": 50,
+          "focus": "Enfatiza que el acuerdo allana el camino para sustituir a Netanyahu, sin citar nombres de aliados"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Gadi Eisenkot logra un acuerdo de coalición con el exprimer ministro Bénet para formar gobierno y echar a Netanyahu",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261201/gadi-eisenkot-logra-acuerdo-coalicion-exprimer-ministro-benet-formar-gobierno-echar-netanyahu/1003744479357_0.html",
+          "position": 50,
+          "focus": "Menciona explícitamente a Bennett como socio del pacto y el objetivo de echar a Netanyahu"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Jensen Huang declara ante el Congreso de EEUU que no creía que Alice Huang fuera una espía ni le dio información confidencial",
+      "section": "Politica",
+      "facts": [
+        "Jensen Huang testificó ante el Congreso de Estados Unidos",
+        "Huang declaró que nunca pensó que Alice Huang fuera una espía o agente de inteligencia china",
+        "Huang afirmó que no le proporcionó información confidencial o sensible",
+        "ABC y La Vanguardia identifican a Alice Huang como su amante"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Jensen Huang declara al Congreso que nunca consideró que Alice Huang fuera “una espía”",
+          "link": "https://elpais.com/us/2026-12-01/jensen-huang-llega-al-congreso-entre-criticas-democratas-por-su-ausencia-frente-al-comite-de-inteligencia.html",
+          "position": 50,
+          "focus": "Cita la declaración de Huang centrada en la negación de espionaje, sin mencionar la naturaleza de la relación"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Jensen Huang ante el Congreso de EEUU: \"Nunca pensé que Alice Huang fuera un agente de los servicios de inteligencia chinos ni una espía ni le proporcioné información confidencial\"",
+          "link": "https://www.elmundo.es/economia/empresas/2026/12/01/6b0eda4ee9cf4a9a218b45c4.html",
+          "position": 50,
+          "focus": "Reproduce la cita textual completa de Huang incluyendo la negación de filtración de información confidencial"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Jensen Huang afirma que no creía que su amante fuera una espía china y que no le dio información «sensible»",
+          "link": "https://www.abc.es/internacional/jenseng-huang-afirma-creia-alice-huang-espia-20261201152459-nt.html",
+          "position": 50,
+          "focus": "Identifica a Alice Huang como 'amante' y recoge la negación de que fuera espía o que recibiera información sensible"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Huang niega que su amante china fuera una espía y que desvelara datos “sensibles”",
+          "link": "https://www.lavanguardia.com/economia/20261201/11698219/huang-niega-congreso-amante-china-fuera-espia-desvelara-datos-sensibles.html",
+          "position": 50,
+          "focus": "Similar a ABC, usa el término 'amante' y resume la negación de espionaje y filtración de datos sensibles"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Jensen Huang declara en el Congreso de EEUU que ni filtró información confidencial ni tuvo sospechas de Alice Huang",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261201/jensen-huang-declara-congreso-eeuu-filtro-informacion-confidencial-sospechas-alice/1003744479532_0.html",
+          "position": 50,
+          "focus": "Enfatiza la declaración ante el Congreso sin mencionar la relación personal, centrándose en los dos puntos: filtración y sospechas"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Exdelegado del Gobierno en Ceuta declara ante la jueza sobre la crisis migratoria de 2021",
+      "section": "Politica",
+      "facts": [
+        "El exdelegado del Gobierno en Ceuta declaró ante la jueza que investiga la crisis migratoria de 2021.",
+        "Según El Mundo, el exdelegado citó que Interior le dijo que para su comparecencia era importante reconocer la colaboración de Marruecos.",
+        "Según ABC, Interior le pidió elogiar a Marruecos antes de la llegada masiva de migrantes.",
+        "Según El Español, Interior le ordenó ensalzar la colaboración de Marruecos el día previo a la llegada masiva.",
+        "Según eldiario.es, el exdelegado declaró que no recuerda haber recibido un aviso del CNI sobre la llegada masiva de migrantes a Ceuta."
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "presión política de Interior sobre el relato",
+        "polo_b": "fallo o laguna en la cadena de aviso de inteligencia",
+        "resumen": "Tres medios centran la noticia en la presión de Interior para elogiar a Marruecos, mientras eldiario.es pone el foco en que el exdelegado no recuerda el aviso del CNI sobre la crisis migratoria."
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "El ex delegado del Gobierno en Ceuta declara a la juez que Interior le impuso defender a Rabat: \"Para tu comparecencia es importante reconocer la colaboración de Marruecos\"",
+          "link": "https://www.elmundo.es/espana/2026/12/01/6b0ec270e85ecede768b45ae.html",
+          "position": 10,
+          "focus": "Cita textual que muestra la instrucción de Interior como una imposición directa sobre el relato político."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El exdelegado del Gobierno en Ceuta declara que Interior le pidió elogiar a Marruecos antes de la invasión",
+          "link": "https://www.abc.es/espana/exdelegado-gobierno-ceuta-declara-interior-pidio-elogiar-20261201135426-nt.html",
+          "position": 20,
+          "focus": "Describe la petición de Interior de elogiar a Marruecos, con un verbo más suave que 'imponer'."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El exdelegado del Gobierno declara que no recuerda recibir el aviso del CNI sobre la llegada masiva de migrantes a Ceuta",
+          "link": "https://www.eldiario.es/politica/exdelegado-gobierno-declara-no-recuerda-recibir-aviso-cni-llegada-masiva-migrantes-ceuta_1_13707751.html",
+          "position": 90,
+          "focus": "Destaca la falta de memoria del exdelegado sobre el aviso de inteligencia, apuntando a un posible fallo de seguridad."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El exdelegado de Ceuta revela que Interior le ordenó ensalzar \"la colaboración de Marruecos\" el día previo a la invasión",
+          "link": "https://www.elespanol.com/espana/tribunales/20261201/exdelegado-gobierno-ceuta-declara-interior-ordeno-ensalzar-colaboracion-marruecos-invasion/1003744479269_0.html",
+          "position": 15,
+          "focus": "Resalta que Interior 'ordenó' ensalzar la colaboración marroquí justo antes de la crisis, con tono de revelación."
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Pais",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Sira Rego deja su cargo en la dirección de IU en medio de una crisis interna en el partido",
+      "section": "Politica",
+      "facts": [
+        "Sira Rego dejó su cargo en la dirección de IU",
+        "El País y La Vanguardia señalan que la salida visibiliza/amplifica una crisis interna en el partido",
+        "eldiario.es vincula la salida a un batacazo electoral y afirma que Rego pidió responsabilidades a la dirección de Maíllo",
+        "La Vanguardia vincula la salida a un desplome electoral"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Sira Rego dimite de su cargo en la dirección de IU y visibiliza la crisis interna",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-01/sira-rego-dimite-de-su-cargo-en-la-direccion-de-iu-y-visibiliza-la-crisis-interna.html",
+          "position": 50,
+          "focus": "Centra el titular en la dimisión y en que esta hace visible la crisis interna, sin mencionar causas electorales ni responsables concretos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Sira Rego deja la ejecutiva de IU tras el batacazo electoral y pide a la dirección de Maíllo \"responsabilidades\"",
+          "link": "https://www.eldiario.es/politica/sira-rego-deja-ejecutiva-iu-batacazo-electoral-pide-responsabilidades-direccion-maillo_1_13708246.html",
+          "position": 50,
+          "focus": "Añade el detalle de que la salida se produce tras un mal resultado electoral y que Rego exige responsabilidades a la dirección de Maíllo, aportando un dato no presente en los otros titulares"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Sira Rego deja su cargo en la dirección de IU y amplifica la crisis interna tras el desplome electoral",
+          "link": "https://www.lavanguardia.com/politica/20261201/11698160/sira-rego-dimite-direccion-iu-amplifica-crisis-interna-desplome-electoral.html",
+          "position": 50,
+          "focus": "Enfatiza que la dimisión amplifica la crisis interna y la sitúa tras un desplome electoral, sin citar a un responsable concreto"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "El Mundo"
+      ]
+    }
+  ]
+}
