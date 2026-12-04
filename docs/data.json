@@ -1,315 +1,148 @@
 {
-  "fecha": "2026-12-03T04:12:03.150616+00:00",
+  "fecha": "2026-12-04T05:30:36.191043+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "La UCO presenta un informe con indicios contra Sánchez por el 'caso Leire' y el presidente niega los hechos",
+      "neutral_headline": "PP y Vox inician negociaciones para un acuerdo de gobierno",
       "section": "Politica",
       "facts": [
-        "La UCO (Guardia Civil) elaboró un informe con indicios contra Sánchez y pidió al juez que se le investigue por liderar una 'organización criminal'",
-        "El Mundo cifra en 22 los indicios recopilados por la UCO",
-        "El Espanol detalla que el informe tiene 154 folios y documenta 22 episodios",
-        "Sánchez niega haber participado en la trama del 'caso Leire'",
-        "Sánchez afirma que nunca se reunió con Leire Díez",
-        "Sánchez califica de 'falsas' las conclusiones de la UCO",
-        "ABC informa de que Cerdán eliminó mensajes con Sánchez una semana antes del informe de la UCO"
+        "PP y Vox mantienen negociaciones para un pacto",
+        "El Mundo indica que se negociarán hasta cinco presupuestos como parte de un pacto de legislatura",
+        "ABC indica que el objetivo es tener un acuerdo avanzado en 20 días",
+        "La Vanguardia recoge declaraciones de Feijóo y Abascal sobre dar a España un gobierno estable lo antes posible",
+        "El Pais describe las negociaciones como realizadas a puerta cerrada y a toda velocidad"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "centra la defensa y negación de Sánchez",
-        "polo_b": "centra la acusación y pruebas de la UCO",
-        "resumen": "Los medios difieren en si colocan en primer plano la versión defensiva de Sánchez o el peso incriminatorio del informe de la UCO"
+        "polo_a": "crítica a opacidad y premura",
+        "polo_b": "normalidad institucional y estabilidad",
+        "resumen": "El Pais enmarca el pacto como una maniobra apresurada y secreta para evitar fisuras, mientras que La Vanguardia recoge el discurso oficial de estabilidad; El Mundo y ABC se mantienen en un registro más descriptivo de los plazos y contenidos del acuerdo."
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Sánchez niega su participación en la trama del ‘caso Leire’ y lamenta haber sufrido “una investigación policial sin garantía ni control”",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/sanchez-niega-su-participacion-en-la-trama-del-caso-leire-y-lamenta-haber-sufrido-una-investigacion-policial-sin-garantia-ni-control.html",
+          "headline": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
           "position": 15,
-          "focus": "Prioriza la negación de Sánchez y su queja sobre la falta de garantías de la investigación, minimizando el contenido del informe"
+          "focus": "Destaca el carácter secreto y la velocidad del proceso, sugiriendo urgencia por evitar conflictos internos; omite detalles concretos del contenido del pacto."
         },
         {
           "outlet": "El Mundo",
-          "headline": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
-          "link": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
-          "position": 85,
-          "focus": "Centra la magnitud de la acusación de la UCO, destacando el número de indicios y la gravedad del cargo de 'organización criminal'"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Cerdán eliminó mensajes con Sánchez una semana antes del informe de la UCO que le llevó a prisión",
-          "link": "https://www.abc.es/espana/cerdan-elimino-mensajes-sanchez-semana-informe-uco-20261203014010-nt.html",
-          "position": 70,
-          "focus": "Introduce un ángulo de ocultación de pruebas (eliminación de mensajes), sugiriendo mala fe sin centrarse en la negación de Sánchez"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Sánchez recalca que \"nunca\" se reunió con Leire Díez ante el informe de la UCO que apunta contra él: \"Estoy muy tranquilo\"",
-          "link": "https://www.eldiario.es/politica/sanchez-recalca-reunio-leire-diez-informe-uco-apunta-tranquilo_1_13712255.html",
-          "position": 20,
-          "focus": "Da voz directa a la negación de Sánchez y a su tranquilidad, situando la defensa como eje central"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "La UCO da el pistoletazo de salida para llevar a Sánchez ante los tribunales",
-          "link": "https://www.lavanguardia.com/politica/20261203/11699360/uco-da-pistoletazo-salida-llevar-sanchez-tribunales.html",
-          "position": 60,
-          "focus": "Enfatiza el avance del proceso judicial como consecuencia natural del informe de la UCO, sin cuestionar su solidez"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La Guardia Civil documenta en 154 folios 22 episodios que indican que Sánchez dirigió una \"organización criminal\"",
-          "link": "https://www.elespanol.com/espana/20261203/guardia-civil-documenta-folios-episodios-indican-sanchez-dirigio-organizacion-criminal/1003744481071_0.html",
-          "position": 85,
-          "focus": "Detalla minuciosamente el contenido acusatorio del informe (154 folios, 22 episodios) reforzando la narrativa incriminatoria"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Sánchez lo niega todo: califica de \"falsas\" las conclusiones de la UCO y dice que no conocía los planes de las cloacas del PSOE",
-          "link": "https://www.20minutos.es/nacional/sanchez-califica-absolutamente-falsas-las-conclusiones-uco-niega-haber-conocido-los-planes-las-cloacas_7068924_0.html",
-          "position": 40,
-          "focus": "Combina la negación de Sánchez con la mención de 'cloacas del PSOE', lo que introduce un matiz negativo hacia el partido"
-        }
-      ],
-      "rango": 70,
-      "discrepancia": "alta",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "La Fiscalía pide la imputación de la secretaria de Estado de Seguridad por la entrada masiva de migrantes en Ceuta",
-      "section": "Politica",
-      "facts": [
-        "La Fiscalía ha pedido la imputación de la secretaria de Estado de Seguridad",
-        "La secretaria de Estado de Seguridad es considerada la 'número dos' de Marlaska",
-        "La petición se relaciona con la gestión de la entrada masiva de migrantes en Ceuta"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
-          "link": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
-          "position": 50,
-          "focus": "Identifica a la funcionaria por su cargo relacional ('número dos' de Marlaska) y enmarca el hecho como gestión de la crisis migratoria"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "La Fiscalía pide la imputación de la secretaria de Estado de Seguridad por la entrada masiva de migrantes en Ceuta",
-          "link": "https://www.eldiario.es/politica/fiscalia-pide-imputacion-secretaria-seguridad-entrada-masiva-migrantes-ceuta_1_13711552.html",
-          "position": 50,
-          "focus": "Identifica a la funcionaria por su cargo oficial (secretaria de Estado de Seguridad) y describe el hecho como entrada masiva de migrantes"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "La Fiscalía pide imputar a la 'número dos' de Marlaska por la gestión de la entrada masiva de migrantes a Ceuta",
-          "link": "https://www.20minutos.es/nacional/fiscalia-pide-imputar-numero-dos-marlaska-por-gestion-entrada-masiva-inmigrantes-ceuta_7068755_0.html",
-          "position": 50,
-          "focus": "Igual que El País, usa 'número dos' de Marlaska y menciona gestión de la entrada masiva de migrantes"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
-        "El Espanol",
-        "El Mundo",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Armengol presidirá la gestora del PSOE que gestionará la sucesión de Pedro Sánchez",
-      "section": "Politica",
-      "facts": [
-        "Francina Armengol presidirá la gestora del PSOE",
-        "La gestora pilotará la sucesión de Pedro Sánchez",
-        "La gestora dirigirá el PSOE hasta que un Congreso elija al relevo de Sánchez",
-        "La Vanguardia señala que la gestora cuenta con amplio consenso"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Francina Armengol presidirá la gestora del PSOE",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/francina-armengol-presidira-la-gestora-del-psoe.html",
-          "position": 50,
-          "focus": "Anuncia el nombramiento de Armengol sin detalles adicionales sobre el proceso"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Armengol acepta presidir la gestora del PSOE que pilotará la sucesión de Pedro Sánchez",
-          "link": "https://www.eldiario.es/politica/armengol-acepta-presidir-gestora-psoe-pilotara-sucesion-pedro-sanchez_1_13710544.html",
-          "position": 50,
-          "focus": "Añade que la gestora pilotará la sucesión de Sánchez"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Armengol presidirá la gestora que va a dirigir el PSOE con amplio consenso",
-          "link": "https://www.lavanguardia.com/politica/20261202/11699343/amplio-consenso-armengol-presida-gestora-dirigira-psoe.html",
-          "position": 50,
-          "focus": "Destaca que la gestora cuenta con amplio consenso dentro del partido"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Armengol presidirá la gestora del PSOE hasta que se elija al relevo de Sánchez en un Congreso",
-          "link": "https://www.20minutos.es/nacional/directo-politica-elecciones-negociaciones-pp-vox-dimision-pedro-sanchez-gestora-psoe-ultimas-noticias_7067914_6.html",
-          "position": 50,
-          "focus": "Precisa que la gestora durará hasta que un Congreso elija al sucesor de Sánchez"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
-        "El Espanol",
-        "El Mundo"
-      ]
-    },
-    {
-      "neutral_headline": "José Félix Tezanos dimite como presidente del CIS",
-      "section": "Politica",
-      "facts": [
-        "José Félix Tezanos ha dimitido como presidente del CIS",
-        "La dimisión se produce dos días después de que Pedro Sánchez hiciera alguna declaración relacionada (según El País)",
-        "El PP mantiene una querella contra Tezanos por 'delito electoral' (según El Español)",
-        "El PP ha reaccionado a la dimisión con una declaración pública (según La Vanguardia)",
-        "ABC recuerda que Tezanos calificó de 'fanfarronería trumpista' las encuestas que daban mayoría a PP y Vox"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "dimisión atribuida a errores/controversias de Tezanos",
-        "polo_b": "dimisión como hecho neutral centrado en reacciones o consecuencias",
-        "resumen": "Los medios difieren en si enmarcan la salida de Tezanos como consecuencia de sus propios errores y sesgos, o como un hecho político que da pie a reacciones y consecuencias legales sin atribuir responsabilidad directa."
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html",
-          "position": 15,
-          "focus": "El País vincula la dimisión a una 'catarata de polémicas' por sobreestimar a la izquierda, atribuyendo responsabilidad clara a Tezanos y conectándolo con Sánchez."
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Los ocho polémicos años de Tezanos: tildó de «fanfarronería trumpista» las encuestas que daban mayoría a PP y Vox",
-          "link": "https://www.abc.es/espana/tezanos-sigue-pasos-sanchez-dimite-tras-ocho-20261203013902-nt.html",
-          "position": 5,
-          "focus": "ABC hace un repaso crítico de los ocho años de Tezanos, citando una frase suya despectiva hacia encuestas favorables a PP y Vox, reforzando la idea de sesgo deliberado."
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "José Félix Tezanos dimite como presidente del CIS",
-          "link": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
-          "position": 50,
-          "focus": "eldiario.es se limita a informar del hecho de la dimisión sin atribuir causas ni reacciones, de forma neutral."
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Tezanos anuncia su dimisión al frente del CIS y el PP responde: “Una pena. Queríamos echarle nosotros”",
-          "link": "https://www.lavanguardia.com/politica/20261202/11698942/jose-felix-tezanos-cursa-carta-dimision-presidente-cis.html",
+          "headline": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+          "link": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
           "position": 55,
-          "focus": "La Vanguardia centra el titular en la reacción del PP ('queríamos echarle nosotros'), desplazando el foco hacia la política de reacciones más que hacia la causa de la dimisión."
+          "focus": "Se centra en el alcance técnico del acuerdo (número de presupuestos) sin valorar el proceso ni el tono de la negociación."
         },
         {
-          "outlet": "El Espanol",
-          "headline": "La dimisión \"no librará\" a Tezanos de responder ante los tribunales: el PP mantiene su querella por \"delito electoral\"",
-          "link": "https://www.elespanol.com/espana/politica/20261203/dimision-no-librara-tezanos-responder-tribunales-pp-mantiene-querella-delito-electoral/1003744481264_0.html",
-          "position": 20,
-          "focus": "El Español enfatiza que la dimisión no exime a Tezanos de responsabilidad legal, destacando la querella del PP por 'delito electoral', lo que mantiene el foco en su responsabilidad."
-        }
-      ],
-      "rango": 50,
-      "discrepancia": "media",
-      "silenciosos": [
-        "20minutos",
-        "El Mundo"
-      ]
-    },
-    {
-      "neutral_headline": "Muere el inversor Warren Buffett a los 96 años",
-      "section": "Economia",
-      "facts": [
-        "Warren Buffett ha muerto a los 96 años",
-        "Era conocido como el 'Oráculo de Omaha'",
-        "Tenía una gran fortuna personal",
-        "Tiene hijos que podrían heredar su patrimonio"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años",
-          "link": "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
+          "outlet": "ABC",
+          "headline": "PP y Vox blindan las negociaciones con el objetivo de tener avanzado un acuerdo en 20 días",
+          "link": "https://www.abc.es/espana/pp-vox-convierten-negociacion-bunker-blindan-reuniones-20261204012536-nt.html",
           "position": 50,
-          "focus": "Anuncia el hecho central: la muerte de Buffett y su apodo característico"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Los 'herederos' españoles de Buffet lloran su muerte: \"Warren fue el genio de lo llano\", de invertir solo en negocios sencillos, que podría gestionar \"cualquier tonto\"",
-          "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/03/6b0ffcbefc6c834f7e8b4597.html",
-          "position": 50,
-          "focus": "Recoge reacciones de inversores españoles que admiraban su filosofía de inversión sencilla"
+          "focus": "Informa sobre el blindaje de las negociaciones y el calendario (20 días) de forma neutral, sin calificar la estrategia como positiva o negativa."
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "¿Qué pasará con la fortuna de Warren Buffett y cuánto heredarán sus hijos?",
-          "link": "https://www.lavanguardia.com/economia/20261202/11699316/que-pasara-fortuna-warren-buffett-heredaran-hijos.html",
-          "position": 50,
-          "focus": "Se centra en las consecuencias patrimoniales: el destino de su fortuna y la herencia de sus hijos"
+          "headline": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
+          "link": "https://www.lavanguardia.com/politica/20261203/11699781/feijoo-abascal-mantienen-reunion-presencial-iniciar-negociaciones.html",
+          "position": 80,
+          "focus": "Recoge la retórica institucional de estabilidad citada por los propios protagonistas, enmarcando el pacto como una solución positiva para el país."
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
+      "rango": 65,
+      "discrepancia": "alta",
       "silenciosos": [
         "20minutos",
-        "ABC",
         "El Espanol",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Un día con dos hechos distintos: bombardeos rusos en Ucrania y un abordaje naval español a un petrolero de la flota fantasma rusa",
+      "neutral_headline": "Anticorrupción pide declaraciones previas antes de resolver sobre la causa que afecta a Sánchez y el PSOE",
+      "section": "Politica",
+      "facts": [
+        "Anticorrupción ha solicitado la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
+        "La petición de Anticorrupción prolonga el proceso judicial que afecta a Sánchez y al PSOE",
+        "Un informe de la UCO está relacionado con esta causa",
+        "Las derechas han intensificado sus críticas a Sánchez a raíz del informe de la UCO"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en el desgaste judicial de Sánchez",
+        "polo_b": "foco en la explotación política opositora del caso",
+        "resumen": "Los medios difieren en si centran la noticia en las consecuencias judiciales para Sánchez o en el aprovechamiento político que hace la oposición del informe"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
+          "link": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
+          "position": 25,
+          "focus": "Destaca el impacto directo y prolongado sobre Sánchez y el PSOE, situando al presidente como protagonista afectado; omite el papel de la oposición"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Las derechas aprovechan el informe de la UCO para redoblar sus ataques contra Sánchez",
+          "link": "https://www.eldiario.es/politica/derechas-aprovechan-informe-uco-redoblar-ataques-sanchez_1_13714655.html",
+          "position": 80,
+          "focus": "Pone el acento en la reacción política de las derechas, enmarcando el informe como munición para el ataque opositor más que como hecho judicial en sí; minimiza el contenido técnico del informe"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Anticorrupción solicita la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
+          "link": "https://www.lavanguardia.com/politica/20261203/11699982/anticorrupcion-solicita-declaracion-cerdan-diez-dolset-decidir-sobre-sanchez.html",
+          "position": 50,
+          "focus": "Describe de forma procedimental los pasos judiciales (declaraciones previas) sin atribuir intención política ni enfatizar el efecto sobre Sánchez"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Jensen Huang comparece ante el Congreso de EEUU sobre su relación con Trump y Nvidia",
       "section": "Internacional",
       "facts": [
-        "Rusia realizó bombardeos contra Kiev y la estación de autobuses de Járkov (El País)",
-        "El País cifra en al menos 16 los muertos por los bombardeos",
-        "Una fragata española abordó un petrolero vinculado a la 'flota fantasma' rusa",
-        "ABC sitúa el abordaje citando una presunta violación del derecho marítimo internacional",
-        "La Vanguardia sitúa el abordaje en el mar Arábigo"
+        "Jensen Huang compareció ante el Congreso/Senado de EEUU",
+        "Huang afirmó en el Senado que Trump nunca le dijo que era accionista de Nvidia",
+        "ABC describe la comparecencia incluyendo diez claves, entre ellas referencias a 'sexo con la espía' y presuntas mentiras",
+        "El PP busca un perfil técnico para dirigir un ministerio económico con proyección en Bruselas (hecho no relacionado con la comparecencia de Huang)"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "relato heroico/justificativo del abordaje",
-        "polo_b": "relato factual y neutro del abordaje",
-        "resumen": "ABC dramatiza y legitima la acción española citando una infracción legal, mientras La Vanguardia se limita a describir el hecho sin calificarlo"
+        "polo_a": "cobertura sensacionalista centrada en escándalo",
+        "polo_b": "cobertura factual centrada en declaraciones concretas",
+        "resumen": "ABC enmarca la comparecencia de Huang como un suceso escandaloso y plagado de mentiras, mientras La Vanguardia se limita a reportar una declaración específica sobre Trump y Nvidia sin valoración añadida."
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
-          "link": "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html",
+          "headline": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+          "link": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
           "position": 50,
-          "focus": "Cubre un hecho distinto (bombardeos en Ucrania) y no participa del eje editorial sobre el abordaje naval"
+          "focus": "Pieza sobre un tema distinto (política económica española); no comparte el hecho de la comparecencia de Huang, por lo que no se ubica en el eje editorial de esta historia."
         },
         {
           "outlet": "ABC",
-          "headline": "Un abordaje español de película a un buque de la flota fantasma rusa: «Violaba el derecho marítimo internacional»",
-          "link": "https://www.abc.es/espana/abordaje-pelicula-buque-flota-fantasma-rusa-violaba-20261203013411-nt.html",
+          "headline": "Del sexo con la espía a las mentiras: las diez claves del paso volcánico de Jensen Huang por el Congreso",
+          "link": "https://www.abc.es/internacional/sexo-espia-mentiras-diez-claves-paso-volcanico-20261204024112-nt.html",
           "position": 15,
-          "focus": "Enfatiza la espectacularidad del abordaje ('de película') y legitima la acción citando una violación del derecho internacional por parte del buque ruso"
+          "focus": "Destaca el tono escandaloso y anecdótico ('sexo con la espía', 'mentiras', 'volcánico'), enmarcando la comparecencia como un espectáculo mediático más que como un hecho informativo concreto."
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Una fragata española aborda un petrolero de la 'flota fantasma' rusa en el mar Arábigo",
-          "link": "https://www.lavanguardia.com/internacional/20261202/11699160/fragata-espanola-aborda-petrolero-flota-fantasma-rusa-mar-arabigo.html",
-          "position": 55,
-          "focus": "Describe el abordaje de forma sobria, centrada en los hechos geográficos y operativos, sin valorar su legitimidad"
+          "headline": "Jensen Huang asegura en el Senado que Trump nunca le dijo que era accionista de Nvidia",
+          "link": "https://www.lavanguardia.com/economia/20261203/11700154/jensen-huang-asegura-trump-nunca-le-dijo-accionista-nvidia.html",
+          "position": 80,
+          "focus": "Se centra en una declaración específica y verificable de Huang ante el Senado, sin adjetivos valorativos ni referencias a escándalo, priorizando el dato institucional."
         }
       ],
-      "rango": 40,
-      "discrepancia": "media",
+      "rango": 65,
+      "discrepancia": "alta",
       "silenciosos": [
         "20minutos",
         "El Espanol",
@@ -318,148 +151,165 @@
       ]
     },
     {
-      "neutral_headline": "La justicia absuelve a los policías acusados de causar la pérdida de un ojo a Roger Español durante las cargas del 1-O",
-      "section": "Sociedad",
+      "neutral_headline": "Edmundo González Urrutia regresa a Venezuela tras su exilio en España",
+      "section": "Politica",
       "facts": [
-        "Un tribunal ha absuelto a los acusados por las lesiones sufridas por Roger Español durante las cargas policiales del 1-O",
-        "El Pais y La Vanguardia señalan que fueron cuatro los policías acusados y absueltos",
-        "eldiario.es se refiere a un policía absuelto, vinculado a un disparo de bala de goma",
-        "eldiario.es recoge una cita textual de la sentencia: 'No pretendía causar lesión'",
-        "Roger Español perdió un ojo en los hechos del 1 de octubre"
+        "Edmundo González Urrutia regresa a Venezuela desde su exilio en España",
+        "El Mundo describe que el pasaje del vuelo lo recibió con aplausos y lo llamó 'presidente'",
+        "ABC indica que vuelve con su familia a Caracas",
+        "El Español señala que el regreso busca impulsar junto a Machado la convocatoria de elecciones",
+        "El Español sitúa el exilio en dos años",
+        "20minutos sitúa el exilio en más de dos años y destaca el reencuentro con Machado"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "foco procesal en los acusados absueltos",
-        "polo_b": "foco en la víctima y la justificación judicial del daño",
-        "resumen": "El Pais y La Vanguardia centran el titular en la absolución de los policías como hecho procesal, mientras eldiario.es pone el acento en la mutilación sufrida por la víctima y reproduce la justificación judicial del tribunal, lo que introduce una lectura más crítica."
+        "polo_a": "regreso personal/familiar",
+        "polo_b": "misión política junto a Machado",
+        "resumen": "los medios se dividen entre presentar el regreso como un hecho personal/familiar o como un acto político orientado a la estrategia electoral con Machado"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Absueltos los cuatro policías acusados de reventar un ojo a Roger Español  el 1-O",
-          "link": "https://elpais.com/espana/catalunya/2026-12-02/absueltos-los-cuatro-policias-acusados-de-reventar-un-ojo-a-roger-espanol-el-1-0.html",
-          "position": 40,
-          "focus": "Destaca la absolución de los cuatro policías y el hecho de 'reventar un ojo', sin incluir citas judiciales; encuadre predominantemente informativo."
+          "headline": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+          "link": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+          "position": 50,
+          "focus": "enuncia el hecho del regreso sin atribuir motivación ni contexto adicional"
         },
         {
-          "outlet": "eldiario.es",
-          "headline": "La Justicia absuelve al policía que mutiló a Roger Español con una bala de goma el 1-O: \"No pretendía causar lesión\"",
-          "link": "https://www.eldiario.es/catalunya/justicia-absuelve-policias-acusados-mutilar-roger-espanol-bala-goma-1_1_13707848.html",
-          "position": 65,
-          "focus": "Habla de un solo policía, usa el verbo 'mutiló' y añade la cita textual de la sentencia, lo que resalta la controversia sobre la justificación del fallo."
+          "outlet": "El Mundo",
+          "headline": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje: \"¡Allá va nuestro presidente, bienvenido a casa!\"",
+          "link": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html",
+          "position": 70,
+          "focus": "destaca la recepción popular y la legitimidad simbólica ('nuestro presidente'), omite el objetivo político concreto"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "La justicia absuelve a los cuatro policías acusados de dejar tuerto a Roger Español en las cargas del 1-O",
-          "link": "https://www.lavanguardia.com/politica/20261202/11699057/justicia-absuelve-cuatro-policias-acusados-dejar-tuerto-roger-espanol.html",
-          "position": 35,
-          "focus": "Similar a El Pais, enfatiza la absolución de los cuatro policías y usa la expresión 'dejar tuerto', con tono descriptivo y poco interpretativo."
-        }
-      ],
-      "rango": 30,
-      "discrepancia": "media",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Espanol",
-        "El Mundo"
-      ]
-    },
-    {
-      "neutral_headline": "El Barcelona vence al Atlético de Madrid y se aleja en la pelea por LaLiga, con Lamine Yamal como protagonista destacado",
-      "section": "Deportes",
-      "facts": [
-        "El Barcelona derrotó al Atlético de Madrid",
-        "El resultado afecta a la pelea por el liderato de LaLiga",
-        "Lamine Yamal tuvo una actuación destacada en el partido",
-        "Raphinha es mencionado junto a Lamine Yamal en el rendimiento ofensivo (El Español)"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "mérito colectivo del equipo",
-        "polo_b": "mérito individual de Lamine Yamal",
-        "resumen": "Los medios difieren en si atribuyen la victoria al compromiso colectivo del Barça o al talento individual de Lamine Yamal (y Raphinha)"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Lamine hace buena a la defensa del Barça",
-          "link": "https://elpais.com/deportes/futbol/2026-12-02/lamine-hace-buena-a-la-defensa-del-barca.html",
-          "position": 55,
-          "focus": "Vincula el rendimiento de Lamine con la mejora de la defensa del equipo, combinando mérito individual y colectivo"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Un Barça comprometido manda a la lona al Atlético",
-          "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261202/11699003/barca-comprometido-manda-lona-atletico.html",
-          "position": 15,
-          "focus": "Destaca el compromiso y esfuerzo colectivo del equipo como causa de la victoria, sin individualizar en un jugador"
+          "outlet": "ABC",
+          "headline": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
+          "link": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
+          "position": 20,
+          "focus": "enfatiza la dimensión familiar y personal del retorno, minimiza el componente político"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Lamine y Raphinha son el seguro de vida de un Barça que aleja al Atlético de Madrid de la pelea por el liderato de La Liga",
-          "link": "https://www.elespanol.com/deportes/futbol/20261202/lamine-raphinha-seguro-vida-barca-aleja-atletico-madrid-pelea-liderato-liga/1003744481692_0.html",
+          "headline": "Edmundo González regresa a Venezuela tras dos años exiliado para impulsar junto a Machado la convocatoria de elecciones",
+          "link": "https://www.elespanol.com/mundo/america/20261204/edmundo-gonzalez-regresa-venezuela-anos-exiliado-impulsar-junto-machado-convocatoria-elecciones/1003744482939_0.html",
           "position": 85,
-          "focus": "Atribuye el resultado al desempeño individual de dos jugadores concretos, Lamine y Raphinha, como garantía de éxito"
+          "focus": "explicita el propósito político: impulsar con Machado la convocatoria de elecciones"
         },
         {
           "outlet": "20minutos",
-          "headline": "Lamine Yamal desactiva al Atlético de Madrid en la pelea por LaLiga",
-          "link": "https://www.20minutos.es/deportes/futbol/fc-barcelona-atletico-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-23_7068711_6.html",
-          "position": 90,
-          "focus": "Centra todo el mérito en Lamine Yamal como responsable de neutralizar al rival, omitiendo el factor colectivo"
+          "headline": "Machado y González Urrutia se reencuentran en Venezuela tras más de dos años de exilio del excandidato en España",
+          "link": "https://www.20minutos.es/internacional/machado-gonzalez-urrutia-se-reencuentran-venezuela-tras-mas-dos-anos-exilio-excandidato-espana_7069552_0.html",
+          "position": 65,
+          "focus": "centra el relato en el reencuentro con Machado, sugiriendo continuidad de la alianza política sin detallar el objetivo electoral"
         }
       ],
-      "rango": 75,
+      "rango": 65,
       "discrepancia": "alta",
       "silenciosos": [
-        "ABC",
-        "El Mundo",
+        "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "El juez cita de nuevo a declarar a Zapatero por el caso Plus Ultra, las joyas de su caja fuerte y los negocios en Bolivia",
-      "section": "Politica",
+      "neutral_headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección de la RAE tras no lograr mayoría en la primera votación",
+      "section": "Cultura",
       "facts": [
-        "El juez del caso Plus Ultra cita a declarar a Zapatero",
-        "Es una nueva citacion (El Pais, eldiario.es)",
-        "La citacion se relaciona con joyas guardadas en una caja fuerte (eldiario.es, La Vanguardia)",
-        "La citacion tambien se relaciona con negocios en Bolivia (eldiario.es)",
-        "La citacion esta prevista para febrero (eldiario.es)"
+        "Inés Fernández-Ordóñez y Juan Luis Cebrián son los dos candidatos a dirigir la RAE",
+        "No se alcanzó mayoría en la primera votación",
+        "La disputa se resolverá la semana que viene, concretamente el jueves"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El juez del ‘caso Plus Ultra’ cita de nuevo a declarar a Zapatero",
-          "link": "https://elpais.com/espana/2026-12-02/el-juez-del-caso-plus-ultra-cita-de-nuevo-a-declarar-a-zapatero.html",
+          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la semana que viene la dirección de la RAE al no alcanzarse una mayoría en la primera votación",
+          "link": "https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html",
           "position": 50,
-          "focus": "Destaca que es una nueva citacion dentro del caso Plus Ultra, sin detallar el motivo especifico"
+          "focus": "Centra en la falta de mayoría como causa de la segunda vuelta, sitúa el hecho en el tiempo genérico 'la semana que viene'"
         },
         {
-          "outlet": "eldiario.es",
-          "headline": "El juez cita a declarar de nuevo a Zapatero en febrero por las joyas y los negocios en Bolivia",
-          "link": "https://www.eldiario.es/politica/juez-cita-declarar-nuevo-zapatero-febrero-joyas-negocios-bolivia_1_13710688.html",
+          "outlet": "ABC",
+          "headline": "Fumata negra en la RAE: Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección",
+          "link": "https://www.abc.es/cultura/fumata-negra-rae-elegir-director-dentro-semana-20261203193454-nt.html",
           "position": 50,
-          "focus": "Anade detalle temporal (febrero) y amplia el motivo a joyas y negocios en Bolivia"
+          "focus": "Usa la expresión metafórica 'fumata negra' para describir la falta de resultado, mismo contenido factual"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "El juez cita a Zapatero para que declare por las joyas guardadas en su caja fuerte",
-          "link": "https://www.lavanguardia.com/politica/20261202/11698946/juez-cita-zapatero-declare-joyas-guardadas-caja-fuerte.html",
+          "outlet": "El Espanol",
+          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección de la RAE el próximo jueves",
+          "link": "https://www.elespanol.com/el-cultural/letras/20261203/juan-luis-cebrian-ines-fernandez-ordonez-disputaran-direccion-rae-proximo-jueves/1003744483215_0.html",
           "position": 50,
-          "focus": "Se centra especificamente en las joyas halladas en la caja fuerte, sin mencionar Bolivia"
+          "focus": "Precisa la fecha exacta (el próximo jueves) sin mencionar la causa de la segunda votación"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián, los dos candidatos a dirigir la RAE: se disputarán la presidencia",
+          "link": "https://www.20minutos.es/libros/ines-fernandez-ordonez-podria-ser-primera-mujer-que-dirige-rae-si-supera-pugna-con-juan-luis-cebrian_7069428_0.html",
+          "position": 50,
+          "focus": "Enfatiza que son 'los dos candidatos' y aclara que se disputan la presidencia, mismo hecho sin variación editorial"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La computación cuántica y la IA aceleran la necesidad de migrar a la criptografía poscuántica",
+      "section": "Sociedad",
+      "facts": [
+        "El Pais señala que la IA representa una amenaza para la criptografía actual y explica cómo afecta a la vida cotidiana",
+        "El Mundo indica que los avances en criptografía impulsados por la IA generan temor a un 'día del Juicio Final' para el Bitcoin",
+        "La Vanguardia reporta que grandes tecnológicas instan a migrar hacia el cifrado poscuántico 'lo antes posible'",
+        "El Espanol advierte que el cifrado de todo internet está en riesgo y subraya la urgencia del salto a la criptografía poscuántica"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "amenaza específica al Bitcoin",
+        "polo_b": "amenaza general a todo internet/infraestructura",
+        "resumen": "Los medios difieren en si enmarcan la amenaza cuántica/IA como un riesgo concreto para el Bitcoin o como una crisis general que afecta a todo internet y la vida cotidiana"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+          "link": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+          "position": 70,
+          "focus": "Destaca el impacto en la vida personal del usuario, con enfoque amplio y cercano; omite detalles técnicos sobre Bitcoin o empresas tecnológicas específicas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Los avances en criptografía impulsados por la IA despiertan el temor a un \"día del Juicio Final\" para el Bitcoin",
+          "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b119c6ce4d4d8ea588b4586.html",
+          "position": 10,
+          "focus": "Centra la amenaza en el Bitcoin, usando un lenguaje apocalíptico ('día del Juicio Final'); omite el impacto más amplio en otras infraestructuras digitales"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Las grandes tecnológicas urgen a migrar hacia el cifrado poscuántico “lo antes posible”",
+          "link": "https://www.lavanguardia.com/vida/20261203/11699629/grandes-tecnologicas-urgen-inusual-comunicado-conjunto-migrar-cifrado-poscuantico-posible.html",
+          "position": 80,
+          "focus": "Resalta el llamado de las grandes tecnológicas a actuar con urgencia, poniendo el foco en la industria y la infraestructura global; omite menciones específicas a criptomonedas"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El cifrado de todo internet pende de un hilo: por qué es realmente urgente el salto a la criptografía poscuántica",
+          "link": "https://www.elespanol.com/omicrono/tecnologia/20261204/cifrado-internet-pende-hilo-realmente-urgente-salto-criptografia-poscuantica/1003744482689_0.html",
+          "position": 90,
+          "focus": "Enfatiza que todo internet está en riesgo, con tono de urgencia generalizada; omite el caso particular del Bitcoin"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
         "20minutos",
         "ABC",
-        "El Espanol",
-        "El Mundo"
+        "eldiario.es"
       ]
     }
   ]

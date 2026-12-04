@@ -1,0 +1,316 @@
+{
+  "fecha": "2026-12-04T05:30:36.191043+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "PP y Vox inician negociaciones para un acuerdo de gobierno",
+      "section": "Politica",
+      "facts": [
+        "PP y Vox mantienen negociaciones para un pacto",
+        "El Mundo indica que se negociarán hasta cinco presupuestos como parte de un pacto de legislatura",
+        "ABC indica que el objetivo es tener un acuerdo avanzado en 20 días",
+        "La Vanguardia recoge declaraciones de Feijóo y Abascal sobre dar a España un gobierno estable lo antes posible",
+        "El Pais describe las negociaciones como realizadas a puerta cerrada y a toda velocidad"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "crítica a opacidad y premura",
+        "polo_b": "normalidad institucional y estabilidad",
+        "resumen": "El Pais enmarca el pacto como una maniobra apresurada y secreta para evitar fisuras, mientras que La Vanguardia recoge el discurso oficial de estabilidad; El Mundo y ABC se mantienen en un registro más descriptivo de los plazos y contenidos del acuerdo."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
+          "position": 15,
+          "focus": "Destaca el carácter secreto y la velocidad del proceso, sugiriendo urgencia por evitar conflictos internos; omite detalles concretos del contenido del pacto."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+          "link": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
+          "position": 55,
+          "focus": "Se centra en el alcance técnico del acuerdo (número de presupuestos) sin valorar el proceso ni el tono de la negociación."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "PP y Vox blindan las negociaciones con el objetivo de tener avanzado un acuerdo en 20 días",
+          "link": "https://www.abc.es/espana/pp-vox-convierten-negociacion-bunker-blindan-reuniones-20261204012536-nt.html",
+          "position": 50,
+          "focus": "Informa sobre el blindaje de las negociaciones y el calendario (20 días) de forma neutral, sin calificar la estrategia como positiva o negativa."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
+          "link": "https://www.lavanguardia.com/politica/20261203/11699781/feijoo-abascal-mantienen-reunion-presencial-iniciar-negociaciones.html",
+          "position": 80,
+          "focus": "Recoge la retórica institucional de estabilidad citada por los propios protagonistas, enmarcando el pacto como una solución positiva para el país."
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Anticorrupción pide declaraciones previas antes de resolver sobre la causa que afecta a Sánchez y el PSOE",
+      "section": "Politica",
+      "facts": [
+        "Anticorrupción ha solicitado la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
+        "La petición de Anticorrupción prolonga el proceso judicial que afecta a Sánchez y al PSOE",
+        "Un informe de la UCO está relacionado con esta causa",
+        "Las derechas han intensificado sus críticas a Sánchez a raíz del informe de la UCO"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en el desgaste judicial de Sánchez",
+        "polo_b": "foco en la explotación política opositora del caso",
+        "resumen": "Los medios difieren en si centran la noticia en las consecuencias judiciales para Sánchez o en el aprovechamiento político que hace la oposición del informe"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
+          "link": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
+          "position": 25,
+          "focus": "Destaca el impacto directo y prolongado sobre Sánchez y el PSOE, situando al presidente como protagonista afectado; omite el papel de la oposición"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Las derechas aprovechan el informe de la UCO para redoblar sus ataques contra Sánchez",
+          "link": "https://www.eldiario.es/politica/derechas-aprovechan-informe-uco-redoblar-ataques-sanchez_1_13714655.html",
+          "position": 80,
+          "focus": "Pone el acento en la reacción política de las derechas, enmarcando el informe como munición para el ataque opositor más que como hecho judicial en sí; minimiza el contenido técnico del informe"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Anticorrupción solicita la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
+          "link": "https://www.lavanguardia.com/politica/20261203/11699982/anticorrupcion-solicita-declaracion-cerdan-diez-dolset-decidir-sobre-sanchez.html",
+          "position": 50,
+          "focus": "Describe de forma procedimental los pasos judiciales (declaraciones previas) sin atribuir intención política ni enfatizar el efecto sobre Sánchez"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Jensen Huang comparece ante el Congreso de EEUU sobre su relación con Trump y Nvidia",
+      "section": "Internacional",
+      "facts": [
+        "Jensen Huang compareció ante el Congreso/Senado de EEUU",
+        "Huang afirmó en el Senado que Trump nunca le dijo que era accionista de Nvidia",
+        "ABC describe la comparecencia incluyendo diez claves, entre ellas referencias a 'sexo con la espía' y presuntas mentiras",
+        "El PP busca un perfil técnico para dirigir un ministerio económico con proyección en Bruselas (hecho no relacionado con la comparecencia de Huang)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "cobertura sensacionalista centrada en escándalo",
+        "polo_b": "cobertura factual centrada en declaraciones concretas",
+        "resumen": "ABC enmarca la comparecencia de Huang como un suceso escandaloso y plagado de mentiras, mientras La Vanguardia se limita a reportar una declaración específica sobre Trump y Nvidia sin valoración añadida."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+          "link": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+          "position": 50,
+          "focus": "Pieza sobre un tema distinto (política económica española); no comparte el hecho de la comparecencia de Huang, por lo que no se ubica en el eje editorial de esta historia."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Del sexo con la espía a las mentiras: las diez claves del paso volcánico de Jensen Huang por el Congreso",
+          "link": "https://www.abc.es/internacional/sexo-espia-mentiras-diez-claves-paso-volcanico-20261204024112-nt.html",
+          "position": 15,
+          "focus": "Destaca el tono escandaloso y anecdótico ('sexo con la espía', 'mentiras', 'volcánico'), enmarcando la comparecencia como un espectáculo mediático más que como un hecho informativo concreto."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Jensen Huang asegura en el Senado que Trump nunca le dijo que era accionista de Nvidia",
+          "link": "https://www.lavanguardia.com/economia/20261203/11700154/jensen-huang-asegura-trump-nunca-le-dijo-accionista-nvidia.html",
+          "position": 80,
+          "focus": "Se centra en una declaración específica y verificable de Huang ante el Senado, sin adjetivos valorativos ni referencias a escándalo, priorizando el dato institucional."
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Edmundo González Urrutia regresa a Venezuela tras su exilio en España",
+      "section": "Politica",
+      "facts": [
+        "Edmundo González Urrutia regresa a Venezuela desde su exilio en España",
+        "El Mundo describe que el pasaje del vuelo lo recibió con aplausos y lo llamó 'presidente'",
+        "ABC indica que vuelve con su familia a Caracas",
+        "El Español señala que el regreso busca impulsar junto a Machado la convocatoria de elecciones",
+        "El Español sitúa el exilio en dos años",
+        "20minutos sitúa el exilio en más de dos años y destaca el reencuentro con Machado"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "regreso personal/familiar",
+        "polo_b": "misión política junto a Machado",
+        "resumen": "los medios se dividen entre presentar el regreso como un hecho personal/familiar o como un acto político orientado a la estrategia electoral con Machado"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+          "link": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+          "position": 50,
+          "focus": "enuncia el hecho del regreso sin atribuir motivación ni contexto adicional"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje: \"¡Allá va nuestro presidente, bienvenido a casa!\"",
+          "link": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html",
+          "position": 70,
+          "focus": "destaca la recepción popular y la legitimidad simbólica ('nuestro presidente'), omite el objetivo político concreto"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
+          "link": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
+          "position": 20,
+          "focus": "enfatiza la dimensión familiar y personal del retorno, minimiza el componente político"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Edmundo González regresa a Venezuela tras dos años exiliado para impulsar junto a Machado la convocatoria de elecciones",
+          "link": "https://www.elespanol.com/mundo/america/20261204/edmundo-gonzalez-regresa-venezuela-anos-exiliado-impulsar-junto-machado-convocatoria-elecciones/1003744482939_0.html",
+          "position": 85,
+          "focus": "explicita el propósito político: impulsar con Machado la convocatoria de elecciones"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Machado y González Urrutia se reencuentran en Venezuela tras más de dos años de exilio del excandidato en España",
+          "link": "https://www.20minutos.es/internacional/machado-gonzalez-urrutia-se-reencuentran-venezuela-tras-mas-dos-anos-exilio-excandidato-espana_7069552_0.html",
+          "position": 65,
+          "focus": "centra el relato en el reencuentro con Machado, sugiriendo continuidad de la alianza política sin detallar el objetivo electoral"
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección de la RAE tras no lograr mayoría en la primera votación",
+      "section": "Cultura",
+      "facts": [
+        "Inés Fernández-Ordóñez y Juan Luis Cebrián son los dos candidatos a dirigir la RAE",
+        "No se alcanzó mayoría en la primera votación",
+        "La disputa se resolverá la semana que viene, concretamente el jueves"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la semana que viene la dirección de la RAE al no alcanzarse una mayoría en la primera votación",
+          "link": "https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html",
+          "position": 50,
+          "focus": "Centra en la falta de mayoría como causa de la segunda vuelta, sitúa el hecho en el tiempo genérico 'la semana que viene'"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Fumata negra en la RAE: Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección",
+          "link": "https://www.abc.es/cultura/fumata-negra-rae-elegir-director-dentro-semana-20261203193454-nt.html",
+          "position": 50,
+          "focus": "Usa la expresión metafórica 'fumata negra' para describir la falta de resultado, mismo contenido factual"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección de la RAE el próximo jueves",
+          "link": "https://www.elespanol.com/el-cultural/letras/20261203/juan-luis-cebrian-ines-fernandez-ordonez-disputaran-direccion-rae-proximo-jueves/1003744483215_0.html",
+          "position": 50,
+          "focus": "Precisa la fecha exacta (el próximo jueves) sin mencionar la causa de la segunda votación"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián, los dos candidatos a dirigir la RAE: se disputarán la presidencia",
+          "link": "https://www.20minutos.es/libros/ines-fernandez-ordonez-podria-ser-primera-mujer-que-dirige-rae-si-supera-pugna-con-juan-luis-cebrian_7069428_0.html",
+          "position": 50,
+          "focus": "Enfatiza que son 'los dos candidatos' y aclara que se disputan la presidencia, mismo hecho sin variación editorial"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La computación cuántica y la IA aceleran la necesidad de migrar a la criptografía poscuántica",
+      "section": "Sociedad",
+      "facts": [
+        "El Pais señala que la IA representa una amenaza para la criptografía actual y explica cómo afecta a la vida cotidiana",
+        "El Mundo indica que los avances en criptografía impulsados por la IA generan temor a un 'día del Juicio Final' para el Bitcoin",
+        "La Vanguardia reporta que grandes tecnológicas instan a migrar hacia el cifrado poscuántico 'lo antes posible'",
+        "El Espanol advierte que el cifrado de todo internet está en riesgo y subraya la urgencia del salto a la criptografía poscuántica"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "amenaza específica al Bitcoin",
+        "polo_b": "amenaza general a todo internet/infraestructura",
+        "resumen": "Los medios difieren en si enmarcan la amenaza cuántica/IA como un riesgo concreto para el Bitcoin o como una crisis general que afecta a todo internet y la vida cotidiana"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+          "link": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+          "position": 70,
+          "focus": "Destaca el impacto en la vida personal del usuario, con enfoque amplio y cercano; omite detalles técnicos sobre Bitcoin o empresas tecnológicas específicas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Los avances en criptografía impulsados por la IA despiertan el temor a un \"día del Juicio Final\" para el Bitcoin",
+          "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b119c6ce4d4d8ea588b4586.html",
+          "position": 10,
+          "focus": "Centra la amenaza en el Bitcoin, usando un lenguaje apocalíptico ('día del Juicio Final'); omite el impacto más amplio en otras infraestructuras digitales"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Las grandes tecnológicas urgen a migrar hacia el cifrado poscuántico “lo antes posible”",
+          "link": "https://www.lavanguardia.com/vida/20261203/11699629/grandes-tecnologicas-urgen-inusual-comunicado-conjunto-migrar-cifrado-poscuantico-posible.html",
+          "position": 80,
+          "focus": "Resalta el llamado de las grandes tecnológicas a actuar con urgencia, poniendo el foco en la industria y la infraestructura global; omite menciones específicas a criptomonedas"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El cifrado de todo internet pende de un hilo: por qué es realmente urgente el salto a la criptografía poscuántica",
+          "link": "https://www.elespanol.com/omicrono/tecnologia/20261204/cifrado-internet-pende-hilo-realmente-urgente-salto-criptografia-poscuantica/1003744482689_0.html",
+          "position": 90,
+          "focus": "Enfatiza que todo internet está en riesgo, con tono de urgencia generalizada; omite el caso particular del Bitcoin"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
