@@ -1,315 +1,198 @@
 {
-  "fecha": "2026-12-04T05:30:36.191043+00:00",
+  "fecha": "2026-12-05T13:39:48.973920+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "PP y Vox inician negociaciones para un acuerdo de gobierno",
+      "neutral_headline": "El PSOE aprueba su gestora liderada por Armengol, que pronuncia su primer discurso marcando la línea de oposición a PP y Vox",
       "section": "Politica",
       "facts": [
-        "PP y Vox mantienen negociaciones para un pacto",
-        "El Mundo indica que se negociarán hasta cinco presupuestos como parte de un pacto de legislatura",
-        "ABC indica que el objetivo es tener un acuerdo avanzado en 20 días",
-        "La Vanguardia recoge declaraciones de Feijóo y Abascal sobre dar a España un gobierno estable lo antes posible",
-        "El Pais describe las negociaciones como realizadas a puerta cerrada y a toda velocidad"
+        "El PSOE aprobó la gestora que pilota Francina Armengol",
+        "El Pais señala que la aprobación fue por unanimidad",
+        "Armengol pronunció su primer discurso al frente de la gestora",
+        "Armengol planteó hacer oposición defendiendo el legado del Gobierno de Sánchez, según El Mundo",
+        "Armengol utilizó la expresión 'pie en pared' frente a PP y Vox, según eldiario.es y El Espanol",
+        "ABC describe un desfile de barones socialistas en el acto",
+        "La Vanguardia recoge la frase de Armengol 'Nos tendrán enfrente' dirigida a PP y Vox",
+        "20minutos recoge la frase de Armengol 'Empezamos bien y terminaremos mejor'",
+        "El Espanol señala que Armengol reivindicó a Sánchez sin hacer autocrítica"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "crítica a opacidad y premura",
-        "polo_b": "normalidad institucional y estabilidad",
-        "resumen": "El Pais enmarca el pacto como una maniobra apresurada y secreta para evitar fisuras, mientras que La Vanguardia recoge el discurso oficial de estabilidad; El Mundo y ABC se mantienen en un registro más descriptivo de los plazos y contenidos del acuerdo."
+        "polo_a": "cobertura crítica (puesta en escena, falta de autocrítica)",
+        "polo_b": "cobertura favorable (unidad y fortaleza genuinas)",
+        "resumen": "Algunos medios enmarcan el acto como una muestra sincera de unidad y determinación del PSOE, mientras otros insinúan que se trata de una puesta en escena sin autocrítica real"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
-          "position": 15,
-          "focus": "Destaca el carácter secreto y la velocidad del proceso, sugiriendo urgencia por evitar conflictos internos; omite detalles concretos del contenido del pacto."
+          "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+          "position": 55,
+          "focus": "Destaca la unanimidad interna y la apelación a defender la democracia; omite matices críticos sobre el tono del acto"
         },
         {
           "outlet": "El Mundo",
-          "headline": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
-          "link": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
-          "position": 55,
-          "focus": "Se centra en el alcance técnico del acuerdo (número de presupuestos) sin valorar el proceso ni el tono de la negociación."
+          "headline": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+          "link": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
+          "position": 50,
+          "focus": "Se centra en el mensaje de Armengol sobre defender el legado de Sánchez; reporte factual sin valoración explícita"
         },
         {
           "outlet": "ABC",
-          "headline": "PP y Vox blindan las negociaciones con el objetivo de tener avanzado un acuerdo en 20 días",
-          "link": "https://www.abc.es/espana/pp-vox-convierten-negociacion-bunker-blindan-reuniones-20261204012536-nt.html",
-          "position": 50,
-          "focus": "Informa sobre el blindaje de las negociaciones y el calendario (20 días) de forma neutral, sin calificar la estrategia como positiva o negativa."
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
-          "link": "https://www.lavanguardia.com/politica/20261203/11699781/feijoo-abascal-mantienen-reunion-presencial-iniciar-negociaciones.html",
-          "position": 80,
-          "focus": "Recoge la retórica institucional de estabilidad citada por los propios protagonistas, enmarcando el pacto como una solución positiva para el país."
-        }
-      ],
-      "rango": 65,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "20minutos",
-        "El Espanol",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Anticorrupción pide declaraciones previas antes de resolver sobre la causa que afecta a Sánchez y el PSOE",
-      "section": "Politica",
-      "facts": [
-        "Anticorrupción ha solicitado la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
-        "La petición de Anticorrupción prolonga el proceso judicial que afecta a Sánchez y al PSOE",
-        "Un informe de la UCO está relacionado con esta causa",
-        "Las derechas han intensificado sus críticas a Sánchez a raíz del informe de la UCO"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "foco en el desgaste judicial de Sánchez",
-        "polo_b": "foco en la explotación política opositora del caso",
-        "resumen": "Los medios difieren en si centran la noticia en las consecuencias judiciales para Sánchez o en el aprovechamiento político que hace la oposición del informe"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
-          "link": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
-          "position": 25,
-          "focus": "Destaca el impacto directo y prolongado sobre Sánchez y el PSOE, situando al presidente como protagonista afectado; omite el papel de la oposición"
+          "headline": "Un desfile de barones socialistas presumen de «unidad, consenso y legado»",
+          "link": "https://www.abc.es/espana/desfile-barones-socialistas-ante-mar-periodistas-presumiendo-20261205120940-nt.html",
+          "position": 20,
+          "focus": "Usa 'presumen de' para sugerir que la unidad mostrada es una puesta en escena de los barones, con tono escéptico"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Las derechas aprovechan el informe de la UCO para redoblar sus ataques contra Sánchez",
-          "link": "https://www.eldiario.es/politica/derechas-aprovechan-informe-uco-redoblar-ataques-sanchez_1_13714655.html",
-          "position": 80,
-          "focus": "Pone el acento en la reacción política de las derechas, enmarcando el informe como munición para el ataque opositor más que como hecho judicial en sí; minimiza el contenido técnico del informe"
+          "headline": "El PSOE aprueba su gestora y Armengol promete \"pie en pared\" con PP y Vox: \"La gente nos necesita\"",
+          "link": "https://www.eldiario.es/politica/comite-federal-psoe-aprueba-unanimidad-nueva-gestora_1_13718938.html",
+          "position": 55,
+          "focus": "Resalta la postura combativa frente a PP y Vox y la apelación a la ciudadanía, en tono cercano al relato oficial"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Anticorrupción solicita la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
-          "link": "https://www.lavanguardia.com/politica/20261203/11699982/anticorrupcion-solicita-declaracion-cerdan-diez-dolset-decidir-sobre-sanchez.html",
-          "position": 50,
-          "focus": "Describe de forma procedimental los pasos judiciales (declaraciones previas) sin atribuir intención política ni enfatizar el efecto sobre Sánchez"
+          "headline": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+          "link": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
+          "position": 60,
+          "focus": "Enfatiza el mensaje de esperanza y confrontación de Armengol, con tono favorable hacia la nueva etapa"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
+          "link": "https://www.elespanol.com/espana/politica/20261205/gestora-entierra-sanchismo-orgullo-infinito-acusa-pp-querer-destruccion-psoe-no-vamos-olvidar/1003744485191_0.html",
+          "position": 20,
+          "focus": "Señala explícitamente la ausencia de autocrítica hacia la gestión de Sánchez, introduciendo un juicio crítico"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Armengol celebra la \"unidad\" del PSOE en su primer discurso al frente de la gestora: \"Empezamos bien y terminaremos mejor\"",
+          "link": "https://www.20minutos.es/nacional/armengol-celebra-unidad-psoe-su-primer-discurso-frente-gestora-empezamos-bien-terminaremos-mejor_7070149_0.html",
+          "position": 60,
+          "focus": "Centra el relato en la celebración de la unidad interna, con tono optimista y sin matices críticos"
         }
       ],
-      "rango": 55,
+      "rango": 40,
       "discrepancia": "media",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Espanol",
-        "El Mundo"
-      ]
+      "silenciosos": []
     },
     {
-      "neutral_headline": "Jensen Huang comparece ante el Congreso de EEUU sobre su relación con Trump y Nvidia",
+      "neutral_headline": "Trump nombra a Mike Waltz, embajador ante la ONU, como nuevo secretario de prensa de la Casa Blanca",
       "section": "Internacional",
       "facts": [
-        "Jensen Huang compareció ante el Congreso/Senado de EEUU",
-        "Huang afirmó en el Senado que Trump nunca le dijo que era accionista de Nvidia",
-        "ABC describe la comparecencia incluyendo diez claves, entre ellas referencias a 'sexo con la espía' y presuntas mentiras",
-        "El PP busca un perfil técnico para dirigir un ministerio económico con proyección en Bruselas (hecho no relacionado con la comparecencia de Huang)"
+        "Donald Trump nombra a Mike (Michael) Waltz como secretario de prensa/portavoz de la Casa Blanca",
+        "Waltz es el actual embajador de EE.UU. ante la ONU",
+        "El cambio se produce a partir de enero (El Mundo)",
+        "Waltz protagonizó el escándalo conocido como 'Signalgate' (eldiario.es)",
+        "El nombramiento llega tras la salida de Levitt como portavoz (El Espanol)"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "cobertura sensacionalista centrada en escándalo",
-        "polo_b": "cobertura factual centrada en declaraciones concretas",
-        "resumen": "ABC enmarca la comparecencia de Huang como un suceso escandaloso y plagado de mentiras, mientras La Vanguardia se limita a reportar una declaración específica sobre Trump y Nvidia sin valoración añadida."
+        "polo_a": "encuadre neutro del ascenso",
+        "polo_b": "encuadre que recuerda el escándalo previo",
+        "resumen": "la mayoría presenta el nombramiento sin más contexto, mientras eldiario.es recuerda explícitamente el episodio del 'Signalgate' que protagonizó Waltz"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
-          "link": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
-          "position": 50,
-          "focus": "Pieza sobre un tema distinto (política económica española); no comparte el hecho de la comparecencia de Huang, por lo que no se ubica en el eje editorial de esta historia."
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Del sexo con la espía a las mentiras: las diez claves del paso volcánico de Jensen Huang por el Congreso",
-          "link": "https://www.abc.es/internacional/sexo-espia-mentiras-diez-claves-paso-volcanico-20261204024112-nt.html",
-          "position": 15,
-          "focus": "Destaca el tono escandaloso y anecdótico ('sexo con la espía', 'mentiras', 'volcánico'), enmarcando la comparecencia como un espectáculo mediático más que como un hecho informativo concreto."
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Jensen Huang asegura en el Senado que Trump nunca le dijo que era accionista de Nvidia",
-          "link": "https://www.lavanguardia.com/economia/20261203/11700154/jensen-huang-asegura-trump-nunca-le-dijo-accionista-nvidia.html",
-          "position": 80,
-          "focus": "Se centra en una declaración específica y verificable de Huang ante el Senado, sin adjetivos valorativos ni referencias a escándalo, priorizando el dato institucional."
-        }
-      ],
-      "rango": 65,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "20minutos",
-        "El Espanol",
-        "El Mundo",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Edmundo González Urrutia regresa a Venezuela tras su exilio en España",
-      "section": "Politica",
-      "facts": [
-        "Edmundo González Urrutia regresa a Venezuela desde su exilio en España",
-        "El Mundo describe que el pasaje del vuelo lo recibió con aplausos y lo llamó 'presidente'",
-        "ABC indica que vuelve con su familia a Caracas",
-        "El Español señala que el regreso busca impulsar junto a Machado la convocatoria de elecciones",
-        "El Español sitúa el exilio en dos años",
-        "20minutos sitúa el exilio en más de dos años y destaca el reencuentro con Machado"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "regreso personal/familiar",
-        "polo_b": "misión política junto a Machado",
-        "resumen": "los medios se dividen entre presentar el regreso como un hecho personal/familiar o como un acto político orientado a la estrategia electoral con Machado"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
-          "link": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
-          "position": 50,
-          "focus": "enuncia el hecho del regreso sin atribuir motivación ni contexto adicional"
+          "headline": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+          "link": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
+          "position": 45,
+          "focus": "describe el nombramiento y el cargo previo de Waltz sin mencionar antecedentes polémicos"
         },
         {
           "outlet": "El Mundo",
-          "headline": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje: \"¡Allá va nuestro presidente, bienvenido a casa!\"",
-          "link": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html",
-          "position": 70,
-          "focus": "destaca la recepción popular y la legitimidad simbólica ('nuestro presidente'), omite el objetivo político concreto"
+          "headline": "Trump nombra a su embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca a partir de enero",
+          "link": "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html",
+          "position": 45,
+          "focus": "añade el dato temporal (a partir de enero) sin entrar en el historial de Waltz"
         },
         {
           "outlet": "ABC",
-          "headline": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
-          "link": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
-          "position": 20,
-          "focus": "enfatiza la dimensión familiar y personal del retorno, minimiza el componente político"
+          "headline": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
+          "link": "https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html",
+          "position": 45,
+          "focus": "presenta la elección como noticia de nombramiento, foco en el cargo de embajador"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump nombra secretario de prensa a Mike Waltz, el embajador ante la ONU que protagonizó el escándalo del 'Signalgate'",
+          "link": "https://www.eldiario.es/internacional/trump-nombra-secretario-prensa-mike-waltz-embajador-onu-protagonizo-escandalo-signalgate_1_13718670.html",
+          "position": 75,
+          "focus": "destaca el pasado reciente de Waltz vinculado al 'Signalgate', introduciendo un matiz crítico sobre su idoneidad"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "De embajador ante la ONU a nuevo portavoz de la Casa Blanca: Trump nombra a Mike Waltz",
+          "link": "https://www.lavanguardia.com/internacional/20261205/11701599/trump-nombra-mike-waltz-nuevo-portavoz-casa-blanca.html",
+          "position": 45,
+          "focus": "resume la trayectoria de embajador a portavoz sin mencionar polémicas"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Edmundo González regresa a Venezuela tras dos años exiliado para impulsar junto a Machado la convocatoria de elecciones",
-          "link": "https://www.elespanol.com/mundo/america/20261204/edmundo-gonzalez-regresa-venezuela-anos-exiliado-impulsar-junto-machado-convocatoria-elecciones/1003744482939_0.html",
-          "position": 85,
-          "focus": "explicita el propósito político: impulsar con Machado la convocatoria de elecciones"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Machado y González Urrutia se reencuentran en Venezuela tras más de dos años de exilio del excandidato en España",
-          "link": "https://www.20minutos.es/internacional/machado-gonzalez-urrutia-se-reencuentran-venezuela-tras-mas-dos-anos-exilio-excandidato-espana_7069552_0.html",
-          "position": 65,
-          "focus": "centra el relato en el reencuentro con Machado, sugiriendo continuidad de la alianza política sin detallar el objetivo electoral"
+          "headline": "Trump nombra a Michael Waltz, actual embajador ante la ONU, como nuevo secretario de prensa tras la salida de Levitt",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261205/trump-nombra-michael-waltz-actual-embajador-onu-nuevo-secretario-prensa-salida-levitt/1003744485054_0.html",
+          "position": 45,
+          "focus": "contextualiza el nombramiento con la salida de Levitt, centrado en el relevo institucional"
         }
       ],
-      "rango": 65,
-      "discrepancia": "alta",
+      "rango": 30,
+      "discrepancia": "media",
       "silenciosos": [
-        "La Vanguardia",
-        "eldiario.es"
+        "20minutos"
       ]
     },
     {
-      "neutral_headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección de la RAE tras no lograr mayoría en la primera votación",
-      "section": "Cultura",
+      "neutral_headline": "Un avión de combate F-16 de EE UU cae en el estrecho de Ormuz y su piloto es rescatado",
+      "section": "Internacional",
       "facts": [
-        "Inés Fernández-Ordóñez y Juan Luis Cebrián son los dos candidatos a dirigir la RAE",
-        "No se alcanzó mayoría en la primera votación",
-        "La disputa se resolverá la semana que viene, concretamente el jueves"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la semana que viene la dirección de la RAE al no alcanzarse una mayoría en la primera votación",
-          "link": "https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html",
-          "position": 50,
-          "focus": "Centra en la falta de mayoría como causa de la segunda vuelta, sitúa el hecho en el tiempo genérico 'la semana que viene'"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Fumata negra en la RAE: Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección",
-          "link": "https://www.abc.es/cultura/fumata-negra-rae-elegir-director-dentro-semana-20261203193454-nt.html",
-          "position": 50,
-          "focus": "Usa la expresión metafórica 'fumata negra' para describir la falta de resultado, mismo contenido factual"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección de la RAE el próximo jueves",
-          "link": "https://www.elespanol.com/el-cultural/letras/20261203/juan-luis-cebrian-ines-fernandez-ordonez-disputaran-direccion-rae-proximo-jueves/1003744483215_0.html",
-          "position": 50,
-          "focus": "Precisa la fecha exacta (el próximo jueves) sin mencionar la causa de la segunda votación"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Inés Fernández-Ordóñez y Juan Luis Cebrián, los dos candidatos a dirigir la RAE: se disputarán la presidencia",
-          "link": "https://www.20minutos.es/libros/ines-fernandez-ordonez-podria-ser-primera-mujer-que-dirige-rae-si-supera-pugna-con-juan-luis-cebrian_7069428_0.html",
-          "position": 50,
-          "focus": "Enfatiza que son 'los dos candidatos' y aclara que se disputan la presidencia, mismo hecho sin variación editorial"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "El Mundo",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "La computación cuántica y la IA aceleran la necesidad de migrar a la criptografía poscuántica",
-      "section": "Sociedad",
-      "facts": [
-        "El Pais señala que la IA representa una amenaza para la criptografía actual y explica cómo afecta a la vida cotidiana",
-        "El Mundo indica que los avances en criptografía impulsados por la IA generan temor a un 'día del Juicio Final' para el Bitcoin",
-        "La Vanguardia reporta que grandes tecnológicas instan a migrar hacia el cifrado poscuántico 'lo antes posible'",
-        "El Espanol advierte que el cifrado de todo internet está en riesgo y subraya la urgencia del salto a la criptografía poscuántica"
+        "Un F-16 de EE UU cayó cerca o sobre el estrecho de Ormuz",
+        "El piloto fue rescatado",
+        "Una embarcación no tripulada participó en el rescate, según eldiario.es"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "amenaza específica al Bitcoin",
-        "polo_b": "amenaza general a todo internet/infraestructura",
-        "resumen": "Los medios difieren en si enmarcan la amenaza cuántica/IA como un riesgo concreto para el Bitcoin o como una crisis general que afecta a todo internet y la vida cotidiana"
+        "polo_a": "accidente sin ambigüedad",
+        "polo_b": "causa incierta, posible derribo",
+        "resumen": "Mientras la mayoria describe el hecho como una caida o accidente sin mas, El Mundo plantea explicitamente la duda sobre si fue un derribo, un accidente o fuego amigo"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
-          "link": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
-          "position": 70,
-          "focus": "Destaca el impacto en la vida personal del usuario, con enfoque amplio y cercano; omite detalles técnicos sobre Bitcoin o empresas tecnológicas específicas"
+          "headline": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+          "link": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+          "position": 35,
+          "focus": "Centra el titular en el rescate del piloto, usando 'caida' como termino neutro que no sugiere derribo ni fuego amigo"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Los avances en criptografía impulsados por la IA despiertan el temor a un \"día del Juicio Final\" para el Bitcoin",
-          "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b119c6ce4d4d8ea588b4586.html",
-          "position": 10,
-          "focus": "Centra la amenaza en el Bitcoin, usando un lenguaje apocalíptico ('día del Juicio Final'); omite el impacto más amplio en otras infraestructuras digitales"
+          "headline": "El misterio del F-16 de EEUU caído en Ormuz: ¿derribo, accidente, o 'fuego amigo'?",
+          "link": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
+          "position": 75,
+          "focus": "Plantea abiertamente la incognita sobre la causa, incluyendo la posibilidad de derribo o fuego amigo, generando incertidumbre sobre el hecho"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Las grandes tecnológicas urgen a migrar hacia el cifrado poscuántico “lo antes posible”",
-          "link": "https://www.lavanguardia.com/vida/20261203/11699629/grandes-tecnologicas-urgen-inusual-comunicado-conjunto-migrar-cifrado-poscuantico-posible.html",
-          "position": 80,
-          "focus": "Resalta el llamado de las grandes tecnológicas a actuar con urgencia, poniendo el foco en la industria y la infraestructura global; omite menciones específicas a criptomonedas"
+          "outlet": "eldiario.es",
+          "headline": "Un F-16 de EEUU cae sobre el estrecho de Ormuz y una embarcación no tripulada ayuda a rescatar al piloto",
+          "link": "https://www.eldiario.es/internacional/f-16-eeuu-cae-estrecho-ormuz-embarcacion-no-tripulada-ayuda-rescatar-piloto_1_13718643.html",
+          "position": 35,
+          "focus": "Describe la caida del aparato y destaca un detalle tecnico del rescate (embarcacion no tripulada), sin especular sobre causas"
         },
         {
-          "outlet": "El Espanol",
-          "headline": "El cifrado de todo internet pende de un hilo: por qué es realmente urgente el salto a la criptografía poscuántica",
-          "link": "https://www.elespanol.com/omicrono/tecnologia/20261204/cifrado-internet-pende-hilo-realmente-urgente-salto-criptografia-poscuantica/1003744482689_0.html",
-          "position": 90,
-          "focus": "Enfatiza que todo internet está en riesgo, con tono de urgencia generalizada; omite el caso particular del Bitcoin"
+          "outlet": "20minutos",
+          "headline": "Un avión militar estadounidense se estrella en el estrecho de Ormuz y su piloto es rescatado",
+          "link": "https://www.20minutos.es/internacional/un-avion-militar-estadounidense-se-estrella-estrecho-ormuz-su-piloto-es-rescatado_7070096_0.html",
+          "position": 25,
+          "focus": "Usa 'se estrella', termino que implica mas claramente un accidente, y se centra en el rescate del piloto sin mencionar otras hipotesis"
         }
       ],
-      "rango": 80,
-      "discrepancia": "alta",
+      "rango": 50,
+      "discrepancia": "media",
       "silenciosos": [
-        "20minutos",
         "ABC",
-        "eldiario.es"
+        "El Espanol",
+        "La Vanguardia"
       ]
     }
   ]

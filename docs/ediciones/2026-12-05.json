@@ -1,0 +1,199 @@
+{
+  "fecha": "2026-12-05T13:39:48.973920+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "El PSOE aprueba su gestora liderada por Armengol, que pronuncia su primer discurso marcando la línea de oposición a PP y Vox",
+      "section": "Politica",
+      "facts": [
+        "El PSOE aprobó la gestora que pilota Francina Armengol",
+        "El Pais señala que la aprobación fue por unanimidad",
+        "Armengol pronunció su primer discurso al frente de la gestora",
+        "Armengol planteó hacer oposición defendiendo el legado del Gobierno de Sánchez, según El Mundo",
+        "Armengol utilizó la expresión 'pie en pared' frente a PP y Vox, según eldiario.es y El Espanol",
+        "ABC describe un desfile de barones socialistas en el acto",
+        "La Vanguardia recoge la frase de Armengol 'Nos tendrán enfrente' dirigida a PP y Vox",
+        "20minutos recoge la frase de Armengol 'Empezamos bien y terminaremos mejor'",
+        "El Espanol señala que Armengol reivindicó a Sánchez sin hacer autocrítica"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "cobertura crítica (puesta en escena, falta de autocrítica)",
+        "polo_b": "cobertura favorable (unidad y fortaleza genuinas)",
+        "resumen": "Algunos medios enmarcan el acto como una muestra sincera de unidad y determinación del PSOE, mientras otros insinúan que se trata de una puesta en escena sin autocrítica real"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+          "position": 55,
+          "focus": "Destaca la unanimidad interna y la apelación a defender la democracia; omite matices críticos sobre el tono del acto"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+          "link": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
+          "position": 50,
+          "focus": "Se centra en el mensaje de Armengol sobre defender el legado de Sánchez; reporte factual sin valoración explícita"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Un desfile de barones socialistas presumen de «unidad, consenso y legado»",
+          "link": "https://www.abc.es/espana/desfile-barones-socialistas-ante-mar-periodistas-presumiendo-20261205120940-nt.html",
+          "position": 20,
+          "focus": "Usa 'presumen de' para sugerir que la unidad mostrada es una puesta en escena de los barones, con tono escéptico"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El PSOE aprueba su gestora y Armengol promete \"pie en pared\" con PP y Vox: \"La gente nos necesita\"",
+          "link": "https://www.eldiario.es/politica/comite-federal-psoe-aprueba-unanimidad-nueva-gestora_1_13718938.html",
+          "position": 55,
+          "focus": "Resalta la postura combativa frente a PP y Vox y la apelación a la ciudadanía, en tono cercano al relato oficial"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+          "link": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
+          "position": 60,
+          "focus": "Enfatiza el mensaje de esperanza y confrontación de Armengol, con tono favorable hacia la nueva etapa"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
+          "link": "https://www.elespanol.com/espana/politica/20261205/gestora-entierra-sanchismo-orgullo-infinito-acusa-pp-querer-destruccion-psoe-no-vamos-olvidar/1003744485191_0.html",
+          "position": 20,
+          "focus": "Señala explícitamente la ausencia de autocrítica hacia la gestión de Sánchez, introduciendo un juicio crítico"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Armengol celebra la \"unidad\" del PSOE en su primer discurso al frente de la gestora: \"Empezamos bien y terminaremos mejor\"",
+          "link": "https://www.20minutos.es/nacional/armengol-celebra-unidad-psoe-su-primer-discurso-frente-gestora-empezamos-bien-terminaremos-mejor_7070149_0.html",
+          "position": 60,
+          "focus": "Centra el relato en la celebración de la unidad interna, con tono optimista y sin matices críticos"
+        }
+      ],
+      "rango": 40,
+      "discrepancia": "media",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Trump nombra a Mike Waltz, embajador ante la ONU, como nuevo secretario de prensa de la Casa Blanca",
+      "section": "Internacional",
+      "facts": [
+        "Donald Trump nombra a Mike (Michael) Waltz como secretario de prensa/portavoz de la Casa Blanca",
+        "Waltz es el actual embajador de EE.UU. ante la ONU",
+        "El cambio se produce a partir de enero (El Mundo)",
+        "Waltz protagonizó el escándalo conocido como 'Signalgate' (eldiario.es)",
+        "El nombramiento llega tras la salida de Levitt como portavoz (El Espanol)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "encuadre neutro del ascenso",
+        "polo_b": "encuadre que recuerda el escándalo previo",
+        "resumen": "la mayoría presenta el nombramiento sin más contexto, mientras eldiario.es recuerda explícitamente el episodio del 'Signalgate' que protagonizó Waltz"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+          "link": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
+          "position": 45,
+          "focus": "describe el nombramiento y el cargo previo de Waltz sin mencionar antecedentes polémicos"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Trump nombra a su embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca a partir de enero",
+          "link": "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html",
+          "position": 45,
+          "focus": "añade el dato temporal (a partir de enero) sin entrar en el historial de Waltz"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
+          "link": "https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html",
+          "position": 45,
+          "focus": "presenta la elección como noticia de nombramiento, foco en el cargo de embajador"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump nombra secretario de prensa a Mike Waltz, el embajador ante la ONU que protagonizó el escándalo del 'Signalgate'",
+          "link": "https://www.eldiario.es/internacional/trump-nombra-secretario-prensa-mike-waltz-embajador-onu-protagonizo-escandalo-signalgate_1_13718670.html",
+          "position": 75,
+          "focus": "destaca el pasado reciente de Waltz vinculado al 'Signalgate', introduciendo un matiz crítico sobre su idoneidad"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "De embajador ante la ONU a nuevo portavoz de la Casa Blanca: Trump nombra a Mike Waltz",
+          "link": "https://www.lavanguardia.com/internacional/20261205/11701599/trump-nombra-mike-waltz-nuevo-portavoz-casa-blanca.html",
+          "position": 45,
+          "focus": "resume la trayectoria de embajador a portavoz sin mencionar polémicas"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Trump nombra a Michael Waltz, actual embajador ante la ONU, como nuevo secretario de prensa tras la salida de Levitt",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261205/trump-nombra-michael-waltz-actual-embajador-onu-nuevo-secretario-prensa-salida-levitt/1003744485054_0.html",
+          "position": 45,
+          "focus": "contextualiza el nombramiento con la salida de Levitt, centrado en el relevo institucional"
+        }
+      ],
+      "rango": 30,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "Un avión de combate F-16 de EE UU cae en el estrecho de Ormuz y su piloto es rescatado",
+      "section": "Internacional",
+      "facts": [
+        "Un F-16 de EE UU cayó cerca o sobre el estrecho de Ormuz",
+        "El piloto fue rescatado",
+        "Una embarcación no tripulada participó en el rescate, según eldiario.es"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "accidente sin ambigüedad",
+        "polo_b": "causa incierta, posible derribo",
+        "resumen": "Mientras la mayoria describe el hecho como una caida o accidente sin mas, El Mundo plantea explicitamente la duda sobre si fue un derribo, un accidente o fuego amigo"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+          "link": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+          "position": 35,
+          "focus": "Centra el titular en el rescate del piloto, usando 'caida' como termino neutro que no sugiere derribo ni fuego amigo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El misterio del F-16 de EEUU caído en Ormuz: ¿derribo, accidente, o 'fuego amigo'?",
+          "link": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
+          "position": 75,
+          "focus": "Plantea abiertamente la incognita sobre la causa, incluyendo la posibilidad de derribo o fuego amigo, generando incertidumbre sobre el hecho"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Un F-16 de EEUU cae sobre el estrecho de Ormuz y una embarcación no tripulada ayuda a rescatar al piloto",
+          "link": "https://www.eldiario.es/internacional/f-16-eeuu-cae-estrecho-ormuz-embarcacion-no-tripulada-ayuda-rescatar-piloto_1_13718643.html",
+          "position": 35,
+          "focus": "Describe la caida del aparato y destaca un detalle tecnico del rescate (embarcacion no tripulada), sin especular sobre causas"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Un avión militar estadounidense se estrella en el estrecho de Ormuz y su piloto es rescatado",
+          "link": "https://www.20minutos.es/internacional/un-avion-militar-estadounidense-se-estrella-estrecho-ormuz-su-piloto-es-rescatado_7070096_0.html",
+          "position": 25,
+          "focus": "Usa 'se estrella', termino que implica mas claramente un accidente, y se centra en el rescate del piloto sin mencionar otras hipotesis"
+        }
+      ],
+      "rango": 50,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    }
+  ]
+}
