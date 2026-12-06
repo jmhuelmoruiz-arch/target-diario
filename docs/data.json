@@ -1,198 +1,357 @@
 {
-  "fecha": "2026-12-05T13:39:48.973920+00:00",
+  "fecha": "2026-12-06T13:52:23.023879+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "El PSOE aprueba su gestora liderada por Armengol, que pronuncia su primer discurso marcando la línea de oposición a PP y Vox",
+      "neutral_headline": "Feijóo avanza en un acuerdo de coalición con Vox mientras Sánchez se despide del Congreso",
       "section": "Politica",
       "facts": [
-        "El PSOE aprobó la gestora que pilota Francina Armengol",
-        "El Pais señala que la aprobación fue por unanimidad",
-        "Armengol pronunció su primer discurso al frente de la gestora",
-        "Armengol planteó hacer oposición defendiendo el legado del Gobierno de Sánchez, según El Mundo",
-        "Armengol utilizó la expresión 'pie en pared' frente a PP y Vox, según eldiario.es y El Espanol",
-        "ABC describe un desfile de barones socialistas en el acto",
-        "La Vanguardia recoge la frase de Armengol 'Nos tendrán enfrente' dirigida a PP y Vox",
-        "20minutos recoge la frase de Armengol 'Empezamos bien y terminaremos mejor'",
-        "El Espanol señala que Armengol reivindicó a Sánchez sin hacer autocrítica"
+        "Feijóo declaró que 'una coalición bien acordada da estabilidad a la nación' (El País, El Español)",
+        "El Mundo informa que PP y Vox buscan cerrar su acuerdo programático antes del 23 de diciembre",
+        "eldiario.es recoge que Feijóo confía en cerrar el acuerdo antes de Nochebuena, citando 'Espero que sí'",
+        "La Vanguardia señala que Feijóo prioriza un gobierno en coalición con Vox para lograr 'mayor estabilidad'",
+        "ABC informa que Sánchez se despidió del Congreso reivindicando su legado y anticipando un traspaso que calificó de 'ejemplar'"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "cobertura crítica (puesta en escena, falta de autocrítica)",
-        "polo_b": "cobertura favorable (unidad y fortaleza genuinas)",
-        "resumen": "Algunos medios enmarcan el acto como una muestra sincera de unidad y determinación del PSOE, mientras otros insinúan que se trata de una puesta en escena sin autocrítica real"
+        "polo_a": "Foco en la formación del nuevo gobierno Feijóo-Vox",
+        "polo_b": "Foco en el legado y despedida de Sánchez",
+        "resumen": "La mayoría de medios centra la noticia en las negociaciones de Feijóo con Vox para formar gobierno, mientras ABC elige destacar el discurso de despedida de Sánchez en el Congreso, situando a protagonistas distintos en el centro del relato."
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
-          "position": 55,
-          "focus": "Destaca la unanimidad interna y la apelación a defender la democracia; omite matices críticos sobre el tono del acto"
+          "headline": "Última hora de la actualidad política, en directo | Feijóo, sobre un Gobierno con Vox: “Una coalición bien acordada da estabilidad a la nación”",
+          "link": "https://elpais.com/espana/2026-12-06/ultima-hora-de-la-actualidad-politica-en-directo.html",
+          "position": 10,
+          "focus": "Cita textual de Feijóo sobre estabilidad con Vox; omite detalles de la despedida de Sánchez"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
-          "link": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
-          "position": 50,
-          "focus": "Se centra en el mensaje de Armengol sobre defender el legado de Sánchez; reporte factual sin valoración explícita"
+          "headline": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+          "link": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
+          "position": 15,
+          "focus": "Centra la noticia en el calendario del acuerdo PP-Vox antes del 23-D"
         },
         {
           "outlet": "ABC",
-          "headline": "Un desfile de barones socialistas presumen de «unidad, consenso y legado»",
-          "link": "https://www.abc.es/espana/desfile-barones-socialistas-ante-mar-periodistas-presumiendo-20261205120940-nt.html",
-          "position": 20,
-          "focus": "Usa 'presumen de' para sugerir que la unidad mostrada es una puesta en escena de los barones, con tono escéptico"
+          "headline": "Sánchez se despide del Congreso reivindicando su legado y anticipando un traspaso «ejemplar»",
+          "link": "https://www.abc.es/espana/sanchez-despide-congreso-reivindicando-legado-anticipando-traspaso-20261206124222-nt.html",
+          "position": 95,
+          "focus": "Destaca el discurso de Sánchez, su legado y el traspaso 'ejemplar'; omite el proceso Feijóo-Vox"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "El PSOE aprueba su gestora y Armengol promete \"pie en pared\" con PP y Vox: \"La gente nos necesita\"",
-          "link": "https://www.eldiario.es/politica/comite-federal-psoe-aprueba-unanimidad-nueva-gestora_1_13718938.html",
-          "position": 55,
-          "focus": "Resalta la postura combativa frente a PP y Vox y la apelación a la ciudadanía, en tono cercano al relato oficial"
+          "headline": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\"",
+          "link": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
+          "position": 15,
+          "focus": "Reproduce la confianza de Feijóo en cerrar el acuerdo antes de Nochebuena"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
-          "link": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
-          "position": 60,
-          "focus": "Enfatiza el mensaje de esperanza y confrontación de Armengol, con tono favorable hacia la nueva etapa"
+          "headline": "Feijóo prioriza formar un gobierno en coalición con Vox para lograr mayor “estabilidad”",
+          "link": "https://www.lavanguardia.com/politica/20261206/11702099/dia-de-la-constitucion-6-diciembre-actos-protocolo-reacciones-ultima-hora-hoy-en-directo.html",
+          "position": 12,
+          "focus": "Resalta la prioridad de Feijóo por la coalición y la 'estabilidad' buscada"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
-          "link": "https://www.elespanol.com/espana/politica/20261205/gestora-entierra-sanchismo-orgullo-infinito-acusa-pp-querer-destruccion-psoe-no-vamos-olvidar/1003744485191_0.html",
-          "position": 20,
-          "focus": "Señala explícitamente la ausencia de autocrítica hacia la gestión de Sánchez, introduciendo un juicio crítico"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Armengol celebra la \"unidad\" del PSOE en su primer discurso al frente de la gestora: \"Empezamos bien y terminaremos mejor\"",
-          "link": "https://www.20minutos.es/nacional/armengol-celebra-unidad-psoe-su-primer-discurso-frente-gestora-empezamos-bien-terminaremos-mejor_7070149_0.html",
-          "position": 60,
-          "focus": "Centra el relato en la celebración de la unidad interna, con tono optimista y sin matices críticos"
+          "headline": "Feijóo apuesta por tener a Vox en el Gobierno: \"Una coalición bien fundada y acordada da estabilidad a la nación\"",
+          "link": "https://www.elespanol.com/espana/politica/20261206/feijoo-apuesta-tener-vox-gobierno-coalicion-bien-fundada-acordada-da-estabilidad-nacion/1003744485726_0.html",
+          "position": 10,
+          "focus": "Repite la cita de Feijóo sobre una coalición 'bien fundada y acordada'"
         }
       ],
-      "rango": 40,
-      "discrepancia": "media",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Trump nombra a Mike Waltz, embajador ante la ONU, como nuevo secretario de prensa de la Casa Blanca",
-      "section": "Internacional",
-      "facts": [
-        "Donald Trump nombra a Mike (Michael) Waltz como secretario de prensa/portavoz de la Casa Blanca",
-        "Waltz es el actual embajador de EE.UU. ante la ONU",
-        "El cambio se produce a partir de enero (El Mundo)",
-        "Waltz protagonizó el escándalo conocido como 'Signalgate' (eldiario.es)",
-        "El nombramiento llega tras la salida de Levitt como portavoz (El Espanol)"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "encuadre neutro del ascenso",
-        "polo_b": "encuadre que recuerda el escándalo previo",
-        "resumen": "la mayoría presenta el nombramiento sin más contexto, mientras eldiario.es recuerda explícitamente el episodio del 'Signalgate' que protagonizó Waltz"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
-          "link": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
-          "position": 45,
-          "focus": "describe el nombramiento y el cargo previo de Waltz sin mencionar antecedentes polémicos"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Trump nombra a su embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca a partir de enero",
-          "link": "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html",
-          "position": 45,
-          "focus": "añade el dato temporal (a partir de enero) sin entrar en el historial de Waltz"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
-          "link": "https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html",
-          "position": 45,
-          "focus": "presenta la elección como noticia de nombramiento, foco en el cargo de embajador"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Trump nombra secretario de prensa a Mike Waltz, el embajador ante la ONU que protagonizó el escándalo del 'Signalgate'",
-          "link": "https://www.eldiario.es/internacional/trump-nombra-secretario-prensa-mike-waltz-embajador-onu-protagonizo-escandalo-signalgate_1_13718670.html",
-          "position": 75,
-          "focus": "destaca el pasado reciente de Waltz vinculado al 'Signalgate', introduciendo un matiz crítico sobre su idoneidad"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "De embajador ante la ONU a nuevo portavoz de la Casa Blanca: Trump nombra a Mike Waltz",
-          "link": "https://www.lavanguardia.com/internacional/20261205/11701599/trump-nombra-mike-waltz-nuevo-portavoz-casa-blanca.html",
-          "position": 45,
-          "focus": "resume la trayectoria de embajador a portavoz sin mencionar polémicas"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Trump nombra a Michael Waltz, actual embajador ante la ONU, como nuevo secretario de prensa tras la salida de Levitt",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261205/trump-nombra-michael-waltz-actual-embajador-onu-nuevo-secretario-prensa-salida-levitt/1003744485054_0.html",
-          "position": 45,
-          "focus": "contextualiza el nombramiento con la salida de Levitt, centrado en el relevo institucional"
-        }
-      ],
-      "rango": 30,
-      "discrepancia": "media",
+      "rango": 85,
+      "discrepancia": "alta",
       "silenciosos": [
         "20minutos"
       ]
     },
     {
-      "neutral_headline": "Un avión de combate F-16 de EE UU cae en el estrecho de Ormuz y su piloto es rescatado",
-      "section": "Internacional",
+      "neutral_headline": "Armengol pronuncia su discurso de despedida como presidenta del Congreso tras el cambio de mayoría parlamentaria",
+      "section": "Politica",
       "facts": [
-        "Un F-16 de EE UU cayó cerca o sobre el estrecho de Ormuz",
-        "El piloto fue rescatado",
-        "Una embarcación no tripulada participó en el rescate, según eldiario.es"
+        "Francina Armengol pronunció un discurso de despedida como presidenta del Congreso de los Diputados",
+        "En su discurso hizo referencia al cambio de mayoría parlamentaria tras las elecciones",
+        "Felicitó a la nueva mayoría parlamentaria, formada por PP y Vox según ABC",
+        "Reivindicó el uso de las lenguas cooficiales durante su mandato",
+        "Pidió que no se detenga el camino hacia una España 'diversa' o 'plural'",
+        "Advirtió sobre los riesgos del rechazo y la exclusión para la democracia"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "accidente sin ambigüedad",
-        "polo_b": "causa incierta, posible derribo",
-        "resumen": "Mientras la mayoria describe el hecho como una caida o accidente sin mas, El Mundo plantea explicitamente la duda sobre si fue un derribo, un accidente o fuego amigo"
+        "polo_a": "legitimación del cambio de poder",
+        "polo_b": "advertencia frente a la exclusión",
+        "resumen": "Los medios difieren en si enmarcan el discurso como una aceptación institucional y legítima del nuevo poder o como una advertencia velada sobre los riesgos que representa"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
-          "link": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
-          "position": 35,
-          "focus": "Centra el titular en el rescate del piloto, usando 'caida' como termino neutro que no sugiere derribo ni fuego amigo"
+          "headline": "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo",
+          "link": "https://elpais.com/espana/2026-12-06/armengol-apela-al-espiritu-de-1977-para-equipararlo-al-nuevo-cambio-de-ciclo-libre-y-legitimo.html",
+          "position": 15,
+          "focus": "Destaca la equiparación histórica con 1977 y presenta el cambio de mayoría como 'libre y legítimo', legitimando explícitamente la transición de poder; omite cualquier tono de advertencia"
         },
         {
           "outlet": "El Mundo",
-          "headline": "El misterio del F-16 de EEUU caído en Ormuz: ¿derribo, accidente, o 'fuego amigo'?",
-          "link": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
-          "position": 75,
-          "focus": "Plantea abiertamente la incognita sobre la causa, incluyendo la posibilidad de derribo o fuego amigo, generando incertidumbre sobre el hecho"
+          "headline": "Armengol felicita a la \"nueva mayoría parlamentaria\" y aboga por \"cerrar las brechas por las que se escapan la paz y la justicia\"",
+          "link": "https://www.elmundo.es/espana/2026/12/06/6b15283fe4d4d813728b4578.html",
+          "position": 35,
+          "focus": "Combina la felicitación a la nueva mayoría con un llamado a 'cerrar brechas', manteniendo un tono conciliador pero con matiz de cautela sobre paz y justicia"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Armengol felicita a PP y Vox en su último discurso y pide una «España plural»",
+          "link": "https://www.abc.es/espana/armengol-felicita-pp-vox-ultimo-discurso-pide-20261206122655-nt.html",
+          "position": 30,
+          "focus": "Nombra explícitamente a PP y Vox como destinatarios de la felicitación, enfatizando el aspecto protocolario e institucional del traspaso, con petición genérica de pluralidad"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Un F-16 de EEUU cae sobre el estrecho de Ormuz y una embarcación no tripulada ayuda a rescatar al piloto",
-          "link": "https://www.eldiario.es/internacional/f-16-eeuu-cae-estrecho-ormuz-embarcacion-no-tripulada-ayuda-rescatar-piloto_1_13718643.html",
-          "position": 35,
-          "focus": "Describe la caida del aparato y destaca un detalle tecnico del rescate (embarcacion no tripulada), sin especular sobre causas"
+          "headline": "Armengol se despide como presidenta del Congreso: \"No hay democracia que se sostenga con el rechazo y la exclusión\"",
+          "link": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
+          "position": 85,
+          "focus": "Centra el titular en la advertencia sobre rechazo y exclusión, sin mencionar la felicitación a la nueva mayoría, dando un tono crítico implícito hacia quienes asumen el poder"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Armengol reivindica la España \"diversa\" y el uso de las lenguas cooficiales como su legado: \"Que no se detenga este camino\"",
+          "link": "https://www.elespanol.com/espana/politica/20261206/armengol-reivindica-espana-diversa-uso-lenguas-cooficiales-legado-no-detenga-camino/1003744485689_0.html",
+          "position": 55,
+          "focus": "Pone el foco en el legado personal de Armengol (diversidad, lenguas cooficiales) más que en el traspaso de poder, con tono de continuidad pero sin explicitar hacia quién"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "El Ejército de EEUU ejecuta a Nidal Hasan, autor de la matanza de Fort Hood",
+      "section": "Internacional",
+      "facts": [
+        "El Ejército de Estados Unidos fusiló a Nidal Hasan",
+        "Nidal Hasan fue el autor de la matanza de Fort Hood en 2009",
+        "eldiario.es señala que es el primer fusilamiento militar desde la Segunda Guerra Mundial"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "sin atribución ideológica",
+        "polo_b": "motivación yihadista explícita",
+        "resumen": "El Español introduce la etiqueta 'yihadista' para calificar al autor, mientras el resto de medios se limitan a describir el hecho sin atribuir una motivación ideológica concreta"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+          "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
+          "position": 10,
+          "focus": "Se centra en la acción del Ejército y el hecho del fusilamiento, sin calificar la motivación del autor"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "EEUU fusila a Nidal Hasan, el responsable de la matanza de Fort Hood",
+          "link": "https://www.elmundo.es/internacional/2026/12/05/6b1468adfdddffc3248b459b.html",
+          "position": 10,
+          "focus": "Describe el fusilamiento y recuerda la matanza de Fort Hood, sin etiquetar motivos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Ejército de EEUU ejecuta a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial por el tiroteo de Fort Hood",
+          "link": "https://www.eldiario.es/internacional/ejercito-eeuu-ejecuta-nidal-hasan-primer-fusilamiento-militar-segunda-guerra-mundial-tiroteo-fort-hood_1_13719468.html",
+          "position": 15,
+          "focus": "Añade contexto histórico (primer fusilamiento militar desde la Segunda Guerra Mundial) sin atribuir ideología al autor"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Ejército de EEUU fusila al yihadista Nidal Hasan, autor de la masacre de la base de Fort Hood",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261205/ejercito-eeuu-fusila-yihadista-nidal-hasan-autor-masacre-base-fort-hood/1003744485459_0.html",
+          "position": 90,
+          "focus": "Incluye el calificativo 'yihadista', atribuyendo explícitamente una motivación ideológica al autor de la masacre"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Recuperación de cuerpos de migrantes tras naufragio en ruta hacia Canarias",
+      "section": "Sociedad",
+      "facts": [
+        "El País: se recuperaron dos cadáveres de los siete migrantes desaparecidos tras lanzarse al mar desde su embarcación para llegar a la costa",
+        "20minutos: se recuperaron dos cuerpos sin vida de los siete desaparecidos de una neumática rescatada en aguas de Gran Canaria",
+        "La Vanguardia: reporta desde el pueblo de origen de un cayuco en el que, según esta pieza, murieron más de 200 personas"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Recuperados dos cadáveres de los siete migrantes desaparecidos tras lanzarse desde su embarcación al mar para llegar a la costa",
+          "link": "https://elpais.com/espana/2026-12-06/recuperados-dos-cadaveres-de-los-siete-migrantes-desaparecidos-tras-lanzarse-desde-su-embarcacion-al-mar-para-llegar-a-la-costa.html",
+          "position": 50,
+          "focus": "Centra el hecho en la recuperación de cadáveres de los siete desaparecidos de una embarcación concreta, sin contexto adicional sobre el origen del viaje"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Viaje al pueblo de donde partió el cayuco en el que se ahogaron más de 200 personas",
+          "link": "https://www.lavanguardia.com/internacional/20261206/11701825/zarpan-ahogados.html",
+          "position": 50,
+          "focus": "Aporta un reportaje de contexto sobre el pueblo de salida de un cayuco con una cifra de fallecidos (más de 200) muy superior a la mencionada en las otras piezas, lo que sugiere podría tratarse de un suceso distinto o una cobertura más amplia del fenómeno migratorio"
         },
         {
           "outlet": "20minutos",
-          "headline": "Un avión militar estadounidense se estrella en el estrecho de Ormuz y su piloto es rescatado",
-          "link": "https://www.20minutos.es/internacional/un-avion-militar-estadounidense-se-estrella-estrecho-ormuz-su-piloto-es-rescatado_7070096_0.html",
-          "position": 25,
-          "focus": "Usa 'se estrella', termino que implica mas claramente un accidente, y se centra en el rescate del piloto sin mencionar otras hipotesis"
+          "headline": "Recuperan dos cuerpos sin vida de los siete desaparecidos de la neumática rescatada en aguas de Gran Canaria",
+          "link": "https://www.20minutos.es/canarias/recuperan-dos-cuerpos-sin-vida-los-siete-desaparecidos-neumatica-rescatada-aguas-gran-canaria_7070324_0.html",
+          "position": 50,
+          "focus": "Igual que El País, se centra en la recuperación de dos cuerpos de los siete desaparecidos de una neumática en Gran Canaria, con datos coincidentes de cifra y lugar"
         }
       ],
-      "rango": 50,
-      "discrepancia": "media",
+      "rango": 0,
+      "discrepancia": "baja",
       "silenciosos": [
         "ABC",
         "El Espanol",
-        "La Vanguardia"
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Israel mata al líder del brazo armado de Hamás en un ataque en el norte de Gaza",
+      "section": "Internacional",
+      "facts": [
+        "Israel atacó un edificio en el norte de la Franja de Gaza",
+        "El ataque mató al máximo responsable del brazo armado de Hamás",
+        "Según La Vanguardia, es el quinto líder militar de Hamás abatido desde 2023"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "eldiario.es",
+          "headline": "Israel mata al líder del brazo armado de Hamás en un ataque contra un edificio en el norte de Gaza",
+          "link": "https://www.eldiario.es/internacional/israel-mata-lider-brazo-armado-hamas-ataque-edificio-norte-gaza_1_13719774.html",
+          "position": 50,
+          "focus": "Describe el ataque y la ubicación, centrado en el hecho inmediato"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Israel mata al jefe militar de Hamas en Gaza, el quinto desde el 2023",
+          "link": "https://www.lavanguardia.com/internacional/20261206/11702094/israel-afirma-haber-matado-jefe-militar-hamas-gaza.html",
+          "position": 50,
+          "focus": "Añade contexto histórico al señalar que es el quinto líder militar abatido desde 2023"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Israel mata al máximo responsable del brazo armado de Hamás en un ataque contra el norte de la Franja de Gaza",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261206/israel-mata-maximo-responsable-brazo-armado-hamas-ataque-norte-franja-gaza/1003744485550_0.html",
+          "position": 50,
+          "focus": "Describe el ataque y la ubicación, centrado en el hecho inmediato"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "Debate sobre el avance de políticas y discurso de la derecha y la ultraderecha en España",
+      "section": "Politica",
+      "facts": [
+        "En Euskadi se percibe un freno al avance electoral de la derecha",
+        "Hay personas que expresan miedo a Vox y sus políticas, según El Pais",
+        "PP y Vox impulsan cambios en derechos sociales recién adquiridos, segun eldiario.es",
+        "Existen terminos como remigracion, deportacion y expulsion vinculados al debate migratorio, segun La Vanguardia"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "critica explicita al avance de la derecha/Vox",
+        "polo_b": "exposicion descriptiva/neutra del discurso de la derecha",
+        "resumen": "Los medios difieren en si denuncian abiertamente las politicas de PP/Vox o simplemente describen su discurso y efectos"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html",
+          "position": 30,
+          "focus": "Destaca Euskadi como excepcion y cita el miedo social a Vox, con enfoque en la resistencia ciudadana; omite detalle de propuestas concretas"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "PP y Vox impulsan una vuelta al pasado con la contrarreforma de derechos sociales recién adquiridos",
+          "link": "https://www.eldiario.es/sociedad/pp-vox-impulsan-vuelta-pasado-contrarreforma-derechos-sociales-recien-adquiridos_1_13715028.html",
+          "position": 10,
+          "focus": "Enmarca explicitamente las medidas de PP y Vox como una 'contrarreforma' y 'vuelta al pasado', juicio valorativo directo sobre derechos sociales; omite matices o justificaciones de esos partidos"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Remigración, deportación, expulsión",
+          "link": "https://www.lavanguardia.com/internacional/20261206/11701146/remigracion-deportacion-expulsion.html",
+          "position": 70,
+          "focus": "Enumera terminos del debate migratorio sin atribuir juicio explicito, presentando el vocabulario usado por la derecha de forma mas neutra o descriptiva; omite quien los usa o el contexto politico"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Un grupo de chavistas intenta sabotear la caravana de María Corina Machado durante una peregrinación católica en Venezuela",
+      "section": "Internacional",
+      "facts": [
+        "Un grupo identificado como chavista intentó boicotear/atacar la caravana de María Corina Machado",
+        "El hecho ocurrió durante una peregrinación católica vinculada a la Patrona de Venezuela",
+        "Según El Mundo y ABC, el intento de sabotaje no tuvo éxito"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Así fracasó el plan violento para boicotear a María Corina Machado en la Basílica de la Patrona de Venezuela",
+          "link": "https://www.elmundo.es/internacional/2026/12/06/6b14a12efdddff9d0c8b45b7.html",
+          "position": 50,
+          "focus": "Detalla el plan violento y su fracaso, centrando el relato en el intento frustrado de boicot"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El chavismo intenta sin éxito sabotear la campaña de María Corina Machado en Venezuela",
+          "link": "https://www.abc.es/internacional/grupos-chavistas-agreden-caravana-machado-peregrinacion-20261205173447-nt.html",
+          "position": 50,
+          "focus": "Resume el episodio como un sabotaje fallido del chavismo contra la campaña de Machado"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Un grupo de chavistas ataca la caravana de María Corina durante una peregrinación católica en Venezuela",
+          "link": "https://www.elespanol.com/mundo/america/20261205/caravana-maria-corina-machado-agredida-grupos-chavistas-peregrinacion-catolica/1003744485437_0.html",
+          "position": 50,
+          "focus": "Describe el ataque a la caravana durante la peregrinación, sin precisar si tuvo éxito o no"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
       ]
     }
   ]
