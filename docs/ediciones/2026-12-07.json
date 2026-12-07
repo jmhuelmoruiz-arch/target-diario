@@ -1,0 +1,629 @@
+{
+  "fecha": "2026-12-07T16:02:42.261834+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "El PP presenta al Gobierno un documento con exigencias para el traspaso de poder en funciones",
+      "section": "Politica",
+      "facts": [
+        "El PP exige a Sánchez conocer de antemano las decisiones que lleve en funciones al Consejo de Ministros (El País)",
+        "El Mundo cifra en 93 el número de exigencias de Feijóo a Sánchez, entre ellas no tocar el Estado, no indultar y una radiografía total de las cuentas",
+        "eldiario.es señala que el PP exige frenar gastos, no aprobar indultos y detalles de las cuentas de 2027",
+        "La Vanguardia confirma que el PP envió un documento con 93 exigencias para el traspaso de poder"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+          "position": 50,
+          "focus": "Centra en la exigencia de conocer de antemano las decisiones del Consejo de Ministros, sin mencionar el número total de exigencias"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
+          "link": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html",
+          "position": 50,
+          "focus": "Detalla el número exacto de exigencias (93) y ejemplos concretos como indultos y cuentas, ofreciendo mayor profundidad"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El PP exige al Gobierno en funciones frenar gastos, no aprobar indultos y los detalles de las cuentas de 2027",
+          "link": "https://www.eldiario.es/politica/pp-exige-gobierno-funciones-frenar-gastos-no-aprobar-nombramientos-indultos-detalles-cuentas-2027_1_13720711.html",
+          "position": 50,
+          "focus": "Resalta aspectos económicos y de gasto público, con referencia a las cuentas de 2027"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El PP envía al Gobierno un documento con 93 exigencias para el traspaso de poder",
+          "link": "https://www.lavanguardia.com/politica/20261207/11702542/pp-envia-gobierno-documento-93-exigencias-traspaso.html",
+          "position": 50,
+          "focus": "Informa de forma general sobre el envío del documento con 93 exigencias, sin detallar su contenido específico"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "Marlaska no recogerá su acta de diputado y regresa a la carrera judicial",
+      "section": "Politica",
+      "facts": [
+        "Marlaska renuncia a recoger su acta de diputado",
+        "El Pais afirma que volverá a la carrera judicial",
+        "El Mundo, ABC, eldiario.es y La Vanguardia afirman que se incorporará al Tribunal Supremo",
+        "El Espanol afirma que se incorporará al Tribunal Supremo antes de volver a la Audiencia Nacional"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Marlaska renuncia a recoger el acta de diputado y volverá a la carrera judicial",
+          "link": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html",
+          "position": 50,
+          "focus": "Destaca la renuncia al acta y el regreso general a la carrera judicial, sin precisar el destino concreto"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
+          "link": "https://www.elmundo.es/espana/2026/12/07/6b16a0f2e85eceb2488b4591.html",
+          "position": 50,
+          "focus": "Precisa que el destino es el Tribunal Supremo"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
+          "link": "https://www.abc.es/espana/marlaska-recogera-acta-diputado-ira-tribunal-supremo-20261207130709-nt.html",
+          "position": 50,
+          "focus": "Precisa que el destino es el Tribunal Supremo"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
+          "link": "https://www.eldiario.es/politica/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo_1_13721139.html",
+          "position": 50,
+          "focus": "Precisa que el destino es el Tribunal Supremo"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
+          "link": "https://www.lavanguardia.com/politica/20261207/11702704/marlaska-renuncia-acta-diputado-incorporara-tribunal-supremo.html",
+          "position": 50,
+          "focus": "Precisa que el destino es el Tribunal Supremo"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo antes de volver a la Audiencia Nacional",
+          "link": "https://www.elespanol.com/espana/politica/20261207/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo-volver-audiencia-nacional/1003744486290_0.html",
+          "position": 50,
+          "focus": "Añade un paso intermedio: el Tribunal Supremo antes de la Audiencia Nacional"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "PP y Vox anuncian una comisión de investigación sobre el sistema electoral e impugnarán el resultado de Melilla",
+      "section": "Politica",
+      "facts": [
+        "PP y Vox pactaron crear una comisión de investigación en el Congreso sobre las garantías del sistema electoral",
+        "PP y Vox impugnarán el resultado electoral de Melilla",
+        "El PSOE ganó en Melilla en los comicios del 29-N"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "relato neutro de la acción",
+        "polo_b": "relato que adopta la sospecha de fraude",
+        "resumen": "los medios varían entre narrar la decisión de PP y Vox de forma descriptiva o reflejar con más énfasis su discurso de irregularidades/fraude"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+          "position": 35,
+          "focus": "El Pais enmarca la medida como un cuestionamiento del sistema electoral por parte de PP y Vox tras su derrota, sugiriendo una lectura crítica de su iniciativa"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla",
+          "link": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html",
+          "position": 55,
+          "focus": "El Mundo reporta la comisión y cita entre comillas las 'irregularidades' alegadas por PP y Vox sobre la victoria del PSOE en Melilla, atribuyendo la acusación a las fuentes"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación de las garantías del sistema electoral",
+          "link": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
+          "position": 50,
+          "focus": "ABC describe de forma factual la impugnación y la creación de la comisión sin añadir calificativos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral",
+          "link": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
+          "position": 50,
+          "focus": "eldiario.es narra los hechos de manera neutra, centrada en las acciones anunciadas"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "PP y Vox acuerdan investigar el sistema electoral e impugnar la votación en Melilla",
+          "link": "https://www.lavanguardia.com/politica/20261207/11702564/pp-vox-acuerdan-impulsar-investigacion-sobre-irregularidades-electorales-censo.html",
+          "position": 50,
+          "focus": "La Vanguardia resume el acuerdo entre PP y Vox sin enfatizar la causa ni el juicio sobre el resultado"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "PP y Vox crearán una comisión para investigar las 'trampas' del sistema electoral e impugnarán el resultado de Melilla",
+          "link": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html",
+          "position": 75,
+          "focus": "El Español usa el término 'trampas' entre comillas, reforzando la narrativa de fraude electoral que impulsan PP y Vox"
+        }
+      ],
+      "rango": 40,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "'La bola negra' logra siete nominaciones a los Globos de Oro 2027",
+      "section": "Cultura",
+      "facts": [
+        "'La bola negra' obtuvo siete nominaciones a los Globos de Oro 2027",
+        "Entre las nominaciones están mejor película de drama, mejor película extranjera, mejor dirección y mejor guion",
+        "Penélope Cruz está nominada por 'La invitación' según eldiario.es y 20minutos",
+        "Javier Bardem también opta a un premio según 20minutos",
+        "La serie/película está dirigida por Los Javis según El Español"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "‘La bola negra’ triunfa con siete nominaciones a los Globos de Oro de 2027, incluidas mejor película de drama, extranjera, dirección y guion",
+          "link": "https://elpais.com/us/entretenimiento/2026-12-07/nominaciones-a-los-globos-de-oro-2027.html",
+          "position": 50,
+          "focus": "Detalla las categorías específicas de las nominaciones"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La bola negra hace historia en los Globos de Oro con siete nominaciones, entre ellas la de mejor película y mejor director",
+          "link": "https://www.elmundo.es/cultura/cine/2026/12/07/6b16a4b1e85ece9f018b4583.html",
+          "position": 50,
+          "focus": "Destaca el carácter histórico y menciona mejor película y director"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "'La bola negra' triunfa en las nominaciones a los Globos de Oro y optará a siete premios",
+          "link": "https://www.abc.es/play/cine/bola-negra-triunfa-nominaciones-globos-oro-optara-20261207142151-nt.html",
+          "position": 50,
+          "focus": "Resume el triunfo y el número de premios en juego"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "‘La bola negra’ hace historia en los Globos de Oro con 7 nominaciones y Penélope Cruz optará al premio por ‘La invitación’",
+          "link": "https://www.eldiario.es/cultura/cine/bola-negra-historia-globos-oro-xx-nominaciones-los-javis-penelope-cruz-optara-premio-invitacion_1_13721196.html",
+          "position": 50,
+          "focus": "Añade la nominación de Penélope Cruz por 'La invitación'"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "'La bola negra' logra siete nominaciones a los Globos de Oro",
+          "link": "https://www.lavanguardia.com/cultura/20261207/11702754/nominaciones-la-bola-negra-javis-globos-de-oro-2027.html",
+          "position": 50,
+          "focus": "Reporta de forma escueta el número de nominaciones"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Los Javis hacen historia con 'La bola negra': consiguen siete nominaciones a los Globos de Oro",
+          "link": "https://www.elespanol.com/el-cultural/cine/20261207/bola-negra-consigue-nominaciones-globos-oro/1003744486195_0.html",
+          "position": 50,
+          "focus": "Atribuye el logro a Los Javis como creadores"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "'La bola negra' hace historia en los Globos de Oro 2027 con siete nominaciones: Bardem y Penélope Cruz también optan a premios",
+          "link": "https://www.20minutos.es/cinemania/noticias/globos-oro-2027-directo-nominaciones-premios-cine-series_7070487_6.html",
+          "position": 50,
+          "focus": "Incluye además las nominaciones de Bardem y Cruz"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Los Reyes difunden su felicitación navideña con una foto familiar desde el Palacio de la Zarzuela",
+      "section": "Sociedad",
+      "facts": [
+        "Los Reyes Felipe VI y Letizia felicitaron la Navidad con una fotografía familiar",
+        "La imagen fue tomada en el Palacio de la Zarzuela",
+        "En la felicitación aparecen la princesa Leonor y la infanta Sofía",
+        "La felicitación incluye el mensaje 'serenidad y paz'",
+        "La imagen incluye una referencia a los reyes eméritos y dos burros de doña Sofía"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los Reyes felicitan la Navidad con una foto familiar en el Palacio de la Zarzuela y los eméritos, con la imagen de dos burros de doña Sofía",
+          "link": "https://elpais.com/gente/2026-12-07/los-reyes-felicitan-la-navidad-con-una-foto-familiar-en-el-palacio-de-la-zarzuela-y-los-emeritos-con-la-imagen-de-dos-burros-de-dona-sofia.html",
+          "position": 50,
+          "focus": "Destaca la presencia de los eméritos y el detalle curioso de los dos burros de doña Sofía en la imagen"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La felicitación navideña de los Reyes y sus hijas: «Serenidad y paz»",
+          "link": "https://www.abc.es/espana/casa-real/felicitacion-navidena-reyes-hijas-serenidad-paz-abordar-20261207103600-nt.html",
+          "position": 50,
+          "focus": "Centra el titular en el mensaje textual de la felicitación, 'serenidad y paz', y en las hijas de los Reyes"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El deseo de “serenidad y paz” del rey y los dos burritos de Sofía marcan la Navidad de Zarzuela",
+          "link": "https://www.lavanguardia.com/gente/casa-real/20261207/11702578/retrato-zarzuela-dos-asnos-felicitaciones-navidad-familia-real.html",
+          "position": 50,
+          "focus": "Combina el mensaje de 'serenidad y paz' con el detalle de los burritos de Sofía como elementos destacados"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Felipe VI y Letizia, junto a sus hijas, felicitan la Navidad desde el Palacio de la Zarzuela con una imagen inédita: los detalles",
+          "link": "https://www.elespanol.com/corazon/casas-reales/20261207/felipe-vi-letizia-junto-hijas-felicitan-navidad-palacio-zarzuela-imagen-inedita-detalles/1003744486015_0.html",
+          "position": 50,
+          "focus": "Resalta el carácter inédito de la imagen y promete detalles adicionales sin especificar cuáles"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Los Reyes, la princesa Leonor y la infanta Sofía felicitan la Navidad con una fotografía muy familiar",
+          "link": "https://www.20minutos.es/gente/los-reyes-princesa-leonor-infanta-sofia-felicitan-navidad-con-una-fotografia-familiar-otra-unos-burritos_7070488_0.html",
+          "position": 50,
+          "focus": "Enfatiza el carácter familiar de la fotografía, nombrando explícitamente a Leonor y Sofía"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Hernández de Cos presenta su hoja de ruta al frente del BCE centrada en el control de la inflación y la estabilidad de precios",
+      "section": "Economia",
+      "facts": [
+        "Hernández de Cos se pronunció sobre su gestión al frente del BCE",
+        "Afirmó que actuará con decisión o contundencia para garantizar la estabilidad de precios",
+        "El Mundo señala que calificó de 'crítico' que los países rebajen su deuda pública",
+        "eldiario.es recoge que dijo que combatir la inflación es la mejor contribución a la competitividad",
+        "20minutos destaca que priorizó la 'soberanía monetaria' y la anticipación a crisis económicas",
+        "ABC y La Vanguardia recogen que actuará 'con decisión' si la situación lo requiere"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Hernández de Cos se compromete con el control de la inflación: “En un mundo volátil, garantizar la estabilidad de precios es aún más importante”",
+          "link": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-detalla-ante-el-parlamento-europeo-sus-prioridades-al-frente-del-bce.html",
+          "position": 50,
+          "focus": "Destaca el compromiso genérico con la estabilidad de precios en un contexto volátil"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Así será la gestión de Hernández de Cos al frente del BCE: \"Actuar con contundencia\" ante la inflación y ve  \"crítico\" que los países rebajan su deuda pública",
+          "link": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
+          "position": 50,
+          "focus": "Añade el detalle sobre la deuda pública como aspecto crítico, ampliando el foco más allá de la inflación"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Hernández de Cos promete «actuar con decisión» en el BCE «si la situación lo requiere»",
+          "link": "https://www.abc.es/economia/hernandez-cos-promete-actuar-decision-bce-situacion-20261207154018-nt.html",
+          "position": 50,
+          "focus": "Resalta la condicionalidad de la actuación ('si la situación lo requiere')"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
+          "link": "https://www.eldiario.es/economia/hernandez-cos-marca-politica-frente-bce-mejor-contribucion-competitividad-combatir-inflacion_1_13721138.html",
+          "position": 50,
+          "focus": "Vincula la lucha contra la inflación con la competitividad económica"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "De Cos promete actuar con decisión desde el BCE para defender la estabilidad de precios",
+          "link": "https://www.lavanguardia.com/economia/20261207/11702621/cos-promete-actuar-decision-bce-defender-estabilidad-precios.html",
+          "position": 50,
+          "focus": "Resume el mensaje central sobre decisión y estabilidad de precios"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "De Cos promete mano dura contra la inflación al frente del BCE: \"Defenderé la estabilidad de precios con contundencia\"",
+          "link": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261207/cos-promete-mano-dura-inflacion-frente-bce-defendere-estabilidad-precios/1003744486395_0.html",
+          "position": 50,
+          "focus": "Usa la expresión 'mano dura' para enfatizar la firmeza del mensaje"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "De Cos exhibe músculo para presidir el BCE y prioriza la \"soberanía monetaria\", la estabilidad y anticiparse frente a crisis económicas",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cos-exhibe-ante-eurocamara-transversalidad-para-presidir-bce-prioriza-soberania-monetaria-estabilidad-anticipacion-frente-crisis_7070466_0.html",
+          "position": 50,
+          "focus": "Introduce el concepto de 'soberanía monetaria' y la prevención de crisis, ampliando el marco más allá de la inflación"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "SpaceX y Tesla cancelan las negociaciones de fusión",
+      "section": "Economia",
+      "facts": [
+        "SpaceX y Tesla iban a fusionarse",
+        "Las negociaciones de fusión han finalizado sin acuerdo",
+        "El Pais y 20minutos atribuyen el fracaso a discrepancias en las condiciones o la valoracion de la operacion"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
+          "link": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
+          "position": 50,
+          "focus": "Señala que la cancelacion se debio a discrepancias en las condiciones de la operacion"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Fracasan las negociaciones para la fusión entre SpaceX y Tesla",
+          "link": "https://www.elmundo.es/economia/empresas/2026/12/07/6b16a5d2fdddff37278b4586.html",
+          "position": 50,
+          "focus": "Se limita a constatar el fracaso de las negociaciones sin detallar la causa"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Tesla y SpaceX cancelan las negociaciones de fusión",
+          "link": "https://www.abc.es/economia/tesla-spacex-cancelan-negociaciones-fusion-20261207132112-nt.html",
+          "position": 50,
+          "focus": "Informa de la cancelacion de las negociaciones sin especificar motivo"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Tesla y SpaceX deciden romper las negociaciones para la fusión por los desacuerdos en la valoración",
+          "link": "https://www.20minutos.es/lainformacion/empresas/tesla-spacex-cancelan-fusion-fracaso-negociaciones_7070515_0.html",
+          "position": 50,
+          "focus": "Atribuye la ruptura a desacuerdos en la valoracion de la operacion"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Dos hombres mueren en sucesos violentos distintos durante la madrugada en el barrio de Tetuán, Madrid",
+      "section": "Sociedad",
+      "facts": [
+        "Dos hombres murieron en el distrito madrileño de Tetuán durante la misma madrugada",
+        "Uno de los fallecidos murió apuñalado",
+        "El otro falleció por disparos de arma de fuego",
+        "El Pais afirma que los dos homicidios no tienen relación entre sí",
+        "El Mundo situa el apuñalamiento junto a una discoteca y el tiroteo en un piso",
+        "El Espanol describe que la puñalada fue en el cuello y que los hechos ocurrieron en un lapso de 3 horas",
+        "20minutos indica que el apuñalado tenia 25 años y el tiroteado 65 años"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Un hombre muere tiroteado en su casa y otro apuñalado en Tetuán (Madrid) en dos homicidios de madrugada sin relación entre sí",
+          "link": "https://elpais.com/espana/madrid/2026-12-07/un-hombre-muere-tiroteado-en-su-casa-y-otro-apunalado-en-tetuan-madrid-en-dos-homicidios-de-madrugada-sin-relacion-entre-si.html",
+          "position": 50,
+          "focus": "Enfatiza que los dos crímenes son independientes entre sí, sin detallar edades ni ubicaciones precisas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Dos hombres mueren asesinados esta madrugada en el distrito madrileño de Tetuán, uno degollado junto a una discoteca y otro tiroteado en un piso",
+          "link": "https://www.elmundo.es/madrid/2026/12/07/6b16625de85ece7f7f8b4570.html",
+          "position": 50,
+          "focus": "Detalla la ubicación de cada crimen (junto a discoteca y en un piso) sin mencionar si están relacionados"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Dos muertos en el barrio de Tetuán en 3 horas: un joven apuñalado en el cuello y un hombre tiroteado",
+          "link": "https://www.elespanol.com/madrid/sociedad/20261207/muere-joven-anos-apunalado-cuello-tetuan-media-hora-maniobras-reanimacion/1003744486138_0.html",
+          "position": 50,
+          "focus": "Resalta la cercanía temporal de ambos sucesos (3 horas) y precisa que la puñalada fue en el cuello"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Dos sucesos en una misma noche sacuden el barrio de Tetuán: muere apuñalado un hombre de 25 años y otro de 65 es asesinado a disparos",
+          "link": "https://www.20minutos.es/madrid/asesinado-un-joven-25-anos-una-punalada-cuello-madrid_7070457_0.html",
+          "position": 50,
+          "focus": "Aporta las edades de las víctimas (25 y 65 años) sin pronunciarse sobre la relación entre los hechos"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Eisenkot anuncia la formación de un Gobierno alternativo para sustituir a Netanyahu, aunque sin contar con todos los votos necesarios",
+      "section": "Internacional",
+      "facts": [
+        "Eisenkot anuncia un Gobierno para reemplazar a Netanyahu",
+        "El objetivo es apartar a Netanyahu del poder",
+        "Eldiario.es señala que Eisenkot no tiene todos los votos necesarios",
+        "El Español indica que el Gobierno anunciado es en minoría y que Eisenkot busca ampliar apoyos",
+        "El Mundo indica que esto abre la vía a una investidura sin Netanyahu"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+          "link": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+          "position": 50,
+          "focus": "Anuncio general del Gobierno alternativo, sin detallar su solidez parlamentaria"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+          "link": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
+          "position": 50,
+          "focus": "Enfatiza que ya se ha formado Gobierno y que se abre la vía a una investidura, en una fase algo más avanzada"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Eisenkot irá a la investidura para apartar a Netanyahu del gobierno en Israel pese a no tener todos los votos",
+          "link": "https://www.eldiario.es/internacional/eisenkot-anuncia-sometera-investidura-pese-no-apoyos-asegurados_1_13720212.html",
+          "position": 50,
+          "focus": "Añade el dato de que faltan votos, reflejando una actualización más detallada sobre la situación parlamentaria"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Eisenkot presenta un gobierno para desbancar a Netanyahu",
+          "link": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html",
+          "position": 50,
+          "focus": "Presenta el anuncio como un hecho consumado orientado a desbancar a Netanyahu"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Eisenkot busca ampliar el apoyo a su coalición tras anunciar un Gobierno en minoría para poner fin a la era Netanyahu",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261207/eisenkot-busca-ampliar-apoyo-coalicion-anunciar-gobierno-minoria-poner-fin-netanyahu/1003744486475_0.html",
+          "position": 50,
+          "focus": "Incorpora la información más reciente: el Gobierno es en minoría y Eisenkot debe ampliar apoyos, mostrando la evolución posterior del proceso"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Detienen en Francia a un grupo de menores que planeaba secuestrar a Kylian Mbappé",
+      "section": "Deportes",
+      "facts": [
+        "El Mundo informa de seis jóvenes detenidos de entre 15 y 18 años cerca de París",
+        "ABC informa de cinco menores detenidos",
+        "El Español informa de que los detenidos tienen entre 15 y 18 años",
+        "La Vanguardia habla de una banda detenida sin especificar número",
+        "20minutos describe a los detenidos como una banda de adolescentes",
+        "El objetivo planeado era secuestrar al futbolista Kylian Mbappé"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Detienen cerca de París a seis jóvenes de entre 15 y 18 años que planeaban secuestrar a Mbappé",
+          "link": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/07/6b16aa13e4d4d82a538b4585.html",
+          "position": 50,
+          "focus": "Destaca la cifra de seis detenidos y el rango de edad, ubicación cercana a París"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Cinco menores detenidos por planear secuestrar a Mbappé",
+          "link": "https://www.abc.es/deportes/real-madrid/desarticulan-red-francia-pretendia-secuestrar-mbappe-detenidos-20261207115229-nt.html",
+          "position": 50,
+          "focus": "Destaca la cifra de cinco detenidos, sin mencionar ubicación"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Detenida una banda que pretendía secuestrar a Mbappé",
+          "link": "https://www.lavanguardia.com/deportes/real-madrid/20261207/11702624/detenida-banda-pretendia-secuestrar-mbappe.html",
+          "position": 50,
+          "focus": "Habla genéricamente de una banda detenida, sin precisar número ni edades"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Desarticulan en Francia una trama que planeaba el secuestro de Kylian Mbappé: los detenidos tienen entre 15 y 18 años",
+          "link": "https://www.elespanol.com/deportes/futbol/20261207/detenidos-jovenes-anos-trama-secuestros-robos-violencia-mbappe-lista/1003744486358_0.html",
+          "position": 50,
+          "focus": "Enfatiza la desarticulación de la trama y el rango de edad de los detenidos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Desarticulan una banda de adolescentes que planeaba secuestrar a Kylian Mbappé",
+          "link": "https://www.20minutos.es/deportes/futbol/desarticulan-una-banda-adolescentes-que-planeaba-secuestrar-kylian-mbappe_7070500_0.html",
+          "position": 50,
+          "focus": "Describe a los detenidos como adolescentes organizados en banda, sin cifra exacta"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Pais",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Tres piezas informativas sobre hechos distintos: el asedio a Kiev y la detención de Sito Miñanco",
+      "section": "Internacional",
+      "facts": [
+        "Kiev sufre ataques de drones rusos",
+        "Hay cortes de luz de hasta 18 horas al día en Kiev con temperaturas bajo cero",
+        "Sito Miñanco fue detenido de nuevo en Cambados por tráfico de drogas",
+        "Miñanco se había camuflado varios años en Algeciras vinculado a una ONG",
+        "La operación contra la red de Miñanco incluye detenidos de origen balcánico",
+        "La red investigada ya no se limita a conexiones con Colombia"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "ABC",
+          "headline": "El asedio ruso a Kiev: ataques de drones y sin luz 18 horas al día con temperaturas bajo cero",
+          "link": "https://www.abc.es/internacional/asedio-ruso-kiev-ataques-drones-luz-horas-20261207010307-nt.html",
+          "position": 50,
+          "focus": "Describe la situación de asedio en Kiev: drones rusos y cortes eléctricos prolongados con frío extremo."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Sito Miñanco, detenido de nuevo en Cambados por tráfico de drogas: se camufló varios años en Algeciras con una ONG",
+          "link": "https://www.elespanol.com/espana/tribunales/20261207/sito-minanco-detenido-nuevo-cambados-trafico-drogas-camuflo-varios-anos-algeciras-ong/1003744485914_0.html",
+          "position": 50,
+          "focus": "Se centra en la figura de Sito Miñanco, su detención y su ocultamiento previo vinculado a una ONG."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La red de Sito Miñanco ya no apunta solo a Colombia: detenidos varios traficantes balcánicos en la operación",
+          "link": "https://www.20minutos.es/nacional/red-sito-minanco-ya-no-apunta-solo-colombia-detenidos-varios-traficantes-balcanicos-operacion-contra-narco_7070545_0.html",
+          "position": 50,
+          "focus": "Pone el foco en la expansión internacional de la red de Miñanco, con detenidos balcánicos."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
