@@ -1,46 +1,219 @@
 {
-  "fecha": "2026-12-07T16:02:42.261834+00:00",
+  "fecha": "2026-12-08T15:53:02.554219+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "El PP presenta al Gobierno un documento con exigencias para el traspaso de poder en funciones",
-      "section": "Politica",
+      "neutral_headline": "AfD logra la presidencia de Sajonia-Anhalt, primer gobierno regional de este partido en Alemania desde 1945",
+      "section": "Internacional",
       "facts": [
-        "El PP exige a Sánchez conocer de antemano las decisiones que lleve en funciones al Consejo de Ministros (El País)",
-        "El Mundo cifra en 93 el número de exigencias de Feijóo a Sánchez, entre ellas no tocar el Estado, no indultar y una radiografía total de las cuentas",
-        "eldiario.es señala que el PP exige frenar gastos, no aprobar indultos y detalles de las cuentas de 2027",
-        "La Vanguardia confirma que el PP envió un documento con 93 exigencias para el traspaso de poder"
+        "AfD obtiene la presidencia regional de Sajonia-Anhalt",
+        "Es el primer gobierno regional de este partido en Alemania",
+        "Según los medios, no ocurría algo similar desde 1945 o desde el fin de la Segunda Guerra Mundial",
+        "El Mundo describe el hecho como una ruptura del cordón sanitario político"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "extrema derecha / ultraderecha (etiqueta explícita)",
+        "polo_b": "derecha radical (etiqueta suavizada)",
+        "resumen": "los medios difieren en la intensidad del calificativo usado para definir a AfD, desde 'extrema derecha/ultraderecha' hasta el más moderado 'derecha radical'"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+          "link": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+          "position": 10,
+          "focus": "usa 'extrema derecha' de forma directa, centrado en el hito histórico desde 1945"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+          "link": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
+          "position": 8,
+          "focus": "usa 'ultraderechista' y añade el marco de ruptura del cordón sanitario, reforzando la lectura de anomalía democrática"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La derecha radical de AfD consigue su primer Gobierno regional en Alemania",
+          "link": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html",
+          "position": 75,
+          "focus": "opta por 'derecha radical', una etiqueta más suave que evita el término 'extrema derecha'"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La ultraderecha alemana consigue en Sajonia-Anhalt su primer gobierno regional desde la Segunda Guerra Mundial",
+          "link": "https://www.eldiario.es/internacional/ultraderecha-alemana-gobierno-regional-primera-vez-segunda-guerra-mundial_1_13722195.html",
+          "position": 10,
+          "focus": "usa 'ultraderecha' y sitúa el hecho en el contexto histórico de la Segunda Guerra Mundial"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La ultraderecha llega al poder por primera vez desde 1945 en Alemania",
+          "link": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html",
+          "position": 10,
+          "focus": "usa 'ultraderecha' de forma directa, centrado en el hito de 1945"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La extrema derecha gobernará en Alemania por primera vez desde 1945: AfD presidirá en Sajonia-Anhalt",
+          "link": "https://www.elespanol.com/mundo/europa/20261208/afd-no-logra-apoyos-gobernar-sajonia-anhalt-ulrich-siegmund-enfrentara-segunda-votacion-dias/1003744486801_0.html",
+          "position": 10,
+          "focus": "usa 'extrema derecha' y detalla el partido y la región"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La AfD alemana consigue el primer gobierno regional de ultraderecha desde la Segunda Guerra Mundial",
+          "link": "https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html",
+          "position": 10,
+          "focus": "usa 'ultraderecha' y enfatiza el carácter histórico del hecho"
+        }
+      ],
+      "rango": 67,
+      "discrepancia": "alta",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU y descarta presentarse a la presidencia",
+      "section": "Internacional",
+      "facts": [
+        "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU",
+        "Descarta presentarse a la presidencia de EEUU",
+        "El Mundo señala que busca suceder al líder demócrata en el Senado",
+        "La Vanguardia y El Español precisan que la candidatura al Senado sería en 2028"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+          "headline": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la presidencia",
+          "link": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
           "position": 50,
-          "focus": "Centra en la exigencia de conocer de antemano las decisiones del Consejo de Ministros, sin mencionar el número total de exigencias"
+          "focus": "Anuncia candidatura al Senado y descarta presidencia, sin mencionar año ni liderazgo concreto"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
-          "link": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html",
+          "headline": "Alexandria Ocasio-Cortez se postula para suceder al líder demócrata en el Senado y descarta la carrera presidencial",
+          "link": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html",
           "position": 50,
-          "focus": "Detalla el número exacto de exigencias (93) y ejemplos concretos como indultos y cuentas, ofreciendo mayor profundidad"
+          "focus": "Añade que busca suceder al líder demócrata en el Senado, descarta presidencia"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "El PP exige al Gobierno en funciones frenar gastos, no aprobar indultos y los detalles de las cuentas de 2027",
-          "link": "https://www.eldiario.es/politica/pp-exige-gobierno-funciones-frenar-gastos-no-aprobar-nombramientos-indultos-detalles-cuentas-2027_1_13720711.html",
+          "headline": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU y aparca la carrera presidencial",
+          "link": "https://www.eldiario.es/internacional/alexandria-ocasio-cortez-anuncia-candidatura-senado-aparca-carrera-presidencial_1_13722685.html",
           "position": 50,
-          "focus": "Resalta aspectos económicos y de gasto público, con referencia a las cuentas de 2027"
+          "focus": "Anuncia candidatura al Senado y aparca (no descarta definitivamente) la carrera presidencial"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "El PP envía al Gobierno un documento con 93 exigencias para el traspaso de poder",
-          "link": "https://www.lavanguardia.com/politica/20261207/11702542/pp-envia-gobierno-documento-93-exigencias-traspaso.html",
+          "headline": "La progresista Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EE.UU. en el 2028",
+          "link": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html",
           "position": 50,
-          "focus": "Informa de forma general sobre el envío del documento con 93 exigencias, sin detallar su contenido específico"
+          "focus": "Centra el titular en la fecha concreta (2028) y califica a AOC como progresista"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Ocasio-Cortez anuncia que se postulará como senadora en 2028 y renuncia a ser candidata a la presidencia de EEUU",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261208/ocasio-cortez-anuncia-postulara-senadora-renuncia-candidata-presidencia-eeuu/1003744486961_0.html",
+          "position": 50,
+          "focus": "Combina el anuncio de candidatura al Senado en 2028 con la renuncia a la presidencia"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Alexandria Ocasio-Cortez anuncia que no se presentará a la Casa Blanca y será candidata al Senado en EEUU",
+          "link": "https://www.20minutos.es/internacional/alexandra-ocasio-cortez-descarta-presentarse-casa-blanca-anuncia-su-candidatura-senado-eeuu_7070802_0.html",
+          "position": 50,
+          "focus": "Invierte el orden: primero destaca que no irá a la Casa Blanca, luego la candidatura al Senado"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Distintas noticias de actualidad política y judicial en España",
+      "section": "Politica",
+      "facts": [
+        "Un juez en activo pidió públicamente firmas contra el ministro Marlaska, diciéndole que es 'un hombre mayor' con poco tiempo de vida profesional",
+        "Feijóo exigió a Sánchez los nombres y las cantidades de los 100 mayores beneficiarios de los Fondos UE",
+        "Page comentó que la UCO pide investigar a Pedro Sánchez por las 'cloacas del PSOE', señalando que en España es posible que los culpables queden libres",
+        "Robles, como jueza del Supremo, votó que un Gobierno en funciones no podía indultar, y ahora decidirá sobre el caso de García Ortiz"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
+          "link": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html",
+          "position": 50,
+          "focus": "Centra la atención en la crítica de un juez contra Marlaska, sin relación directa con las otras noticias"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Feijóo exige a Sánchez los nombres de los 100 mayores agraciados con los Fondos UE y los importes recibidos",
+          "link": "https://www.elmundo.es/espana/2026/12/07/6b16d3ba21efa0cf278b4576.html",
+          "position": 50,
+          "focus": "Se enfoca en la petición de Feijóo sobre transparencia en fondos europeos"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Page, sobre que la UCO pida investigar a Pedro Sánchez por las cloacas del PSOE: «En España es bastante posible que culpables queden libres»",
+          "link": "https://www.abc.es/play/television/noticias/page-sobre-uco-quiera-investigar-pedro-sanchez-20261208125529-nt.html",
+          "position": 50,
+          "focus": "Recoge la opinión de Page sobre la investigación de la UCO a Sánchez"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Robles votó como jueza del Supremo que un Gobierno en funciones no podía indultar pero decidirá sobre García Ortiz",
+          "link": "https://www.elespanol.com/espana/politica/20261208/robles-voto-jueza-supremo-gobierno-funciones-no-podia-indultar-decidira-garcia-ortiz/1003744486266_0.html",
+          "position": 50,
+          "focus": "Destaca la trayectoria judicial de Robles y su papel futuro en el caso García Ortiz"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Trump amenaza con retirar tropas de Europa y ayuda a Ucrania si demócratas no evitan un cierre de Gobierno",
+      "section": "Internacional",
+      "facts": [
+        "Trump advirtió con retirar las tropas estadounidenses de Europa",
+        "La amenaza incluye también suspender la ayuda a Ucrania",
+        "La condición está vinculada a la aprobación de los presupuestos y evitar un shutdown o cierre parcial del Gobierno",
+        "Un hombre rescató en el mar a un migrante que llevaba más de un día nadando"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El hombre que rescató del mar a un migrante que llevaba más de un día nadando: “Llamarlos invasores me parece sencillamente insoportable”",
+          "link": "https://elpais.com/espana/2026-12-08/el-hombre-que-rescato-del-mar-a-un-migrante-que-llevaba-mas-de-un-dia-nadando-llamar-a-esta-gente-invasores-me-parece-sencillamente-insoportable.html",
+          "position": 50,
+          "focus": "Pieza sobre un hecho distinto (rescate de un migrante en el mar), no comparable con la noticia de Trump; destaca el testimonio humano del rescatador y su rechazo a la retórica de 'invasores'."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump amenaza con retirar las tropas de Europa y la ayuda a Ucrania si los demócratas no aprueban sus cuentas y evitan otro 'shutdown'",
+          "link": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
+          "position": 50,
+          "focus": "Reporta la amenaza de Trump centrando la condición en que los demócratas aprueben las cuentas y eviten el shutdown; no usa comillas en el verbo condicional."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Trump amenaza con retirar las tropas en Europa y la ayuda a Kiev si los demócratas \"fuerzan\" el cierre parcial del Gobierno",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261207/trump-amenaza-retirar-tropas-europa-ayuda-kiev-democratas-causan-cierre-parcial-gobierno/1003744486611_0.html",
+          "position": 50,
+          "focus": "Reporta la misma amenaza de Trump pero entrecomilla 'fuerzan', marcando que es una atribución textual de Trump sobre la causa del cierre."
         }
       ],
       "rango": 0,
@@ -48,363 +221,144 @@
       "silenciosos": [
         "20minutos",
         "ABC",
-        "El Espanol"
+        "El Mundo",
+        "La Vanguardia"
       ]
     },
     {
-      "neutral_headline": "Marlaska no recogerá su acta de diputado y regresa a la carrera judicial",
-      "section": "Politica",
+      "neutral_headline": "Tres piezas informativas sin relación temática entre sí",
+      "section": "Sociedad",
       "facts": [
-        "Marlaska renuncia a recoger su acta de diputado",
-        "El Pais afirma que volverá a la carrera judicial",
-        "El Mundo, ABC, eldiario.es y La Vanguardia afirman que se incorporará al Tribunal Supremo",
-        "El Espanol afirma que se incorporará al Tribunal Supremo antes de volver a la Audiencia Nacional"
+        "Más de 200 teletrabajadores se han instalado en Benarrabá, un pueblo de Málaga (El País)",
+        "Se realiza un entrenamiento relacionado con el manejo de robots militares en Ucrania (El Mundo)",
+        "Sito Miñanco y otras 13 personas detenidas en una operación antidroga en Cambados pasan a disposición judicial este martes (eldiario.es)"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Marlaska renuncia a recoger el acta de diputado y volverá a la carrera judicial",
-          "link": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html",
+          "headline": "Una historia de éxito: más de 200 teletrabajadores de medio planeta revolucionan Benarrabá, un pequeño pueblo de Málaga",
+          "link": "https://elpais.com/espana/2026-12-08/una-historia-de-exito-mas-de-200-teletrabajadores-de-medio-planeta-revolucionan-benarraba-un-pequeno-pueblo-de-malaga.html",
           "position": 50,
-          "focus": "Destaca la renuncia al acta y el regreso general a la carrera judicial, sin precisar el destino concreto"
+          "focus": "Destaca el impacto positivo del teletrabajo en la repoblación de un pueblo malagueño; no trata otros temas."
         },
         {
           "outlet": "El Mundo",
-          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-          "link": "https://www.elmundo.es/espana/2026/12/07/6b16a0f2e85eceb2488b4591.html",
+          "headline": "Entrenándose para manejar el ejército de robots de Ucrania",
+          "link": "https://www.elmundo.es/internacional/2026/12/07/6b12929521efa005248b45bb.html",
           "position": 50,
-          "focus": "Precisa que el destino es el Tribunal Supremo"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-          "link": "https://www.abc.es/espana/marlaska-recogera-acta-diputado-ira-tribunal-supremo-20261207130709-nt.html",
-          "position": 50,
-          "focus": "Precisa que el destino es el Tribunal Supremo"
+          "focus": "Se centra en el entrenamiento militar con robots en el contexto de la guerra de Ucrania; no menciona otros hechos."
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-          "link": "https://www.eldiario.es/politica/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo_1_13721139.html",
+          "headline": "Sito Miñanco y otros 13 detenidos en una operación antidroga en Cambados pasan este martes a disposición judicial",
+          "link": "https://www.eldiario.es/galicia/sito-minanco-13-detenidos-operacion-antidroga-cambados-pasan-martes-disposicion-judicial_1_13722271.html",
           "position": 50,
-          "focus": "Precisa que el destino es el Tribunal Supremo"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-          "link": "https://www.lavanguardia.com/politica/20261207/11702704/marlaska-renuncia-acta-diputado-incorporara-tribunal-supremo.html",
-          "position": 50,
-          "focus": "Precisa que el destino es el Tribunal Supremo"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo antes de volver a la Audiencia Nacional",
-          "link": "https://www.elespanol.com/espana/politica/20261207/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo-volver-audiencia-nacional/1003744486290_0.html",
-          "position": 50,
-          "focus": "Añade un paso intermedio: el Tribunal Supremo antes de la Audiencia Nacional"
+          "focus": "Informa sobre una operación antidroga y la situación judicial de los detenidos; no aborda otros asuntos."
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
-        "20minutos"
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
       ]
     },
     {
-      "neutral_headline": "PP y Vox anuncian una comisión de investigación sobre el sistema electoral e impugnarán el resultado de Melilla",
-      "section": "Politica",
+      "neutral_headline": "Un hombre apuñala a su mujer y a su hijo de 9 años en una vivienda de Leganés",
+      "section": "Sociedad",
       "facts": [
-        "PP y Vox pactaron crear una comisión de investigación en el Congreso sobre las garantías del sistema electoral",
-        "PP y Vox impugnarán el resultado electoral de Melilla",
-        "El PSOE ganó en Melilla en los comicios del 29-N"
+        "Un hombre apuñaló a su mujer y a su hijo de nueve años en una vivienda de Leganés",
+        "El hombre fue detenido tras el ataque, según El Mundo",
+        "La mujer y el hijo resultaron heridos graves, según 20minutos",
+        "En León murió un hombre y una mujer resultó herida tras un incendio en un piso, según El País"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "relato neutro de la acción",
-        "polo_b": "relato que adopta la sospecha de fraude",
-        "resumen": "los medios varían entre narrar la decisión de PP y Vox de forma descriptiva o reflejar con más énfasis su discurso de irregularidades/fraude"
+        "polo_a": "foco en el agresor",
+        "polo_b": "foco en las víctimas",
+        "resumen": "Los medios eligen situar como protagonista del titular al agresor detenido o a la mujer e hijo heridos."
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
-          "position": 35,
-          "focus": "El Pais enmarca la medida como un cuestionamiento del sistema electoral por parte de PP y Vox tras su derrota, sugiriendo una lectura crítica de su iniciativa"
+          "headline": "Muere un hombre y una mujer sale herida tras un incendio en un piso en León",
+          "link": "https://elpais.com/espana/2026-12-08/muere-un-hombre-y-una-mujer-sale-herida-tras-un-incendio-en-un-piso-en-leon.html",
+          "position": 50,
+          "focus": "Relata un suceso distinto (incendio mortal en León) sin relación aparente con el caso de Leganés."
         },
         {
           "outlet": "El Mundo",
-          "headline": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla",
-          "link": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html",
-          "position": 55,
-          "focus": "El Mundo reporta la comisión y cita entre comillas las 'irregularidades' alegadas por PP y Vox sobre la victoria del PSOE en Melilla, atribuyendo la acusación a las fuentes"
+          "headline": "Detenido tras apuñalar a su mujer y a su hijo de nueve años en Leganés",
+          "link": "https://www.elmundo.es/madrid/2026/12/08/6b17ea52fc6c83574a8b456f.html",
+          "position": 20,
+          "focus": "Centra el titular en la detención del agresor, nombrándolo como sujeto de la acción."
         },
         {
           "outlet": "ABC",
-          "headline": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación de las garantías del sistema electoral",
-          "link": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-          "position": 50,
-          "focus": "ABC describe de forma factual la impugnación y la creación de la comisión sin añadir calificativos"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral",
-          "link": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
-          "position": 50,
-          "focus": "eldiario.es narra los hechos de manera neutra, centrada en las acciones anunciadas"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "PP y Vox acuerdan investigar el sistema electoral e impugnar la votación en Melilla",
-          "link": "https://www.lavanguardia.com/politica/20261207/11702564/pp-vox-acuerdan-impulsar-investigacion-sobre-irregularidades-electorales-censo.html",
-          "position": 50,
-          "focus": "La Vanguardia resume el acuerdo entre PP y Vox sin enfatizar la causa ni el juicio sobre el resultado"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "PP y Vox crearán una comisión para investigar las 'trampas' del sistema electoral e impugnarán el resultado de Melilla",
-          "link": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html",
-          "position": 75,
-          "focus": "El Español usa el término 'trampas' entre comillas, reforzando la narrativa de fraude electoral que impulsan PP y Vox"
-        }
-      ],
-      "rango": 40,
-      "discrepancia": "media",
-      "silenciosos": [
-        "20minutos"
-      ]
-    },
-    {
-      "neutral_headline": "'La bola negra' logra siete nominaciones a los Globos de Oro 2027",
-      "section": "Cultura",
-      "facts": [
-        "'La bola negra' obtuvo siete nominaciones a los Globos de Oro 2027",
-        "Entre las nominaciones están mejor película de drama, mejor película extranjera, mejor dirección y mejor guion",
-        "Penélope Cruz está nominada por 'La invitación' según eldiario.es y 20minutos",
-        "Javier Bardem también opta a un premio según 20minutos",
-        "La serie/película está dirigida por Los Javis según El Español"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "‘La bola negra’ triunfa con siete nominaciones a los Globos de Oro de 2027, incluidas mejor película de drama, extranjera, dirección y guion",
-          "link": "https://elpais.com/us/entretenimiento/2026-12-07/nominaciones-a-los-globos-de-oro-2027.html",
-          "position": 50,
-          "focus": "Detalla las categorías específicas de las nominaciones"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "La bola negra hace historia en los Globos de Oro con siete nominaciones, entre ellas la de mejor película y mejor director",
-          "link": "https://www.elmundo.es/cultura/cine/2026/12/07/6b16a4b1e85ece9f018b4583.html",
-          "position": 50,
-          "focus": "Destaca el carácter histórico y menciona mejor película y director"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "'La bola negra' triunfa en las nominaciones a los Globos de Oro y optará a siete premios",
-          "link": "https://www.abc.es/play/cine/bola-negra-triunfa-nominaciones-globos-oro-optara-20261207142151-nt.html",
-          "position": 50,
-          "focus": "Resume el triunfo y el número de premios en juego"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "‘La bola negra’ hace historia en los Globos de Oro con 7 nominaciones y Penélope Cruz optará al premio por ‘La invitación’",
-          "link": "https://www.eldiario.es/cultura/cine/bola-negra-historia-globos-oro-xx-nominaciones-los-javis-penelope-cruz-optara-premio-invitacion_1_13721196.html",
-          "position": 50,
-          "focus": "Añade la nominación de Penélope Cruz por 'La invitación'"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "'La bola negra' logra siete nominaciones a los Globos de Oro",
-          "link": "https://www.lavanguardia.com/cultura/20261207/11702754/nominaciones-la-bola-negra-javis-globos-de-oro-2027.html",
-          "position": 50,
-          "focus": "Reporta de forma escueta el número de nominaciones"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Los Javis hacen historia con 'La bola negra': consiguen siete nominaciones a los Globos de Oro",
-          "link": "https://www.elespanol.com/el-cultural/cine/20261207/bola-negra-consigue-nominaciones-globos-oro/1003744486195_0.html",
-          "position": 50,
-          "focus": "Atribuye el logro a Los Javis como creadores"
+          "headline": "Un hombre acuchilla a su mujer e hijo de 9 años en su vivienda de Leganés",
+          "link": "https://www.abc.es/espana/madrid/hombre-acuchilla-mujer-hijo-anos-vivienda-leganes-20261208121352-nt.html",
+          "position": 15,
+          "focus": "Pone al hombre como sujeto activo de la frase, destacando su acción violenta."
         },
         {
           "outlet": "20minutos",
-          "headline": "'La bola negra' hace historia en los Globos de Oro 2027 con siete nominaciones: Bardem y Penélope Cruz también optan a premios",
-          "link": "https://www.20minutos.es/cinemania/noticias/globos-oro-2027-directo-nominaciones-premios-cine-series_7070487_6.html",
-          "position": 50,
-          "focus": "Incluye además las nominaciones de Bardem y Cruz"
+          "headline": "Una mujer y su hijo de 9 años, heridos graves tras ser apuñalados por un hombre en una vivienda de Leganés",
+          "link": "https://www.20minutos.es/madrid/una-mujer-su-hijo-9-anos-heridos-graves-tras-ser-agredidos-con-un-arma-blanca-por-un-hombre-un-piso-leganes_7070764_0.html",
+          "position": 80,
+          "focus": "Coloca a la mujer y al hijo como protagonistas, destacando su estado de gravedad."
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Los Reyes difunden su felicitación navideña con una foto familiar desde el Palacio de la Zarzuela",
-      "section": "Sociedad",
-      "facts": [
-        "Los Reyes Felipe VI y Letizia felicitaron la Navidad con una fotografía familiar",
-        "La imagen fue tomada en el Palacio de la Zarzuela",
-        "En la felicitación aparecen la princesa Leonor y la infanta Sofía",
-        "La felicitación incluye el mensaje 'serenidad y paz'",
-        "La imagen incluye una referencia a los reyes eméritos y dos burros de doña Sofía"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Los Reyes felicitan la Navidad con una foto familiar en el Palacio de la Zarzuela y los eméritos, con la imagen de dos burros de doña Sofía",
-          "link": "https://elpais.com/gente/2026-12-07/los-reyes-felicitan-la-navidad-con-una-foto-familiar-en-el-palacio-de-la-zarzuela-y-los-emeritos-con-la-imagen-de-dos-burros-de-dona-sofia.html",
-          "position": 50,
-          "focus": "Destaca la presencia de los eméritos y el detalle curioso de los dos burros de doña Sofía en la imagen"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "La felicitación navideña de los Reyes y sus hijas: «Serenidad y paz»",
-          "link": "https://www.abc.es/espana/casa-real/felicitacion-navidena-reyes-hijas-serenidad-paz-abordar-20261207103600-nt.html",
-          "position": 50,
-          "focus": "Centra el titular en el mensaje textual de la felicitación, 'serenidad y paz', y en las hijas de los Reyes"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "El deseo de “serenidad y paz” del rey y los dos burritos de Sofía marcan la Navidad de Zarzuela",
-          "link": "https://www.lavanguardia.com/gente/casa-real/20261207/11702578/retrato-zarzuela-dos-asnos-felicitaciones-navidad-familia-real.html",
-          "position": 50,
-          "focus": "Combina el mensaje de 'serenidad y paz' con el detalle de los burritos de Sofía como elementos destacados"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Felipe VI y Letizia, junto a sus hijas, felicitan la Navidad desde el Palacio de la Zarzuela con una imagen inédita: los detalles",
-          "link": "https://www.elespanol.com/corazon/casas-reales/20261207/felipe-vi-letizia-junto-hijas-felicitan-navidad-palacio-zarzuela-imagen-inedita-detalles/1003744486015_0.html",
-          "position": 50,
-          "focus": "Resalta el carácter inédito de la imagen y promete detalles adicionales sin especificar cuáles"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Los Reyes, la princesa Leonor y la infanta Sofía felicitan la Navidad con una fotografía muy familiar",
-          "link": "https://www.20minutos.es/gente/los-reyes-princesa-leonor-infanta-sofia-felicitan-navidad-con-una-fotografia-familiar-otra-unos-burritos_7070488_0.html",
-          "position": 50,
-          "focus": "Enfatiza el carácter familiar de la fotografía, nombrando explícitamente a Leonor y Sofía"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
+      "rango": 65,
+      "discrepancia": "alta",
       "silenciosos": [
-        "El Mundo",
+        "El Espanol",
+        "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Hernández de Cos presenta su hoja de ruta al frente del BCE centrada en el control de la inflación y la estabilidad de precios",
-      "section": "Economia",
+      "neutral_headline": "Cuatro piezas informativas distintas: declaraciones del príncipe Enrique, fallecimiento de Bernardo M. Cremades y operación de Florentino Pérez",
+      "section": "Sociedad",
       "facts": [
-        "Hernández de Cos se pronunció sobre su gestión al frente del BCE",
-        "Afirmó que actuará con decisión o contundencia para garantizar la estabilidad de precios",
-        "El Mundo señala que calificó de 'crítico' que los países rebajen su deuda pública",
-        "eldiario.es recoge que dijo que combatir la inflación es la mejor contribución a la competitividad",
-        "20minutos destaca que priorizó la 'soberanía monetaria' y la anticipación a crisis económicas",
-        "ABC y La Vanguardia recogen que actuará 'con decisión' si la situación lo requiere"
+        "El príncipe Enrique expresó su deseo de reconciliación con la familia real y mencionó un plazo de 10 años (El País).",
+        "Bernardo M. Cremades, abogado pionero del arbitraje internacional, ha muerto (El Mundo).",
+        "Florentino Pérez fue operado del tendón de Aquiles (ABC).",
+        "Florentino Pérez fue sometido a una intervención quirúrgica y, según declaraciones citadas, iniciará un periodo de convalecencia (20minutos)."
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Hernández de Cos se compromete con el control de la inflación: “En un mundo volátil, garantizar la estabilidad de precios es aún más importante”",
-          "link": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-detalla-ante-el-parlamento-europeo-sus-prioridades-al-frente-del-bce.html",
+          "headline": "El príncipe Enrique expresa de nuevo su deseo de reconciliación con la familia real: “Ojalá no tenga que esperar 10 años y haya paz”",
+          "link": "https://elpais.com/gente/2026-12-08/el-principe-enrique-expresa-de-nuevo-su-deseo-de-reconciliacion-con-la-familia-real-ojala-no-tenga-que-esperar-10-anos-y-haya-paz.html",
           "position": 50,
-          "focus": "Destaca el compromiso genérico con la estabilidad de precios en un contexto volátil"
+          "focus": "Informa sobre declaraciones del príncipe Enrique respecto a la reconciliación familiar; no guarda relación con las demás piezas."
         },
         {
           "outlet": "El Mundo",
-          "headline": "Así será la gestión de Hernández de Cos al frente del BCE: \"Actuar con contundencia\" ante la inflación y ve  \"crítico\" que los países rebajan su deuda pública",
-          "link": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
+          "headline": "Muere el abogado Bernardo M. Cremades, pionero del arbitraje internacional",
+          "link": "https://www.elmundo.es/espana/2026/12/08/6b181ad8e85ece954b8b4590.html",
           "position": 50,
-          "focus": "Añade el detalle sobre la deuda pública como aspecto crítico, ampliando el foco más allá de la inflación"
+          "focus": "Informa sobre el fallecimiento de un abogado especializado en arbitraje; noticia independiente de las demás."
         },
         {
           "outlet": "ABC",
-          "headline": "Hernández de Cos promete «actuar con decisión» en el BCE «si la situación lo requiere»",
-          "link": "https://www.abc.es/economia/hernandez-cos-promete-actuar-decision-bce-situacion-20261207154018-nt.html",
+          "headline": "Florentino Pérez, operado del tendón de Aquiles",
+          "link": "https://www.abc.es/deportes/real-madrid/florentino-perez-operado-exito-rotura-tendon-aquiles-20261208120446-nt.html",
           "position": 50,
-          "focus": "Resalta la condicionalidad de la actuación ('si la situación lo requiere')"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
-          "link": "https://www.eldiario.es/economia/hernandez-cos-marca-politica-frente-bce-mejor-contribucion-competitividad-combatir-inflacion_1_13721138.html",
-          "position": 50,
-          "focus": "Vincula la lucha contra la inflación con la competitividad económica"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "De Cos promete actuar con decisión desde el BCE para defender la estabilidad de precios",
-          "link": "https://www.lavanguardia.com/economia/20261207/11702621/cos-promete-actuar-decision-bce-defender-estabilidad-precios.html",
-          "position": 50,
-          "focus": "Resume el mensaje central sobre decisión y estabilidad de precios"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "De Cos promete mano dura contra la inflación al frente del BCE: \"Defenderé la estabilidad de precios con contundencia\"",
-          "link": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261207/cos-promete-mano-dura-inflacion-frente-bce-defendere-estabilidad-precios/1003744486395_0.html",
-          "position": 50,
-          "focus": "Usa la expresión 'mano dura' para enfatizar la firmeza del mensaje"
+          "focus": "Describe la operación de Florentino Pérez del tendón de Aquiles, centrado en el dato médico."
         },
         {
           "outlet": "20minutos",
-          "headline": "De Cos exhibe músculo para presidir el BCE y prioriza la \"soberanía monetaria\", la estabilidad y anticiparse frente a crisis económicas",
-          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cos-exhibe-ante-eurocamara-transversalidad-para-presidir-bce-prioriza-soberania-monetaria-estabilidad-anticipacion-frente-crisis_7070466_0.html",
+          "headline": "Florentino Pérez, sometido a una intervención quirúrgica: \"Iniciará un periodo de convalecencia\"",
+          "link": "https://www.20minutos.es/deportes/futbol/florentino-perez-operado-una-rotura-tendon-aquiles_7070753_0.html",
           "position": 50,
-          "focus": "Introduce el concepto de 'soberanía monetaria' y la prevención de crisis, ampliando el marco más allá de la inflación"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "SpaceX y Tesla cancelan las negociaciones de fusión",
-      "section": "Economia",
-      "facts": [
-        "SpaceX y Tesla iban a fusionarse",
-        "Las negociaciones de fusión han finalizado sin acuerdo",
-        "El Pais y 20minutos atribuyen el fracaso a discrepancias en las condiciones o la valoracion de la operacion"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
-          "link": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
-          "position": 50,
-          "focus": "Señala que la cancelacion se debio a discrepancias en las condiciones de la operacion"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Fracasan las negociaciones para la fusión entre SpaceX y Tesla",
-          "link": "https://www.elmundo.es/economia/empresas/2026/12/07/6b16a5d2fdddff37278b4586.html",
-          "position": 50,
-          "focus": "Se limita a constatar el fracaso de las negociaciones sin detallar la causa"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Tesla y SpaceX cancelan las negociaciones de fusión",
-          "link": "https://www.abc.es/economia/tesla-spacex-cancelan-negociaciones-fusion-20261207132112-nt.html",
-          "position": 50,
-          "focus": "Informa de la cancelacion de las negociaciones sin especificar motivo"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Tesla y SpaceX deciden romper las negociaciones para la fusión por los desacuerdos en la valoración",
-          "link": "https://www.20minutos.es/lainformacion/empresas/tesla-spacex-cancelan-fusion-fracaso-negociaciones_7070515_0.html",
-          "position": 50,
-          "focus": "Atribuye la ruptura a desacuerdos en la valoracion de la operacion"
+          "focus": "Describe la misma intervención quirúrgica de Florentino Pérez, añadiendo una cita sobre la convalecencia, sin contradecir a ABC."
         }
       ],
       "rango": 0,
@@ -416,47 +370,47 @@
       ]
     },
     {
-      "neutral_headline": "Dos hombres mueren en sucesos violentos distintos durante la madrugada en el barrio de Tetuán, Madrid",
-      "section": "Sociedad",
+      "neutral_headline": "Piezas culturales: reencuentro de Radcliffe con su doble de acción, debate sobre el atractivo de Jane Austen y reconocimiento de Bad Bunny por 'Time'",
+      "section": "Cultura",
       "facts": [
-        "Dos hombres murieron en el distrito madrileño de Tetuán durante la misma madrugada",
-        "Uno de los fallecidos murió apuñalado",
-        "El otro falleció por disparos de arma de fuego",
-        "El Pais afirma que los dos homicidios no tienen relación entre sí",
-        "El Mundo situa el apuñalamiento junto a una discoteca y el tiroteo en un piso",
-        "El Espanol describe que la puñalada fue en el cuello y que los hechos ocurrieron en un lapso de 3 horas",
-        "20minutos indica que el apuñalado tenia 25 años y el tiroteado 65 años"
+        "Daniel Radcliffe se reencontró con su doble de acción de las películas de Harry Potter",
+        "El doble de acción quedó paralítico durante el rodaje de la saga",
+        "Se publica un artículo sobre por qué sigue habiendo interés por las novelas de Jane Austen",
+        "Una fuente citada afirma que la historia romántica es el gancho pero no lo más interesante del relato",
+        "La revista 'Time' ha nombrado a Bad Bunny icono del año",
+        "Bad Bunny declara 'Ser uno mismo es la mejor sensación'",
+        "Según 20minutos, se cita a Bad Bunny diciendo que 'ha reverberado a través de países y pueblos del mundo'"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Un hombre muere tiroteado en su casa y otro apuñalado en Tetuán (Madrid) en dos homicidios de madrugada sin relación entre sí",
-          "link": "https://elpais.com/espana/madrid/2026-12-07/un-hombre-muere-tiroteado-en-su-casa-y-otro-apunalado-en-tetuan-madrid-en-dos-homicidios-de-madrugada-sin-relacion-entre-si.html",
+          "headline": "Daniel Radcliffe se reencuentra con su doble de acción en ‘Harry Potter’, quien se quedó paralítico durante el rodaje",
+          "link": "https://elpais.com/gente/2026-12-08/daniel-radcliffe-se-reencuentra-con-su-doble-de-accion-en-harry-potter-quien-se-quedo-paralitico-durante-el-rodaje.html",
           "position": 50,
-          "focus": "Enfatiza que los dos crímenes son independientes entre sí, sin detallar edades ni ubicaciones precisas"
+          "focus": "Centra la noticia en el reencuentro emotivo entre Radcliffe y su doble, destacando la lesión sufrida; no hay comparación con otros medios sobre este hecho"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Dos hombres mueren asesinados esta madrugada en el distrito madrileño de Tetuán, uno degollado junto a una discoteca y otro tiroteado en un piso",
-          "link": "https://www.elmundo.es/madrid/2026/12/07/6b16625de85ece7f7f8b4570.html",
+          "headline": "¿Por qué nos seguimos enamorando de Jane Austen? \"La historia romántica es el gancho y el hilo conductor pero lo que sucede alrededor es todavía más interesante\"",
+          "link": "https://www.elmundo.es/la-lectura/2026/12/07/6b09485bfc6c832b5d8b457f.html",
           "position": 50,
-          "focus": "Detalla la ubicación de cada crimen (junto a discoteca y en un piso) sin mencionar si están relacionados"
+          "focus": "Explora el porqué del atractivo perdurable de Jane Austen a través de una cita que matiza que lo romántico es solo el hilo conductor"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Dos muertos en el barrio de Tetuán en 3 horas: un joven apuñalado en el cuello y un hombre tiroteado",
-          "link": "https://www.elespanol.com/madrid/sociedad/20261207/muere-joven-anos-apunalado-cuello-tetuan-media-hora-maniobras-reanimacion/1003744486138_0.html",
+          "headline": "'Time' encumbra a Bad Bunny como icono del año: \"Ser uno mismo es la mejor sensación\"",
+          "link": "https://www.elespanol.com/el-cultural/escenarios/musica/20261208/time-encumbra-bad-bunny-icono-ano-mismo-mejor-sensacion/1003744487007_0.html",
           "position": 50,
-          "focus": "Resalta la cercanía temporal de ambos sucesos (3 horas) y precisa que la puñalada fue en el cuello"
+          "focus": "Resalta la declaración de Bad Bunny sobre la autenticidad personal como motivo de su reconocimiento por 'Time'"
         },
         {
           "outlet": "20minutos",
-          "headline": "Dos sucesos en una misma noche sacuden el barrio de Tetuán: muere apuñalado un hombre de 25 años y otro de 65 es asesinado a disparos",
-          "link": "https://www.20minutos.es/madrid/asesinado-un-joven-25-anos-una-punalada-cuello-madrid_7070457_0.html",
+          "headline": "Bad Bunny, icono para la revista 'Time': \"Ha reverberado a través de países y pueblos del mundo\"",
+          "link": "https://www.20minutos.es/musica/bad-bunny-icono-ano-2026-para-revista-time_7070829_0.html",
           "position": 50,
-          "focus": "Aporta las edades de las víctimas (25 y 65 años) sin pronunciarse sobre la relación entre los hechos"
+          "focus": "Resalta una cita distinta de Bad Bunny centrada en su impacto cultural global, complementaria a la de El Español, sin contradicción editorial"
         }
       ],
       "rango": 0,
@@ -468,161 +422,187 @@
       ]
     },
     {
-      "neutral_headline": "Eisenkot anuncia la formación de un Gobierno alternativo para sustituir a Netanyahu, aunque sin contar con todos los votos necesarios",
-      "section": "Internacional",
+      "neutral_headline": "Cuatro piezas sobre temas distintos: industria audiovisual, política catalana del PP, bilingüismo histórico en TV3 y el caso Barça-City",
+      "section": "Cultura",
       "facts": [
-        "Eisenkot anuncia un Gobierno para reemplazar a Netanyahu",
-        "El objetivo es apartar a Netanyahu del poder",
-        "Eldiario.es señala que Eisenkot no tiene todos los votos necesarios",
-        "El Español indica que el Gobierno anunciado es en minoría y que Eisenkot busca ampliar apoyos",
-        "El Mundo indica que esto abre la vía a una investidura sin Netanyahu"
+        "La industria audiovisual española destaca un papel protagonista",
+        "El PP gana presencia política en Sant Cugat, históricamente ligado a CiU/Junts",
+        "Pujol defendió en su momento el bilingüismo para TV3",
+        "Feijóo participa en un acto o inicio de actividad en Cataluña",
+        "Existe un caso judicial sobre el Barça en España sin sentencia firme",
+        "En Inglaterra hubo un caso similar con un culpable ya determinado"
       ],
-      "tipo_divergencia": "cronologica",
+      "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-          "link": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+          "headline": "La industria audiovisual española celebra su papel protagonista",
+          "link": "https://elpais.com/economia/branded/el-poder-de-las-empresas/2026-11-17/la-industria-audiovisual-espanola-celebra-su-papel-protagonista.html",
           "position": 50,
-          "focus": "Anuncio general del Gobierno alternativo, sin detallar su solidez parlamentaria"
+          "focus": "Celebra el rol de la industria audiovisual española; no hay conflicto ni divergencia que señalar"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
-          "link": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
+          "headline": "El asalto del PP al feudo 'convergente' de Sant Cugat: \"Se ha acabado el espantajo de que llega la catalanofobia\"",
+          "link": "https://www.elmundo.es/cataluna/2026/12/08/6b144c14e85ece616e8b4570.html",
           "position": 50,
-          "focus": "Enfatiza que ya se ha formado Gobierno y que se abre la vía a una investidura, en una fase algo más avanzada"
+          "focus": "Narra el avance del PP en un municipio catalán; cita declaraciones sobre fin de la 'catalanofobia' como argumento interno de la pieza"
         },
         {
-          "outlet": "eldiario.es",
-          "headline": "Eisenkot irá a la investidura para apartar a Netanyahu del gobierno en Israel pese a no tener todos los votos",
-          "link": "https://www.eldiario.es/internacional/eisenkot-anuncia-sometera-investidura-pese-no-apoyos-asegurados_1_13720212.html",
+          "outlet": "ABC",
+          "headline": "Del Pujol que defendía el bilingüismo para TV3 a la Cataluña que arranca con Feijóo",
+          "link": "https://www.abc.es/espana/cataluna/pujol-defendia-bilinguismo-tv3-cataluna-hereda-feijoo-20261208101553-nt.html",
           "position": 50,
-          "focus": "Añade el dato de que faltan votos, reflejando una actualización más detallada sobre la situación parlamentaria"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Eisenkot presenta un gobierno para desbancar a Netanyahu",
-          "link": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html",
-          "position": 50,
-          "focus": "Presenta el anuncio como un hecho consumado orientado a desbancar a Netanyahu"
+          "focus": "Contrasta la postura histórica de Pujol sobre bilingüismo con el presente político de Feijóo en Cataluña"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Eisenkot busca ampliar el apoyo a su coalición tras anunciar un Gobierno en minoría para poner fin a la era Netanyahu",
-          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261207/eisenkot-busca-ampliar-apoyo-coalicion-anunciar-gobierno-minoria-poner-fin-netanyahu/1003744486475_0.html",
+          "headline": "El Barça-City, un partido bajo sospecha: las diferencias entre dos casos sin juicio en España y con un culpable en Inglaterra",
+          "link": "https://www.elespanol.com/deportes/futbol/20261208/barca-city-partido-sospecha-diferencias-casos-sin-juicio-espana-culpable-inglaterra/1003744486585_0.html",
           "position": 50,
-          "focus": "Incorpora la información más reciente: el Gobierno es en minoría y Eisenkot debe ampliar apoyos, mostrando la evolución posterior del proceso"
+          "focus": "Compara el tratamiento judicial del caso Barça en España con el caso similar ya resuelto en Inglaterra"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
         "20minutos",
-        "ABC"
-      ]
-    },
-    {
-      "neutral_headline": "Detienen en Francia a un grupo de menores que planeaba secuestrar a Kylian Mbappé",
-      "section": "Deportes",
-      "facts": [
-        "El Mundo informa de seis jóvenes detenidos de entre 15 y 18 años cerca de París",
-        "ABC informa de cinco menores detenidos",
-        "El Español informa de que los detenidos tienen entre 15 y 18 años",
-        "La Vanguardia habla de una banda detenida sin especificar número",
-        "20minutos describe a los detenidos como una banda de adolescentes",
-        "El objetivo planeado era secuestrar al futbolista Kylian Mbappé"
-      ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Mundo",
-          "headline": "Detienen cerca de París a seis jóvenes de entre 15 y 18 años que planeaban secuestrar a Mbappé",
-          "link": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/07/6b16aa13e4d4d82a538b4585.html",
-          "position": 50,
-          "focus": "Destaca la cifra de seis detenidos y el rango de edad, ubicación cercana a París"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Cinco menores detenidos por planear secuestrar a Mbappé",
-          "link": "https://www.abc.es/deportes/real-madrid/desarticulan-red-francia-pretendia-secuestrar-mbappe-detenidos-20261207115229-nt.html",
-          "position": 50,
-          "focus": "Destaca la cifra de cinco detenidos, sin mencionar ubicación"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Detenida una banda que pretendía secuestrar a Mbappé",
-          "link": "https://www.lavanguardia.com/deportes/real-madrid/20261207/11702624/detenida-banda-pretendia-secuestrar-mbappe.html",
-          "position": 50,
-          "focus": "Habla genéricamente de una banda detenida, sin precisar número ni edades"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Desarticulan en Francia una trama que planeaba el secuestro de Kylian Mbappé: los detenidos tienen entre 15 y 18 años",
-          "link": "https://www.elespanol.com/deportes/futbol/20261207/detenidos-jovenes-anos-trama-secuestros-robos-violencia-mbappe-lista/1003744486358_0.html",
-          "position": 50,
-          "focus": "Enfatiza la desarticulación de la trama y el rango de edad de los detenidos"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Desarticulan una banda de adolescentes que planeaba secuestrar a Kylian Mbappé",
-          "link": "https://www.20minutos.es/deportes/futbol/desarticulan-una-banda-adolescentes-que-planeaba-secuestrar-kylian-mbappe_7070500_0.html",
-          "position": 50,
-          "focus": "Describe a los detenidos como adolescentes organizados en banda, sin cifra exacta"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "El Pais",
+        "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Tres piezas informativas sobre hechos distintos: el asedio a Kiev y la detención de Sito Miñanco",
-      "section": "Internacional",
+      "neutral_headline": "Tres piezas informativas sin relacion tematica entre si: imagen publica de una lider politica japonesa, difusion de imagenes del telescopio Roman y declaraciones de Vox sobre un pacto con el PP",
+      "section": "Politica",
       "facts": [
-        "Kiev sufre ataques de drones rusos",
-        "Hay cortes de luz de hasta 18 horas al día en Kiev con temperaturas bajo cero",
-        "Sito Miñanco fue detenido de nuevo en Cambados por tráfico de drogas",
-        "Miñanco se había camuflado varios años en Algeciras vinculado a una ONG",
-        "La operación contra la red de Miñanco incluye detenidos de origen balcánico",
-        "La red investigada ya no se limita a conexiones con Colombia"
+        "Sanae Takaichi es descrita por Forbes como la mujer mas poderosa del mundo segun El Mundo",
+        "El Mundo menciona mas de 30.000 euros vinculados a dulcificar la imagen de Takaichi",
+        "La NASA publico imagenes del telescopio Roman que muestran el centro de la Via Lactea segun El Espanol",
+        "Las imagenes del telescopio Roman ofrecen una vista panoramica mas amplia del universo segun El Espanol",
+        "Vox afirma que lo fundamental es pactar un programa con el PP segun 20minutos",
+        "Vox considera secundario si entra en el Gobierno segun 20minutos"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
-          "outlet": "ABC",
-          "headline": "El asedio ruso a Kiev: ataques de drones y sin luz 18 horas al día con temperaturas bajo cero",
-          "link": "https://www.abc.es/internacional/asedio-ruso-kiev-ataques-drones-luz-horas-20261207010307-nt.html",
+          "outlet": "El Mundo",
+          "headline": "Sanae Takaichi, la mujer más poderosa del mundo (según Forbes) y los más de 30.000 euros para dulcificar su imagen",
+          "link": "https://www.elmundo.es/internacional/2026/12/08/6b17b85afdddffef488b456f.html",
           "position": 50,
-          "focus": "Describe la situación de asedio en Kiev: drones rusos y cortes eléctricos prolongados con frío extremo."
+          "focus": "Se centra en el gasto destinado a mejorar la imagen publica de Takaichi, sin relacion con las otras dos piezas"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Sito Miñanco, detenido de nuevo en Cambados por tráfico de drogas: se camufló varios años en Algeciras con una ONG",
-          "link": "https://www.elespanol.com/espana/tribunales/20261207/sito-minanco-detenido-nuevo-cambados-trafico-drogas-camuflo-varios-anos-algeciras-ong/1003744485914_0.html",
+          "headline": "La NASA revela las primeras imágenes del telescopio Roman: el centro de la Vía Láctea y una mayor panorámica del universo",
+          "link": "https://www.elespanol.com/ciencia/20261208/nasa-revela-primeras-imagenes-telescopio-roman-centro-via-lactea-mayor-panoramica-universo/1003744486990_0.html",
           "position": 50,
-          "focus": "Se centra en la figura de Sito Miñanco, su detención y su ocultamiento previo vinculado a una ONG."
+          "focus": "Se centra en el contenido cientifico de las imagenes del telescopio Roman, sin relacion con las otras dos piezas"
         },
         {
           "outlet": "20minutos",
-          "headline": "La red de Sito Miñanco ya no apunta solo a Colombia: detenidos varios traficantes balcánicos en la operación",
-          "link": "https://www.20minutos.es/nacional/red-sito-minanco-ya-no-apunta-solo-colombia-detenidos-varios-traficantes-balcanicos-operacion-contra-narco_7070545_0.html",
+          "headline": "Vox sostiene que lo \"fundamental\" ahora es pactar un \"programa\" con el PP y es \"secundario\" si entra al Gobierno",
+          "link": "https://www.20minutos.es/nacional/vox-sostiene-que-fundamental-es-pactar-un-programa-con-pp-es-secundario-si-entra-gobierno_7070785_0.html",
           "position": 50,
-          "focus": "Pone el foco en la expansión internacional de la red de Miñanco, con detenidos balcánicos."
+          "focus": "Se centra en la postura de Vox sobre las condiciones de un pacto con el PP, sin relacion con las otras dos piezas"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
-        "El Mundo",
+        "ABC",
         "El Pais",
         "La Vanguardia",
         "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Tres informaciones distintas sin relacion entre si: un juicio por abuso sexual en Guipuzcoa, una entrevista a Roca Rey y el caso de una nina criada en una carcel en Irlanda del Norte",
+      "section": "Sociedad",
+      "facts": [
+        "Un hombre se enfrenta en Lasarte (Guipuzcoa) a 15 anos de carcel por ofrecer a su pareja dormida o inconsciente a otros hombres para tener sexo, segun El Mundo",
+        "El torero Roca Rey ha hablado publicamente de sus ataques de panico y de un ingreso, segun ABC",
+        "Una nina se crio hasta los tres anos en una carcel para delincuentes violentas en Irlanda del Norte, generando conmocion, segun La Vanguardia"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Un hombre se enfrenta en Lasarte (Guipúzcoa) a 15 años de cárcel por ofrecer a su pareja \"dormida o inconsciente\" a otros hombres para tener sexo",
+          "link": "https://www.elmundo.es/pais-vasco/2026/12/08/6b17e55be9cf4a097d8b456d.html",
+          "position": 50,
+          "focus": "Centra el caso judicial en el delito y la pena potencial del acusado en Guipuzcoa"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Roca Rey se confiesa: de sus ataques de pánico a su ingreso",
+          "link": "https://www.abc.es/gente/roca-rey-confiesa-ataques-panico-arrastra-nino-20261208143552-nt.html",
+          "position": 50,
+          "focus": "Se centra en la confesion personal del torero sobre su salud mental"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Conmoción en Irlanda del Norte: una niña se crió hasta los tres años en una cárcel para delincuentes violentas",
+          "link": "https://www.lavanguardia.com/vida/20261208/11703265/conmocion-irlanda-norte-nina-crio-tres-anos-carcel-delincuentes-violentas.html",
+          "position": 50,
+          "focus": "Resalta el impacto social del caso de la nina criada en prision en Irlanda del Norte"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Pais",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Ataques contra agentes de las fuerzas de seguridad en Álava",
+      "section": "Sociedad",
+      "facts": [
+        "Según ABC, atacaron con petardos la casa de un ertzaina en Álava mientras gritaban \"zipaio\"",
+        "Según eldiario.es, se trata de un nuevo ataque al domicilio particular de un agente de la Ertzaintza en el norte de Álava, lo que indica que ya había ocurrido antes",
+        "Según 20minutos, un guardia civil fuera de servicio sufrió lo que calificó como una \"brutal agresión\" y afirmó que le dijeron que lo iban a matar"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en ataque a vivienda de ertzaina",
+        "polo_b": "foco en agresión personal a guardia civil",
+        "resumen": "Los medios eligen como protagonista a cuerpos de seguridad distintos (Ertzaintza vs Guardia Civil) y tipos de ataque distintos (domicilio vs agresión física directa)"
+      },
+      "frames": [
+        {
+          "outlet": "ABC",
+          "headline": "Atacan con petardos y al grito de «zipaio» la casa de un ertzaina en Álava",
+          "link": "https://www.abc.es/espana/pais-vasco/atacan-petardos-grito-zipaio-casa-ertzaina-ayala-20261208134434-nt.html",
+          "position": 10,
+          "focus": "Destaca el ataque a la vivienda de un ertzaina con petardos y el grito identitario \"zipaio\", omitiendo cualquier referencia a otros cuerpos de seguridad"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Vuelven a atacar el domicilio particular de un agente de la Ertzaintza en el norte de Álava",
+          "link": "https://www.eldiario.es/euskadi/vuelven-atacar-domicilio-particular-agente-ertzaintza-norte-alava_1_13722692.html",
+          "position": 15,
+          "focus": "Enfatiza la repetición del ataque al domicilio de un agente de la Ertzaintza, situando el hecho en una serie de incidentes similares; no menciona a la Guardia Civil"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Alertan de una \"brutal agresión\" a un guardia civil fuera de servicio: \"Dijeron que me iban a matar\"",
+          "link": "https://www.20minutos.es/andalucia/huelva/augc-alerta-una-brutal-agresion-un-guardia-civil-fuera-servicio-me-dijeron-que-sabian-quien-era-que-me-iban-matar_7070808_0.html",
+          "position": 90,
+          "focus": "Centra la noticia en la agresión física y las amenazas de muerte sufridas por un guardia civil fuera de servicio, sin referencia a ataques contra viviendas de ertzainas"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "El Espanol",
+        "El Mundo",
+        "El Pais",
+        "La Vanguardia"
       ]
     }
   ]
