@@ -1,0 +1,688 @@
+{
+  "fecha": "2026-12-09T18:19:34.954783+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "La Fundación Disenso, vinculada a Vox, pide o anticipa la entrada de Vox en un gobierno de coalición con el PP",
+      "section": "Politica",
+      "facts": [
+        "La Fundación Disenso está presidida por Santiago Abascal",
+        "La Fundación Disenso está financiada por Vox",
+        "La fundación pide o anticipa una coalición de gobierno entre Vox y PP",
+        "La fundación reclama 'ambición' y no 'anteponer el egoísmo de partido'",
+        "La fundación habla de una 'coalición bien entendida'"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+          "link": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
+          "position": 50,
+          "focus": "Destaca la anticipación de entrada de Vox en el Gobierno; no menciona la financiación de la fundación por Vox"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La fundación de Vox apuesta por una \"coalición\" para gobernar España: pide \"ambición\" y no \"anteponer el egoísmo de partido\"",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b1946f0fc6c83795c8b45a7.html",
+          "position": 50,
+          "focus": "Cita textualmente las peticiones de 'ambición' y no anteponer el egoísmo de partido; enfatiza la petición de coalición"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
+          "link": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
+          "position": 50,
+          "focus": "Resalta que la fundación está financiada por Vox, aportando contexto sobre su relación con el partido"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704222/fundacion-vox-pide-coalicion-entendida-formar-gobierno-pp.html",
+          "position": 50,
+          "focus": "Usa la expresión textual 'coalición bien entendida' como eje de la petición"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Disenso, la fundación que preside Abascal, da por hecho que Vox entrará en un gobierno de coalición con el PP",
+          "link": "https://www.elespanol.com/espana/politica/20261209/disenso-fundacion-preside-abascal-da-hecho-vox-entrara-gobierno-coalicion-pp/1003744488415_0.html",
+          "position": 50,
+          "focus": "Enfatiza que Abascal preside la fundación y que esta 'da por hecho' la entrada en el Gobierno"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Vox recurre el escrutinio del voto CERA en todas las provincias y la entrega de credenciales a los diputados queda retrasada",
+      "section": "Politica",
+      "facts": [
+        "Vox ha presentado recursos contra el escrutinio del voto CERA en todas las provincias de España",
+        "Los recursos han provocado que se retrase o suspenda la entrega de credenciales (actas) a los nuevos diputados",
+        "La Junta Electoral Central debe resolver estos recursos",
+        "Vox justifica sus recursos alegando un aumento del voto CERA que considera desproporcionado a favor del PSOE"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "enfoque procedimental (retraso institucional)",
+        "polo_b": "enfoque de sospecha electoral (alza desproporcionada a favor del PSOE)",
+        "resumen": "Los medios difieren en si centran el titular en el efecto institucional del recurso (retraso de credenciales) o en la justificacion/alegacion de Vox sobre un supuesto fraude o anomalia a favor del PSOE"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los recursos de Vox sobre el voto CERA retrasan la entrega de actas de diputados hasta que la Junta Electoral Central resuelva",
+          "link": "https://elpais.com/espana/2026-12-09/los-recursos-de-vox-sobre-el-voto-cera-paralizan-la-entrega-de-actas-de-diputados-hasta-que-la-junta-electoral-central-resuelva.html",
+          "position": 15,
+          "focus": "Destaca el retraso institucional y la necesidad de que la Junta Electoral Central resuelva; omite la justificacion de Vox sobre el PSOE"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El recurso de Vox por el escrutinio del voto CERA en toda España retrasa la entrega de las credenciales a diputados",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b193cd8fc6c8319438b4593.html",
+          "position": 15,
+          "focus": "Centra el titular en el retraso de credenciales por el recurso de Vox sobre el escrutinio CERA; no menciona la alegacion sobre el PSOE"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
+          "link": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+          "position": 85,
+          "focus": "Pone el foco en la justificacion de Vox (aumento desproporcionado a favor del PSOE) citandola entre comillas; omite el efecto institucional de retraso"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El Congreso suspende la entrega de credenciales a los nuevos diputados por los recursos de Vox",
+          "link": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
+          "position": 15,
+          "focus": "Resalta la suspension de la entrega de credenciales por parte del Congreso a causa de los recursos de Vox; no explica el motivo alegado por Vox"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Vox recurre el voto CERA por su  alza \"desproporcionada\" a favor del PSOE y bloquea el inicio de entrega de actas a los diputados",
+          "link": "https://www.elespanol.com/espana/politica/20261209/vox-presenta-recursos-todas-juntas-provinciales-aumento-desproporcionado-voto-cera-favor-psoe/1003744487742_0.html",
+          "position": 70,
+          "focus": "Combina la alegacion de Vox sobre el alza desproporcionada del PSOE con el bloqueo de la entrega de actas, dando peso a ambos elementos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Vox recurre los resultados del voto CERA por el \"injustificado y desproporcionado\" alza del PSOE",
+          "link": "https://www.20minutos.es/nacional/vox-recurre-los-resultados-voto-cera-por-incremento-desproporcionado-injustificado-psoe_7071135_0.html",
+          "position": 80,
+          "focus": "Enfatiza la calificacion de Vox del alza del PSOE como 'injustificada y desproporcionada', centrando el titular en esa acusacion"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La Policía (UDEF) relaciona las joyas encontradas en la oficina de Zapatero con una joyería/fabricante libanés",
+      "section": "Politica",
+      "facts": [
+        "La Udef (Policía) ha informado sobre el origen de unas joyas relacionadas con Zapatero",
+        "Las joyas se vinculan a una firma libanesa, identificada como Tufenkjian (El Mundo, eldiario.es)",
+        "El Pais y El Espanol afirman que la Policia informo al juez de que las joyas son de una joyeria de Libano",
+        "ABC indica que la Policia 'cree' que las joyas pudieron ser fabricadas por Tufenkjian",
+        "eldiario.es señala que la UDEF 'especula' sobre el origen y menciona que la firma vende en Arabia Saudi",
+        "La Vanguardia y 20minutos afirman que la UDEF situa o vincula el fabricante en Libano"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "informacion confirmada",
+        "polo_b": "hipotesis/especulacion",
+        "resumen": "Los medios varian en el grado de certeza con que presentan la vinculacion policial entre las joyas y la firma libanesa, desde tratarlo como hecho verificado hasta presentarlo como mera especulacion."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Policía informa al juez de que las joyas de Zapatero son de una joyería de Líbano",
+          "link": "https://elpais.com/espana/2026-12-09/la-policia-informa-al-juez-de-que-las-joyas-del-zapatero-son-de-una-joyeria-del-libano.html",
+          "position": 15,
+          "focus": "Presenta la informacion policial como un hecho trasladado formalmente al juez, sin matices de duda."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Udef vincula las joyas de Zapatero a la joyería libanesa Tufenkjian",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b198c66e4d4d8c14d8b45bc.html",
+          "position": 30,
+          "focus": "Afirma la vinculacion de forma directa, nombrando la firma, con tono mas asertivo que especulativo."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Policía cree que las joyas de Zapatero pudieron ser fabricadas por la firma libanesa Tufenkjian",
+          "link": "https://www.abc.es/espana/policia-cree-joyas-zapatero-pudieron-fabricadas-firma-20261209181900-nt.html",
+          "position": 55,
+          "focus": "Usa el verbo 'cree' y 'pudieron ser', introduciendo cierta cautela sobre la certeza del hallazgo."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La UDEF especula sobre el origen de las joyas de Zapatero y lo sitúa en una firma libanesa que vende en Arabia Saudí",
+          "link": "https://www.eldiario.es/politica/udef-especula-origen-joyas-zapatero-situa-firma-libanesa-vende-arabia-saudi_1_13725303.html",
+          "position": 80,
+          "focus": "Enfatiza explicitamente la naturaleza especulativa de la informacion y añade un dato adicional (venta en Arabia Saudi) que matiza la certeza."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html",
+          "position": 30,
+          "focus": "Describe la vinculacion como una ubicacion geografica concreta, con tono firme pero sin el verbo 'informa'."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Policía informa al juez de que las joyas halladas en la oficina de Zapatero tienen su origen en una joyería de Líbano",
+          "link": "https://www.elespanol.com/espana/tribunales/20261209/policia-informa-juez-joyas-zapatero-origen-joyeria-libano/1003744488551_0.html",
+          "position": 15,
+          "focus": "Igual que El Pais, trata la informacion como comunicada formalmente al juez, reforzando su caracter de hecho."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La UDEF vincula las joyas del expresidente Zapatero con un fabricante del Líbano",
+          "link": "https://www.20minutos.es/nacional/udef-vincula-las-joyas-zapatero-con-un-fabricante-libano_7071386_0.html",
+          "position": 30,
+          "focus": "Vincula de forma directa a un fabricante concreto, con tono declarativo similar a El Mundo."
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "El Tribunal Supremo confirma la absolución de Dani Alves por agresión sexual, citando falta de pruebas suficientes",
+      "section": "Sociedad",
+      "facts": [
+        "El Tribunal Supremo confirmó la absolución de Dani Alves",
+        "La acusación era de agresión sexual/violación a una joven en Barcelona en 2022",
+        "El Pais y ABC citan la expresión textual 'falta de prueba suficiente'",
+        "eldiario.es atribuye la absolución a 'falta de pruebas' de agresión sexual",
+        "La Vanguardia añade que el Supremo precisó que la absolución no implica que la denunciante mintiera",
+        "El Español señala que Alves fue encarcelado por esta causa antes de ser absuelto"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "vindicación plena de Alves",
+        "polo_b": "cautela sobre la credibilidad de la denunciante",
+        "resumen": "Los medios varían entre presentar la absolución como una reivindicación total del acusado o como una decisión técnica por falta de pruebas que no invalida el testimonio de la denunciante"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Supremo confirma la absolución de Dani Alves de la violación a una joven en 2022 por falta de prueba “suficiente”",
+          "link": "https://elpais.com/sociedad/2026-12-09/el-supremo-confirma-la-absolucion-de-dani-alves-de-un-delito-de-agresion-sexual.html",
+          "position": 50,
+          "focus": "Cita la expresión judicial 'falta de prueba suficiente' sin añadir matices adicionales sobre la víctima"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Tribunal Supremo confirma la absolución de Dani Alves por la agresión sexual a una joven en Barcelona",
+          "link": "https://www.elmundo.es/cataluna/2026/12/09/6b193db8e85ece7e538b45a8.html",
+          "position": 40,
+          "focus": "Se centra en la confirmación judicial del fallo, sin mencionar la causa específica ni matices sobre la denunciante"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Supremo confirma la absolución de Dani Alves por «falta de prueba suficiente»",
+          "link": "https://www.abc.es/deportes/supremo-confirma-absolucion-dani-alves-falta-prueba-20261209123313-nt.html",
+          "position": 50,
+          "focus": "Reproduce la misma frase textual del fallo que El País, manteniendo neutralidad"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Supremo confirma la absolución de Dani Alves por falta de pruebas de agresión sexual",
+          "link": "https://www.eldiario.es/catalunya/supremo-confirma-absolucion-dani-alves-falta-pruebas-agresion-sexual_1_13704769.html",
+          "position": 45,
+          "focus": "Atribuye la absolución a falta de pruebas de agresión sexual, en tono descriptivo"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El TS precisa que la absolución de Alves no implica que la denunciante mintiera",
+          "link": "https://www.lavanguardia.com/sucesos/20261209/11703899/supremo-confirma-absolucion-dani-alves-agresion-sexual.html",
+          "position": 70,
+          "focus": "Resalta que el tribunal aclara que la absolución no significa que la denunciante mintiera, protegiendo su credibilidad"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Dani Alves, absuelto en firme de la agresión sexual por la que fue encarcelado: el Supremo confirma el fallo exculpatorio",
+          "link": "https://www.elespanol.com/deportes/20261209/dani-alves-absuelto-firme-agresion-sexual-encarcelado-supremo-confirma-fallo-exculpatorio/1003744487406_0.html",
+          "position": 25,
+          "focus": "Enfatiza que Alves fue encarcelado por esta causa, reforzando la narrativa de vindicación del acusado"
+        }
+      ],
+      "rango": 45,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "El vestido de la venganza de Diana de Gales se subasta en Sotheby's por una cifra récord",
+      "section": "Cultura",
+      "facts": [
+        "El vestido conocido como 'de la venganza' de Diana de Gales fue subastado por Sotheby's",
+        "El Pais, ABC y La Vanguardia cifran la venta en 5,3 millones de euros",
+        "El Espanol cifra la venta en 5,8 millones de euros",
+        "La subasta establecio un precio record para la prenda"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El icónico vestido de la venganza de Diana de Gales se subasta por un precio récord de 5,3 millones de euros",
+          "link": "https://elpais.com/gente/2026-12-09/el-iconico-vestido-de-la-venganza-de-diana-de-gales-se-subasta-por-un-precio-record-de-53-millones-de-euros.html",
+          "position": 50,
+          "focus": "Destaca el caracter iconico del vestido y el precio record de 5,3 millones de euros"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El 'vestido de la venganza' de Diana de Gales supera todos los récords y se vende por 5,3 millones de euros",
+          "link": "https://www.abc.es/gente/vendido-vestido-venganza-diana-gales-millones-euros-20261209174921-nt.html",
+          "position": 50,
+          "focus": "Enfatiza que supera todos los records con una cifra de 5,3 millones de euros"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El desorbitado precio récord que ha alcanzado el vestido de la venganza de la princesa Diana",
+          "link": "https://www.lavanguardia.com/gente/20261209/11703869/desorbitado-precio-record-alcanzado-vestido-venganza-princesa-diana.html",
+          "position": 50,
+          "focus": "Resalta lo desorbitado del precio alcanzado, citando 5,3 millones de euros"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El 'vestido de la venganza' de la princesa Diana de Gales se vende por 5,8 millones tras una subasta histórica en Sotheby's",
+          "link": "https://www.elespanol.com/corazon/casas-reales/20261209/vestido-venganza-princesa-diana-gales-vende-millones-subasta-historica-sothebys/1003744488478_0.html",
+          "position": 50,
+          "focus": "Reporta la venta en 5,8 millones de euros y enmarca la subasta como historica en Sotheby's"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El ministro Urtasun anuncia que no recogerá su acta de diputado",
+      "section": "Politica",
+      "facts": [
+        "Urtasun no recogerá su acta de diputado",
+        "Urtasun declaró: 'Hay momentos en la vida política en los que hay que saber dejar paso'",
+        "Según eldiario.es, Urtasun seguirá en la dirección de los Comuns"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "decisión personal de dejar paso",
+        "polo_b": "renovación estratégica del liderazgo de la izquierda",
+        "resumen": "El Mundo enmarca la renuncia como parte de un relevo generacional/estratégico en la izquierda, mientras el resto se limita a reportar el hecho y la cita del propio Urtasun sin esa interpretación añadida"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El ministro Urtasun da un paso atrás y anuncia que no recogerá el acta de diputado",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-ministro-urtasun-da-un-paso-atras-y-anuncia-que-no-recogera-el-acta-de-diputado.html",
+          "position": 50,
+          "focus": "Informa el hecho de la renuncia al acta sin atribuir motivos adicionales más allá de lo declarado"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html",
+          "position": 80,
+          "focus": "Enmarca la decisión como un gesto para permitir una 'nueva etapa' liderada por otros en la izquierda, añadiendo una lectura estratégica no presente en los demás titulares"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
+          "link": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
+          "position": 45,
+          "focus": "Reporta la renuncia al acta pero añade el dato de que mantiene su cargo en la dirección de los Comuns, matizando el alcance de la salida"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Última hora política, en directo | Urtasun no recogerá el acta de diputado: \"Hay momentos en la vida política en los que hay que saber dejar paso\"",
+          "link": "https://www.elespanol.com/espana/politica/20261209/ultima-hora-politica-directo-pp-vox-mantienen-contactos-negociar-pacto-permita-formar-nuevo-gobierno/1003744487312_10.html",
+          "position": 50,
+          "focus": "Cita textualmente las palabras de Urtasun sobre 'dejar paso' sin interpretación adicional sobre el contexto político"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Ernest Urtasun no recogerá su acta de diputado: \"Hay momentos en los que hay que saber dejar paso\"",
+          "link": "https://www.20minutos.es/nacional/ultima-hora-directo-formacion-nuevo-gobierno-gestora-psoe-actualidad-politica_7070969_6.html",
+          "position": 50,
+          "focus": "Reproduce la misma cita central sin enmarcarla en una narrativa de cambio de liderazgo"
+        }
+      ],
+      "rango": 35,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Puigdemont denuncia que un cine de Bruselas canceló su acto de despedida",
+      "section": "Politica",
+      "facts": [
+        "Puigdemont iba a celebrar un acto de despedida en un cine de Bruselas (Bélgica)",
+        "El acto fue cancelado",
+        "Puigdemont atribuye la cancelación a un boicot o veto",
+        "El Mundo identifica el cine como Kinepolis",
+        "El Pais señala que Puigdemont habla de 'intereses comerciales' españoles"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Puigdemont denuncia un veto a su acto de despedida en Bélgica por “intereses comerciales” españoles",
+          "link": "https://elpais.com/espana/catalunya/2026-12-09/puigdemont-denuncia-un-veto-a-su-acto-de-despedida-en-belgica-por-intereses-comerciales-espanoles.html",
+          "position": 50,
+          "focus": "Recoge la denuncia de Puigdemont citando textualmente 'intereses comerciales' españoles como causa alegada, sin nombrar el cine"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El regreso de Carles Puigdemont comienza con polémica: acusa al cine Kinepolis de \"boicot\" a su despedida en Bélgica",
+          "link": "https://www.elmundo.es/cataluna/2026/12/09/6b198ce8e4d4d895658b4570.html",
+          "position": 50,
+          "focus": "Identifica el cine (Kinepolis) y usa la palabra 'boicot' entrecomillada, enmarcándolo como inicio polémico de su regreso"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Puigdemont tilda de \"intento de boicot\" que un cine de Bruselas cancele su acto de despedida",
+          "link": "https://www.20minutos.es/internacional/puigdemont-tilda-intento-boicot-que-un-cine-bruselas-cancele-su-acto-despedida_7071376_0.html",
+          "position": 50,
+          "focus": "Usa la expresión 'intento de boicot' entrecomillada, centrado en la cancelación del acto sin detallar el motivo atribuido"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Armengol, nueva líder del PSOE, acusa al PP de cuestionar el sistema democrático en su primer discurso",
+      "section": "Politica",
+      "facts": [
+        "Armengol debuta al frente del PSOE con un discurso contra el PP",
+        "Armengol afirma: 'No supieron perder y no saben ganar'",
+        "El PSOE acusa a PP y Vox de cuestionar el sistema democrático",
+        "El Español vincula el pacto PP-Vox con el franquismo, citando el año 1939",
+        "eldiario.es señala que Armengol prioriza las elecciones de mayo sobre el debate sucesorio interno"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "critica politica convencional",
+        "polo_b": "acusacion de deriva autoritaria/franquista",
+        "resumen": "los medios difieren en si presentan el ataque de Armengol al PP como estrategia politica habitual o como una denuncia grave de autoritarismo"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PSOE exige a Feijóo que deje de cuestionar el sistema democrático: “No supieron perder las elecciones y no saben ganarlas”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-psoe-exige-a-feijoo-que-deje-de-cuestionar-el-sistema-democratico-no-supieron-perder-las-elecciones-y-no-saben-ganarlas.html",
+          "position": 25,
+          "focus": "destaca la exigencia del PSOE de que el PP deje de cuestionar el sistema democratico, enmarcando el conflicto en terminos institucionales graves"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El PSOE activa el 'modo oposición' acusando a PP y Vox de «enfangar» cuestionando el sistema",
+          "link": "https://www.abc.es/espana/psoe-pone-modo-oposicion-acusando-pp-vox-20261209145948-nt.html",
+          "position": 55,
+          "focus": "usa comillas distanciadoras ('enfangar') y el termino 'modo oposicion', sugiriendo que es una estrategia politica del PSOE mas que un hecho objetivo"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Armengol prioriza las elecciones de mayo al debate sucesorio y carga contra el PP: “No supieron perder y no saben ganar”",
+          "link": "https://www.eldiario.es/politica/armengol-prioriza-elecciones-mayo-debate-sucesorio-carga-pp-no-supieron-perder-no-ganar_1_13724702.html",
+          "position": 40,
+          "focus": "enfoca en la prioridad estrategica de Armengol (elecciones de mayo) y cita la frase contra el PP sin enfasis en acusaciones de autoritarismo"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Armengol carga contra el PP en su debut al frente del PSOE: “No supieron perder y no saben ganar”",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704116/armengol-carga-pp-debut-frente-psoe-supieron-perder-ganar.html",
+          "position": 45,
+          "focus": "centra la pieza en el debut de Armengol como lider, usando la misma cita pero con enfoque mas descriptivo del evento"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Armengol identifica el pacto de PP y Vox con el franquismo: \"Desde el año 39 esto no sucedía en España\"",
+          "link": "https://www.elespanol.com/espana/politica/20261209/armengol-identifica-pacto-pp-vox-franquismo-ano-no-sucedia-espana/1003744488202_0.html",
+          "position": 90,
+          "focus": "eleva el tono comparando explicitamente el pacto PP-Vox con el franquismo de 1939, el encuadre mas fuerte de todos"
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Eisenkot alcanza un acuerdo con un partido ultraortodoxo que podría desplazar a Netanyahu del poder en Israel",
+      "section": "Internacional",
+      "facts": [
+        "Gadi Eisenkot cerró un pacto con un partido ultraortodoxo",
+        "El acuerdo se relaciona con la posibilidad de formar gobierno en Israel",
+        "Netanyahu es el primer ministro actual cuya continuidad está en juego",
+        "El Pais sitúa la votación clave este jueves"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "proceso incierto en curso",
+        "polo_b": "resultado ya consumado",
+        "resumen": "los medios difieren en si presentan el acuerdo como un paso que aumenta probabilidades o como un desenlace ya decidido"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
+          "link": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
+          "position": 25,
+          "focus": "destaca que el pacto 'aumenta opciones' de desbancar a Netanyahu, encuadrando el hecho como un paso favorable pero no definitivo, y fija una fecha concreta (jueves) para el desenlace"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Eisenkot cierra un pacto con un partido ultraortodoxo para gobernar en Israel",
+          "link": "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
+          "position": 45,
+          "focus": "describe el pacto de forma neutra como un acuerdo para gobernar, sin pronunciarse sobre si esto implica la caída de Netanyahu ni sobre la certeza del desenlace"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Eisenkot sella su pacto con los ultraortodoxos y deja a Netanyahu a un paso de la salida",
+          "link": "https://www.lavanguardia.com/internacional/20261209/11703661/eisenkot-somete-jueves-investidura-sustituir-netanyahu.html",
+          "position": 35,
+          "focus": "enfatiza que Netanyahu queda 'a un paso de la salida', sugiriendo inminencia pero manteniendo que aún no se ha consumado el cambio"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Gadi Eisenkot será el nuevo primer ministro de Israel tras alcanzar un acuerdo de coalición con los ultraortodoxos",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261209/gadi-eisenkot-nuevo-primer-ministro-israel-alcanzar-acuerdo-coalicion-ultraortodoxos/1003744488020_0.html",
+          "position": 90,
+          "focus": "afirma categóricamente que Eisenkot 'será' el nuevo primer ministro, presentando el resultado como un hecho consumado pese a que el acuerdo solo se refiere a una coalición, omitiendo la incertidumbre del proceso"
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Sánchez y Feijóo se reunirán el lunes 14 en Moncloa para iniciar el traspaso de poderes",
+      "section": "Politica",
+      "facts": [
+        "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa",
+        "El objetivo del encuentro es iniciar o organizar el traspaso de poderes",
+        "eldiario.es señala que Moncloa critica al PP por intentar gobernar 'por anticipado'",
+        "20minutos señala que Moncloa acusa al PP de realizar 'maniobras de distracción' en su diálogo con Vox",
+        "El Español afirma que ningún presidente derrotado había tardado tanto en reunirse"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "crítica a Sánchez por la demora",
+        "polo_b": "crítica al PP por anticiparse",
+        "resumen": "Los medios difieren en si el foco de la crítica implícita recae sobre la tardanza de Sánchez o sobre la actitud del PP ante el traspaso"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
+          "position": 50,
+          "focus": "Informa de la cita y su propósito sin introducir juicios sobre ninguna de las partes"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Sánchez y Feijóo se reunirán el lunes para iniciar el traspaso y Moncloa critica al PP por intentar gobernar por \"anticipado\"",
+          "link": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
+          "position": 65,
+          "focus": "Añade la crítica de Moncloa al PP por 'gobernar por anticipado', orientando el foco hacia la actitud del PP"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
+          "position": 50,
+          "focus": "Describe el hecho de forma neutra, centrada en la organización del traspaso"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Sánchez se reunirá con Feijóo el próximo lunes para iniciar el traspaso: ningún presidente derrotado había tardado tanto",
+          "link": "https://www.elespanol.com/espana/politica/20261209/sanchez-reunira-feijoo-proximo-lunes-iniciar-traspaso-ningun-presidente-derrotado-tardado/1003744487945_0.html",
+          "position": 35,
+          "focus": "Introduce un juicio implícito sobre la tardanza de Sánchez en reunirse, comparándolo con precedentes históricos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Sánchez y Feijóo se reunirán el día 14 mientras en Moncloa se acusa al PP de realizar \"maniobras de distracción\" en su diálogo con Vox",
+          "link": "https://www.20minutos.es/nacional/sanchez-feijoo-se-veran-antes-dia-17-mientras-moncloa-acusa-pp-maniobras-distraccion-su-negociacion-con-vox_7071156_0.html",
+          "position": 65,
+          "focus": "Recoge la acusación de Moncloa al PP por 'maniobras de distracción', desplazando el foco hacia el comportamiento del PP"
+        }
+      ],
+      "rango": 30,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "AfD gana unas elecciones regionales en Alemania, la primera victoria de la ultraderecha desde el fin del nazismo",
+      "section": "Internacional",
+      "facts": [
+        "AfD logra la victoria en una elección regional en Alemania",
+        "Es el primer gobierno regional de la ultraderecha alemana desde la derrota del nazismo y el fin de la Segunda Guerra Mundial",
+        "La victoria genera grietas entre los conservadores alemanes, según ABC",
+        "AfD celebra la ruptura del cortafuegos (cordón sanitario) y mira hacia el próximo Gobierno federal, según La Vanguardia",
+        "Partidos de la extrema derecha europea evitan acercarse a AfD, según El Español"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "alarma por normalización histórica de la ultraderecha",
+        "polo_b": "aislamiento/rechazo del partido incluso en su propio espectro",
+        "resumen": "Los medios difieren en si enfatizar la gravedad histórica y el avance de AfD o su carácter marginal y rechazado incluso por aliados ideológicos"
+      },
+      "frames": [
+        {
+          "outlet": "ABC",
+          "headline": "La victoria ultra de AfD abre grietas entre los conservadores de Alemania",
+          "link": "https://www.abc.es/internacional/victoria-ultra-afd-abre-grietas-conservadores-alemania-20261209185829-nt.html",
+          "position": 35,
+          "focus": "Centra el foco en las consecuencias internas para los conservadores alemanes, usando 'ultra' como calificativo pero sin profundizar en el impacto histórico ni en el rechazo externo"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Qué significa que la ultraderecha alemana logre su primer gobierno regional desde la derrota del nazismo y el fin de la Segunda Guerra Mundial",
+          "link": "https://www.eldiario.es/internacional/significa-ultraderecha-alemana-logre-primer-gobierno-regional-derrota-nazismo-segunda-guerra-mundial_129_13722997.html",
+          "position": 15,
+          "focus": "Enfatiza la dimensión histórica y democrática del hecho, vinculándolo explícitamente a la derrota del nazismo, lo que subraya la gravedad y alarma"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La ultraderecha alemana celebra la ruptura del cortafuegos y piensa ya en el próximo Gobierno federal",
+          "link": "https://www.lavanguardia.com/internacional/20261209/11704037/alemania-afd-ultraderecha-sajonia-anhalt-weidel-gobierno-federal-cortafuegos.html",
+          "position": 60,
+          "focus": "Adopta la perspectiva de AfD, describiendo su celebración y ambiciones futuras sin cuestionar ni alarmar, dando voz al triunfo del partido"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "AfD: cuando ni siquiera la extrema derecha europea quiere cerca a este partido alemán",
+          "link": "https://www.elespanol.com/mundo/20261209/afd-siquiera-extrema-derecha-europea-quiere-cerca-partido-aleman/1003744488430_0.html",
+          "position": 85,
+          "focus": "Destaca el rechazo que sufre AfD incluso dentro de la extrema derecha europea, minimizando su legitimidad y normalización"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "España registra un récord en el consumo de hipnosedantes, tranquilizantes y opioides mientras cae el de alcohol, tabaco y cannabis",
+      "section": "Sociedad",
+      "facts": [
+        "El consumo de alcohol, tabaco y cannabis ha caído en España (eldiario.es)",
+        "El consumo de hipnosedantes y opioides alcanza su récord en España (eldiario.es)",
+        "El consumo de pastillas para dormir y para la ansiedad registra su máximo histórico (ABC)",
+        "Según ABC, este consumo afecta más a mujeres que a hombres",
+        "El consumo de tranquilizantes y analgésicos opioides bate su récord en España (El País)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "eldiario.es",
+          "headline": "España registra una caída en el consumo de alcohol, tabaco y cannabis, pero hipnosedantes y opioides marcan récord",
+          "link": "https://www.eldiario.es/sociedad/espana-registra-caida-consumo-alcohol-tabaco-cannabis-hipnosedantes-opioides-marcan-record_1_13724608.html",
+          "position": 50,
+          "focus": "Contrasta la caída de sustancias tradicionales (alcohol, tabaco, cannabis) con el récord de hipnosedantes y opioides; no menciona diferencias de género."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El consumo de pastillas para dormir y para la ansiedad registra su máximo y afecta más a mujeres que a hombres",
+          "link": "https://www.abc.es/sociedad/consumo-pastillas-dormir-ansiedad-registra-maximo-afecta-20261209140954-nt.html",
+          "position": 50,
+          "focus": "Se centra en el récord de pastillas para dormir y ansiedad, y añade el dato de que afecta más a mujeres; omite la caída de otras sustancias."
+        },
+        {
+          "outlet": "El Pais",
+          "headline": "El consumo de tranquilizantes y analgésicos opioides bate su récord en España",
+          "link": "https://elpais.com/sociedad/2026-12-09/el-consumo-de-tranquilizantes-y-analgesicos-opioides-bate-su-record-en-espana.html",
+          "position": 50,
+          "focus": "Reporta únicamente el récord de tranquilizantes y analgésicos opioides, sin mencionar la caída de otras sustancias ni diferencias por género."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    }
+  ]
+}

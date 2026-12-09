@@ -1,607 +1,686 @@
 {
-  "fecha": "2026-12-08T15:53:02.554219+00:00",
+  "fecha": "2026-12-09T18:19:34.954783+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "AfD logra la presidencia de Sajonia-Anhalt, primer gobierno regional de este partido en Alemania desde 1945",
-      "section": "Internacional",
-      "facts": [
-        "AfD obtiene la presidencia regional de Sajonia-Anhalt",
-        "Es el primer gobierno regional de este partido en Alemania",
-        "Según los medios, no ocurría algo similar desde 1945 o desde el fin de la Segunda Guerra Mundial",
-        "El Mundo describe el hecho como una ruptura del cordón sanitario político"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "extrema derecha / ultraderecha (etiqueta explícita)",
-        "polo_b": "derecha radical (etiqueta suavizada)",
-        "resumen": "los medios difieren en la intensidad del calificativo usado para definir a AfD, desde 'extrema derecha/ultraderecha' hasta el más moderado 'derecha radical'"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
-          "link": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
-          "position": 10,
-          "focus": "usa 'extrema derecha' de forma directa, centrado en el hito histórico desde 1945"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
-          "link": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
-          "position": 8,
-          "focus": "usa 'ultraderechista' y añade el marco de ruptura del cordón sanitario, reforzando la lectura de anomalía democrática"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "La derecha radical de AfD consigue su primer Gobierno regional en Alemania",
-          "link": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html",
-          "position": 75,
-          "focus": "opta por 'derecha radical', una etiqueta más suave que evita el término 'extrema derecha'"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "La ultraderecha alemana consigue en Sajonia-Anhalt su primer gobierno regional desde la Segunda Guerra Mundial",
-          "link": "https://www.eldiario.es/internacional/ultraderecha-alemana-gobierno-regional-primera-vez-segunda-guerra-mundial_1_13722195.html",
-          "position": 10,
-          "focus": "usa 'ultraderecha' y sitúa el hecho en el contexto histórico de la Segunda Guerra Mundial"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "La ultraderecha llega al poder por primera vez desde 1945 en Alemania",
-          "link": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html",
-          "position": 10,
-          "focus": "usa 'ultraderecha' de forma directa, centrado en el hito de 1945"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La extrema derecha gobernará en Alemania por primera vez desde 1945: AfD presidirá en Sajonia-Anhalt",
-          "link": "https://www.elespanol.com/mundo/europa/20261208/afd-no-logra-apoyos-gobernar-sajonia-anhalt-ulrich-siegmund-enfrentara-segunda-votacion-dias/1003744486801_0.html",
-          "position": 10,
-          "focus": "usa 'extrema derecha' y detalla el partido y la región"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "La AfD alemana consigue el primer gobierno regional de ultraderecha desde la Segunda Guerra Mundial",
-          "link": "https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html",
-          "position": 10,
-          "focus": "usa 'ultraderecha' y enfatiza el carácter histórico del hecho"
-        }
-      ],
-      "rango": 67,
-      "discrepancia": "alta",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU y descarta presentarse a la presidencia",
-      "section": "Internacional",
-      "facts": [
-        "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU",
-        "Descarta presentarse a la presidencia de EEUU",
-        "El Mundo señala que busca suceder al líder demócrata en el Senado",
-        "La Vanguardia y El Español precisan que la candidatura al Senado sería en 2028"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la presidencia",
-          "link": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
-          "position": 50,
-          "focus": "Anuncia candidatura al Senado y descarta presidencia, sin mencionar año ni liderazgo concreto"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Alexandria Ocasio-Cortez se postula para suceder al líder demócrata en el Senado y descarta la carrera presidencial",
-          "link": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html",
-          "position": 50,
-          "focus": "Añade que busca suceder al líder demócrata en el Senado, descarta presidencia"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU y aparca la carrera presidencial",
-          "link": "https://www.eldiario.es/internacional/alexandria-ocasio-cortez-anuncia-candidatura-senado-aparca-carrera-presidencial_1_13722685.html",
-          "position": 50,
-          "focus": "Anuncia candidatura al Senado y aparca (no descarta definitivamente) la carrera presidencial"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "La progresista Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EE.UU. en el 2028",
-          "link": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html",
-          "position": 50,
-          "focus": "Centra el titular en la fecha concreta (2028) y califica a AOC como progresista"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Ocasio-Cortez anuncia que se postulará como senadora en 2028 y renuncia a ser candidata a la presidencia de EEUU",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261208/ocasio-cortez-anuncia-postulara-senadora-renuncia-candidata-presidencia-eeuu/1003744486961_0.html",
-          "position": 50,
-          "focus": "Combina el anuncio de candidatura al Senado en 2028 con la renuncia a la presidencia"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Alexandria Ocasio-Cortez anuncia que no se presentará a la Casa Blanca y será candidata al Senado en EEUU",
-          "link": "https://www.20minutos.es/internacional/alexandra-ocasio-cortez-descarta-presentarse-casa-blanca-anuncia-su-candidatura-senado-eeuu_7070802_0.html",
-          "position": 50,
-          "focus": "Invierte el orden: primero destaca que no irá a la Casa Blanca, luego la candidatura al Senado"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC"
-      ]
-    },
-    {
-      "neutral_headline": "Distintas noticias de actualidad política y judicial en España",
+      "neutral_headline": "La Fundación Disenso, vinculada a Vox, pide o anticipa la entrada de Vox en un gobierno de coalición con el PP",
       "section": "Politica",
       "facts": [
-        "Un juez en activo pidió públicamente firmas contra el ministro Marlaska, diciéndole que es 'un hombre mayor' con poco tiempo de vida profesional",
-        "Feijóo exigió a Sánchez los nombres y las cantidades de los 100 mayores beneficiarios de los Fondos UE",
-        "Page comentó que la UCO pide investigar a Pedro Sánchez por las 'cloacas del PSOE', señalando que en España es posible que los culpables queden libres",
-        "Robles, como jueza del Supremo, votó que un Gobierno en funciones no podía indultar, y ahora decidirá sobre el caso de García Ortiz"
+        "La Fundación Disenso está presidida por Santiago Abascal",
+        "La Fundación Disenso está financiada por Vox",
+        "La fundación pide o anticipa una coalición de gobierno entre Vox y PP",
+        "La fundación reclama 'ambición' y no 'anteponer el egoísmo de partido'",
+        "La fundación habla de una 'coalición bien entendida'"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
-          "link": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html",
+          "headline": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+          "link": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
           "position": 50,
-          "focus": "Centra la atención en la crítica de un juez contra Marlaska, sin relación directa con las otras noticias"
+          "focus": "Destaca la anticipación de entrada de Vox en el Gobierno; no menciona la financiación de la fundación por Vox"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Feijóo exige a Sánchez los nombres de los 100 mayores agraciados con los Fondos UE y los importes recibidos",
-          "link": "https://www.elmundo.es/espana/2026/12/07/6b16d3ba21efa0cf278b4576.html",
+          "headline": "La fundación de Vox apuesta por una \"coalición\" para gobernar España: pide \"ambición\" y no \"anteponer el egoísmo de partido\"",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b1946f0fc6c83795c8b45a7.html",
           "position": 50,
-          "focus": "Se enfoca en la petición de Feijóo sobre transparencia en fondos europeos"
+          "focus": "Cita textualmente las peticiones de 'ambición' y no anteponer el egoísmo de partido; enfatiza la petición de coalición"
         },
         {
-          "outlet": "ABC",
-          "headline": "Page, sobre que la UCO pida investigar a Pedro Sánchez por las cloacas del PSOE: «En España es bastante posible que culpables queden libres»",
-          "link": "https://www.abc.es/play/television/noticias/page-sobre-uco-quiera-investigar-pedro-sanchez-20261208125529-nt.html",
+          "outlet": "eldiario.es",
+          "headline": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
+          "link": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
           "position": 50,
-          "focus": "Recoge la opinión de Page sobre la investigación de la UCO a Sánchez"
+          "focus": "Resalta que la fundación está financiada por Vox, aportando contexto sobre su relación con el partido"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704222/fundacion-vox-pide-coalicion-entendida-formar-gobierno-pp.html",
+          "position": 50,
+          "focus": "Usa la expresión textual 'coalición bien entendida' como eje de la petición"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Robles votó como jueza del Supremo que un Gobierno en funciones no podía indultar pero decidirá sobre García Ortiz",
-          "link": "https://www.elespanol.com/espana/politica/20261208/robles-voto-jueza-supremo-gobierno-funciones-no-podia-indultar-decidira-garcia-ortiz/1003744486266_0.html",
+          "headline": "Disenso, la fundación que preside Abascal, da por hecho que Vox entrará en un gobierno de coalición con el PP",
+          "link": "https://www.elespanol.com/espana/politica/20261209/disenso-fundacion-preside-abascal-da-hecho-vox-entrara-gobierno-coalicion-pp/1003744488415_0.html",
           "position": 50,
-          "focus": "Destaca la trayectoria judicial de Robles y su papel futuro en el caso García Ortiz"
+          "focus": "Enfatiza que Abascal preside la fundación y que esta 'da por hecho' la entrada en el Gobierno"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
         "20minutos",
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Vox recurre el escrutinio del voto CERA en todas las provincias y la entrega de credenciales a los diputados queda retrasada",
+      "section": "Politica",
+      "facts": [
+        "Vox ha presentado recursos contra el escrutinio del voto CERA en todas las provincias de España",
+        "Los recursos han provocado que se retrase o suspenda la entrega de credenciales (actas) a los nuevos diputados",
+        "La Junta Electoral Central debe resolver estos recursos",
+        "Vox justifica sus recursos alegando un aumento del voto CERA que considera desproporcionado a favor del PSOE"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "enfoque procedimental (retraso institucional)",
+        "polo_b": "enfoque de sospecha electoral (alza desproporcionada a favor del PSOE)",
+        "resumen": "Los medios difieren en si centran el titular en el efecto institucional del recurso (retraso de credenciales) o en la justificacion/alegacion de Vox sobre un supuesto fraude o anomalia a favor del PSOE"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los recursos de Vox sobre el voto CERA retrasan la entrega de actas de diputados hasta que la Junta Electoral Central resuelva",
+          "link": "https://elpais.com/espana/2026-12-09/los-recursos-de-vox-sobre-el-voto-cera-paralizan-la-entrega-de-actas-de-diputados-hasta-que-la-junta-electoral-central-resuelva.html",
+          "position": 15,
+          "focus": "Destaca el retraso institucional y la necesidad de que la Junta Electoral Central resuelva; omite la justificacion de Vox sobre el PSOE"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El recurso de Vox por el escrutinio del voto CERA en toda España retrasa la entrega de las credenciales a diputados",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b193cd8fc6c8319438b4593.html",
+          "position": 15,
+          "focus": "Centra el titular en el retraso de credenciales por el recurso de Vox sobre el escrutinio CERA; no menciona la alegacion sobre el PSOE"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
+          "link": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+          "position": 85,
+          "focus": "Pone el foco en la justificacion de Vox (aumento desproporcionado a favor del PSOE) citandola entre comillas; omite el efecto institucional de retraso"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El Congreso suspende la entrega de credenciales a los nuevos diputados por los recursos de Vox",
+          "link": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
+          "position": 15,
+          "focus": "Resalta la suspension de la entrega de credenciales por parte del Congreso a causa de los recursos de Vox; no explica el motivo alegado por Vox"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Vox recurre el voto CERA por su  alza \"desproporcionada\" a favor del PSOE y bloquea el inicio de entrega de actas a los diputados",
+          "link": "https://www.elespanol.com/espana/politica/20261209/vox-presenta-recursos-todas-juntas-provinciales-aumento-desproporcionado-voto-cera-favor-psoe/1003744487742_0.html",
+          "position": 70,
+          "focus": "Combina la alegacion de Vox sobre el alza desproporcionada del PSOE con el bloqueo de la entrega de actas, dando peso a ambos elementos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Vox recurre los resultados del voto CERA por el \"injustificado y desproporcionado\" alza del PSOE",
+          "link": "https://www.20minutos.es/nacional/vox-recurre-los-resultados-voto-cera-por-incremento-desproporcionado-injustificado-psoe_7071135_0.html",
+          "position": 80,
+          "focus": "Enfatiza la calificacion de Vox del alza del PSOE como 'injustificada y desproporcionada', centrando el titular en esa acusacion"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La Policía (UDEF) relaciona las joyas encontradas en la oficina de Zapatero con una joyería/fabricante libanés",
+      "section": "Politica",
+      "facts": [
+        "La Udef (Policía) ha informado sobre el origen de unas joyas relacionadas con Zapatero",
+        "Las joyas se vinculan a una firma libanesa, identificada como Tufenkjian (El Mundo, eldiario.es)",
+        "El Pais y El Espanol afirman que la Policia informo al juez de que las joyas son de una joyeria de Libano",
+        "ABC indica que la Policia 'cree' que las joyas pudieron ser fabricadas por Tufenkjian",
+        "eldiario.es señala que la UDEF 'especula' sobre el origen y menciona que la firma vende en Arabia Saudi",
+        "La Vanguardia y 20minutos afirman que la UDEF situa o vincula el fabricante en Libano"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "informacion confirmada",
+        "polo_b": "hipotesis/especulacion",
+        "resumen": "Los medios varian en el grado de certeza con que presentan la vinculacion policial entre las joyas y la firma libanesa, desde tratarlo como hecho verificado hasta presentarlo como mera especulacion."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Policía informa al juez de que las joyas de Zapatero son de una joyería de Líbano",
+          "link": "https://elpais.com/espana/2026-12-09/la-policia-informa-al-juez-de-que-las-joyas-del-zapatero-son-de-una-joyeria-del-libano.html",
+          "position": 15,
+          "focus": "Presenta la informacion policial como un hecho trasladado formalmente al juez, sin matices de duda."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Udef vincula las joyas de Zapatero a la joyería libanesa Tufenkjian",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b198c66e4d4d8c14d8b45bc.html",
+          "position": 30,
+          "focus": "Afirma la vinculacion de forma directa, nombrando la firma, con tono mas asertivo que especulativo."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Policía cree que las joyas de Zapatero pudieron ser fabricadas por la firma libanesa Tufenkjian",
+          "link": "https://www.abc.es/espana/policia-cree-joyas-zapatero-pudieron-fabricadas-firma-20261209181900-nt.html",
+          "position": 55,
+          "focus": "Usa el verbo 'cree' y 'pudieron ser', introduciendo cierta cautela sobre la certeza del hallazgo."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La UDEF especula sobre el origen de las joyas de Zapatero y lo sitúa en una firma libanesa que vende en Arabia Saudí",
+          "link": "https://www.eldiario.es/politica/udef-especula-origen-joyas-zapatero-situa-firma-libanesa-vende-arabia-saudi_1_13725303.html",
+          "position": 80,
+          "focus": "Enfatiza explicitamente la naturaleza especulativa de la informacion y añade un dato adicional (venta en Arabia Saudi) que matiza la certeza."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html",
+          "position": 30,
+          "focus": "Describe la vinculacion como una ubicacion geografica concreta, con tono firme pero sin el verbo 'informa'."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Policía informa al juez de que las joyas halladas en la oficina de Zapatero tienen su origen en una joyería de Líbano",
+          "link": "https://www.elespanol.com/espana/tribunales/20261209/policia-informa-juez-joyas-zapatero-origen-joyeria-libano/1003744488551_0.html",
+          "position": 15,
+          "focus": "Igual que El Pais, trata la informacion como comunicada formalmente al juez, reforzando su caracter de hecho."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La UDEF vincula las joyas del expresidente Zapatero con un fabricante del Líbano",
+          "link": "https://www.20minutos.es/nacional/udef-vincula-las-joyas-zapatero-con-un-fabricante-libano_7071386_0.html",
+          "position": 30,
+          "focus": "Vincula de forma directa a un fabricante concreto, con tono declarativo similar a El Mundo."
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "El Tribunal Supremo confirma la absolución de Dani Alves por agresión sexual, citando falta de pruebas suficientes",
+      "section": "Sociedad",
+      "facts": [
+        "El Tribunal Supremo confirmó la absolución de Dani Alves",
+        "La acusación era de agresión sexual/violación a una joven en Barcelona en 2022",
+        "El Pais y ABC citan la expresión textual 'falta de prueba suficiente'",
+        "eldiario.es atribuye la absolución a 'falta de pruebas' de agresión sexual",
+        "La Vanguardia añade que el Supremo precisó que la absolución no implica que la denunciante mintiera",
+        "El Español señala que Alves fue encarcelado por esta causa antes de ser absuelto"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "vindicación plena de Alves",
+        "polo_b": "cautela sobre la credibilidad de la denunciante",
+        "resumen": "Los medios varían entre presentar la absolución como una reivindicación total del acusado o como una decisión técnica por falta de pruebas que no invalida el testimonio de la denunciante"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Supremo confirma la absolución de Dani Alves de la violación a una joven en 2022 por falta de prueba “suficiente”",
+          "link": "https://elpais.com/sociedad/2026-12-09/el-supremo-confirma-la-absolucion-de-dani-alves-de-un-delito-de-agresion-sexual.html",
+          "position": 50,
+          "focus": "Cita la expresión judicial 'falta de prueba suficiente' sin añadir matices adicionales sobre la víctima"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Tribunal Supremo confirma la absolución de Dani Alves por la agresión sexual a una joven en Barcelona",
+          "link": "https://www.elmundo.es/cataluna/2026/12/09/6b193db8e85ece7e538b45a8.html",
+          "position": 40,
+          "focus": "Se centra en la confirmación judicial del fallo, sin mencionar la causa específica ni matices sobre la denunciante"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Supremo confirma la absolución de Dani Alves por «falta de prueba suficiente»",
+          "link": "https://www.abc.es/deportes/supremo-confirma-absolucion-dani-alves-falta-prueba-20261209123313-nt.html",
+          "position": 50,
+          "focus": "Reproduce la misma frase textual del fallo que El País, manteniendo neutralidad"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Supremo confirma la absolución de Dani Alves por falta de pruebas de agresión sexual",
+          "link": "https://www.eldiario.es/catalunya/supremo-confirma-absolucion-dani-alves-falta-pruebas-agresion-sexual_1_13704769.html",
+          "position": 45,
+          "focus": "Atribuye la absolución a falta de pruebas de agresión sexual, en tono descriptivo"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El TS precisa que la absolución de Alves no implica que la denunciante mintiera",
+          "link": "https://www.lavanguardia.com/sucesos/20261209/11703899/supremo-confirma-absolucion-dani-alves-agresion-sexual.html",
+          "position": 70,
+          "focus": "Resalta que el tribunal aclara que la absolución no significa que la denunciante mintiera, protegiendo su credibilidad"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Dani Alves, absuelto en firme de la agresión sexual por la que fue encarcelado: el Supremo confirma el fallo exculpatorio",
+          "link": "https://www.elespanol.com/deportes/20261209/dani-alves-absuelto-firme-agresion-sexual-encarcelado-supremo-confirma-fallo-exculpatorio/1003744487406_0.html",
+          "position": 25,
+          "focus": "Enfatiza que Alves fue encarcelado por esta causa, reforzando la narrativa de vindicación del acusado"
+        }
+      ],
+      "rango": 45,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "El vestido de la venganza de Diana de Gales se subasta en Sotheby's por una cifra récord",
+      "section": "Cultura",
+      "facts": [
+        "El vestido conocido como 'de la venganza' de Diana de Gales fue subastado por Sotheby's",
+        "El Pais, ABC y La Vanguardia cifran la venta en 5,3 millones de euros",
+        "El Espanol cifra la venta en 5,8 millones de euros",
+        "La subasta establecio un precio record para la prenda"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El icónico vestido de la venganza de Diana de Gales se subasta por un precio récord de 5,3 millones de euros",
+          "link": "https://elpais.com/gente/2026-12-09/el-iconico-vestido-de-la-venganza-de-diana-de-gales-se-subasta-por-un-precio-record-de-53-millones-de-euros.html",
+          "position": 50,
+          "focus": "Destaca el caracter iconico del vestido y el precio record de 5,3 millones de euros"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El 'vestido de la venganza' de Diana de Gales supera todos los récords y se vende por 5,3 millones de euros",
+          "link": "https://www.abc.es/gente/vendido-vestido-venganza-diana-gales-millones-euros-20261209174921-nt.html",
+          "position": 50,
+          "focus": "Enfatiza que supera todos los records con una cifra de 5,3 millones de euros"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El desorbitado precio récord que ha alcanzado el vestido de la venganza de la princesa Diana",
+          "link": "https://www.lavanguardia.com/gente/20261209/11703869/desorbitado-precio-record-alcanzado-vestido-venganza-princesa-diana.html",
+          "position": 50,
+          "focus": "Resalta lo desorbitado del precio alcanzado, citando 5,3 millones de euros"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El 'vestido de la venganza' de la princesa Diana de Gales se vende por 5,8 millones tras una subasta histórica en Sotheby's",
+          "link": "https://www.elespanol.com/corazon/casas-reales/20261209/vestido-venganza-princesa-diana-gales-vende-millones-subasta-historica-sothebys/1003744488478_0.html",
+          "position": 50,
+          "focus": "Reporta la venta en 5,8 millones de euros y enmarca la subasta como historica en Sotheby's"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El ministro Urtasun anuncia que no recogerá su acta de diputado",
+      "section": "Politica",
+      "facts": [
+        "Urtasun no recogerá su acta de diputado",
+        "Urtasun declaró: 'Hay momentos en la vida política en los que hay que saber dejar paso'",
+        "Según eldiario.es, Urtasun seguirá en la dirección de los Comuns"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "decisión personal de dejar paso",
+        "polo_b": "renovación estratégica del liderazgo de la izquierda",
+        "resumen": "El Mundo enmarca la renuncia como parte de un relevo generacional/estratégico en la izquierda, mientras el resto se limita a reportar el hecho y la cita del propio Urtasun sin esa interpretación añadida"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El ministro Urtasun da un paso atrás y anuncia que no recogerá el acta de diputado",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-ministro-urtasun-da-un-paso-atras-y-anuncia-que-no-recogera-el-acta-de-diputado.html",
+          "position": 50,
+          "focus": "Informa el hecho de la renuncia al acta sin atribuir motivos adicionales más allá de lo declarado"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html",
+          "position": 80,
+          "focus": "Enmarca la decisión como un gesto para permitir una 'nueva etapa' liderada por otros en la izquierda, añadiendo una lectura estratégica no presente en los demás titulares"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
+          "link": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
+          "position": 45,
+          "focus": "Reporta la renuncia al acta pero añade el dato de que mantiene su cargo en la dirección de los Comuns, matizando el alcance de la salida"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Última hora política, en directo | Urtasun no recogerá el acta de diputado: \"Hay momentos en la vida política en los que hay que saber dejar paso\"",
+          "link": "https://www.elespanol.com/espana/politica/20261209/ultima-hora-politica-directo-pp-vox-mantienen-contactos-negociar-pacto-permita-formar-nuevo-gobierno/1003744487312_10.html",
+          "position": 50,
+          "focus": "Cita textualmente las palabras de Urtasun sobre 'dejar paso' sin interpretación adicional sobre el contexto político"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Ernest Urtasun no recogerá su acta de diputado: \"Hay momentos en los que hay que saber dejar paso\"",
+          "link": "https://www.20minutos.es/nacional/ultima-hora-directo-formacion-nuevo-gobierno-gestora-psoe-actualidad-politica_7070969_6.html",
+          "position": 50,
+          "focus": "Reproduce la misma cita central sin enmarcarla en una narrativa de cambio de liderazgo"
+        }
+      ],
+      "rango": 35,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Puigdemont denuncia que un cine de Bruselas canceló su acto de despedida",
+      "section": "Politica",
+      "facts": [
+        "Puigdemont iba a celebrar un acto de despedida en un cine de Bruselas (Bélgica)",
+        "El acto fue cancelado",
+        "Puigdemont atribuye la cancelación a un boicot o veto",
+        "El Mundo identifica el cine como Kinepolis",
+        "El Pais señala que Puigdemont habla de 'intereses comerciales' españoles"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Puigdemont denuncia un veto a su acto de despedida en Bélgica por “intereses comerciales” españoles",
+          "link": "https://elpais.com/espana/catalunya/2026-12-09/puigdemont-denuncia-un-veto-a-su-acto-de-despedida-en-belgica-por-intereses-comerciales-espanoles.html",
+          "position": 50,
+          "focus": "Recoge la denuncia de Puigdemont citando textualmente 'intereses comerciales' españoles como causa alegada, sin nombrar el cine"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El regreso de Carles Puigdemont comienza con polémica: acusa al cine Kinepolis de \"boicot\" a su despedida en Bélgica",
+          "link": "https://www.elmundo.es/cataluna/2026/12/09/6b198ce8e4d4d895658b4570.html",
+          "position": 50,
+          "focus": "Identifica el cine (Kinepolis) y usa la palabra 'boicot' entrecomillada, enmarcándolo como inicio polémico de su regreso"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Puigdemont tilda de \"intento de boicot\" que un cine de Bruselas cancele su acto de despedida",
+          "link": "https://www.20minutos.es/internacional/puigdemont-tilda-intento-boicot-que-un-cine-bruselas-cancele-su-acto-despedida_7071376_0.html",
+          "position": 50,
+          "focus": "Usa la expresión 'intento de boicot' entrecomillada, centrado en la cancelación del acto sin detallar el motivo atribuido"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
         "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Trump amenaza con retirar tropas de Europa y ayuda a Ucrania si demócratas no evitan un cierre de Gobierno",
-      "section": "Internacional",
+      "neutral_headline": "Armengol, nueva líder del PSOE, acusa al PP de cuestionar el sistema democrático en su primer discurso",
+      "section": "Politica",
       "facts": [
-        "Trump advirtió con retirar las tropas estadounidenses de Europa",
-        "La amenaza incluye también suspender la ayuda a Ucrania",
-        "La condición está vinculada a la aprobación de los presupuestos y evitar un shutdown o cierre parcial del Gobierno",
-        "Un hombre rescató en el mar a un migrante que llevaba más de un día nadando"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El hombre que rescató del mar a un migrante que llevaba más de un día nadando: “Llamarlos invasores me parece sencillamente insoportable”",
-          "link": "https://elpais.com/espana/2026-12-08/el-hombre-que-rescato-del-mar-a-un-migrante-que-llevaba-mas-de-un-dia-nadando-llamar-a-esta-gente-invasores-me-parece-sencillamente-insoportable.html",
-          "position": 50,
-          "focus": "Pieza sobre un hecho distinto (rescate de un migrante en el mar), no comparable con la noticia de Trump; destaca el testimonio humano del rescatador y su rechazo a la retórica de 'invasores'."
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Trump amenaza con retirar las tropas de Europa y la ayuda a Ucrania si los demócratas no aprueban sus cuentas y evitan otro 'shutdown'",
-          "link": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
-          "position": 50,
-          "focus": "Reporta la amenaza de Trump centrando la condición en que los demócratas aprueben las cuentas y eviten el shutdown; no usa comillas en el verbo condicional."
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Trump amenaza con retirar las tropas en Europa y la ayuda a Kiev si los demócratas \"fuerzan\" el cierre parcial del Gobierno",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261207/trump-amenaza-retirar-tropas-europa-ayuda-kiev-democratas-causan-cierre-parcial-gobierno/1003744486611_0.html",
-          "position": 50,
-          "focus": "Reporta la misma amenaza de Trump pero entrecomilla 'fuerzan', marcando que es una atribución textual de Trump sobre la causa del cierre."
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Mundo",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Tres piezas informativas sin relación temática entre sí",
-      "section": "Sociedad",
-      "facts": [
-        "Más de 200 teletrabajadores se han instalado en Benarrabá, un pueblo de Málaga (El País)",
-        "Se realiza un entrenamiento relacionado con el manejo de robots militares en Ucrania (El Mundo)",
-        "Sito Miñanco y otras 13 personas detenidas en una operación antidroga en Cambados pasan a disposición judicial este martes (eldiario.es)"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Una historia de éxito: más de 200 teletrabajadores de medio planeta revolucionan Benarrabá, un pequeño pueblo de Málaga",
-          "link": "https://elpais.com/espana/2026-12-08/una-historia-de-exito-mas-de-200-teletrabajadores-de-medio-planeta-revolucionan-benarraba-un-pequeno-pueblo-de-malaga.html",
-          "position": 50,
-          "focus": "Destaca el impacto positivo del teletrabajo en la repoblación de un pueblo malagueño; no trata otros temas."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Entrenándose para manejar el ejército de robots de Ucrania",
-          "link": "https://www.elmundo.es/internacional/2026/12/07/6b12929521efa005248b45bb.html",
-          "position": 50,
-          "focus": "Se centra en el entrenamiento militar con robots en el contexto de la guerra de Ucrania; no menciona otros hechos."
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Sito Miñanco y otros 13 detenidos en una operación antidroga en Cambados pasan este martes a disposición judicial",
-          "link": "https://www.eldiario.es/galicia/sito-minanco-13-detenidos-operacion-antidroga-cambados-pasan-martes-disposicion-judicial_1_13722271.html",
-          "position": 50,
-          "focus": "Informa sobre una operación antidroga y la situación judicial de los detenidos; no aborda otros asuntos."
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Espanol",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Un hombre apuñala a su mujer y a su hijo de 9 años en una vivienda de Leganés",
-      "section": "Sociedad",
-      "facts": [
-        "Un hombre apuñaló a su mujer y a su hijo de nueve años en una vivienda de Leganés",
-        "El hombre fue detenido tras el ataque, según El Mundo",
-        "La mujer y el hijo resultaron heridos graves, según 20minutos",
-        "En León murió un hombre y una mujer resultó herida tras un incendio en un piso, según El País"
+        "Armengol debuta al frente del PSOE con un discurso contra el PP",
+        "Armengol afirma: 'No supieron perder y no saben ganar'",
+        "El PSOE acusa a PP y Vox de cuestionar el sistema democrático",
+        "El Español vincula el pacto PP-Vox con el franquismo, citando el año 1939",
+        "eldiario.es señala que Armengol prioriza las elecciones de mayo sobre el debate sucesorio interno"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "foco en el agresor",
-        "polo_b": "foco en las víctimas",
-        "resumen": "Los medios eligen situar como protagonista del titular al agresor detenido o a la mujer e hijo heridos."
+        "polo_a": "critica politica convencional",
+        "polo_b": "acusacion de deriva autoritaria/franquista",
+        "resumen": "los medios difieren en si presentan el ataque de Armengol al PP como estrategia politica habitual o como una denuncia grave de autoritarismo"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Muere un hombre y una mujer sale herida tras un incendio en un piso en León",
-          "link": "https://elpais.com/espana/2026-12-08/muere-un-hombre-y-una-mujer-sale-herida-tras-un-incendio-en-un-piso-en-leon.html",
-          "position": 50,
-          "focus": "Relata un suceso distinto (incendio mortal en León) sin relación aparente con el caso de Leganés."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Detenido tras apuñalar a su mujer y a su hijo de nueve años en Leganés",
-          "link": "https://www.elmundo.es/madrid/2026/12/08/6b17ea52fc6c83574a8b456f.html",
-          "position": 20,
-          "focus": "Centra el titular en la detención del agresor, nombrándolo como sujeto de la acción."
+          "headline": "El PSOE exige a Feijóo que deje de cuestionar el sistema democrático: “No supieron perder las elecciones y no saben ganarlas”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-psoe-exige-a-feijoo-que-deje-de-cuestionar-el-sistema-democratico-no-supieron-perder-las-elecciones-y-no-saben-ganarlas.html",
+          "position": 25,
+          "focus": "destaca la exigencia del PSOE de que el PP deje de cuestionar el sistema democratico, enmarcando el conflicto en terminos institucionales graves"
         },
         {
           "outlet": "ABC",
-          "headline": "Un hombre acuchilla a su mujer e hijo de 9 años en su vivienda de Leganés",
-          "link": "https://www.abc.es/espana/madrid/hombre-acuchilla-mujer-hijo-anos-vivienda-leganes-20261208121352-nt.html",
-          "position": 15,
-          "focus": "Pone al hombre como sujeto activo de la frase, destacando su acción violenta."
+          "headline": "El PSOE activa el 'modo oposición' acusando a PP y Vox de «enfangar» cuestionando el sistema",
+          "link": "https://www.abc.es/espana/psoe-pone-modo-oposicion-acusando-pp-vox-20261209145948-nt.html",
+          "position": 55,
+          "focus": "usa comillas distanciadoras ('enfangar') y el termino 'modo oposicion', sugiriendo que es una estrategia politica del PSOE mas que un hecho objetivo"
         },
         {
-          "outlet": "20minutos",
-          "headline": "Una mujer y su hijo de 9 años, heridos graves tras ser apuñalados por un hombre en una vivienda de Leganés",
-          "link": "https://www.20minutos.es/madrid/una-mujer-su-hijo-9-anos-heridos-graves-tras-ser-agredidos-con-un-arma-blanca-por-un-hombre-un-piso-leganes_7070764_0.html",
-          "position": 80,
-          "focus": "Coloca a la mujer y al hijo como protagonistas, destacando su estado de gravedad."
+          "outlet": "eldiario.es",
+          "headline": "Armengol prioriza las elecciones de mayo al debate sucesorio y carga contra el PP: “No supieron perder y no saben ganar”",
+          "link": "https://www.eldiario.es/politica/armengol-prioriza-elecciones-mayo-debate-sucesorio-carga-pp-no-supieron-perder-no-ganar_1_13724702.html",
+          "position": 40,
+          "focus": "enfoca en la prioridad estrategica de Armengol (elecciones de mayo) y cita la frase contra el PP sin enfasis en acusaciones de autoritarismo"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Armengol carga contra el PP en su debut al frente del PSOE: “No supieron perder y no saben ganar”",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704116/armengol-carga-pp-debut-frente-psoe-supieron-perder-ganar.html",
+          "position": 45,
+          "focus": "centra la pieza en el debut de Armengol como lider, usando la misma cita pero con enfoque mas descriptivo del evento"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Armengol identifica el pacto de PP y Vox con el franquismo: \"Desde el año 39 esto no sucedía en España\"",
+          "link": "https://www.elespanol.com/espana/politica/20261209/armengol-identifica-pacto-pp-vox-franquismo-ano-no-sucedia-espana/1003744488202_0.html",
+          "position": 90,
+          "focus": "eleva el tono comparando explicitamente el pacto PP-Vox con el franquismo de 1939, el encuadre mas fuerte de todos"
         }
       ],
       "rango": 65,
       "discrepancia": "alta",
       "silenciosos": [
-        "El Espanol",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Cuatro piezas informativas distintas: declaraciones del príncipe Enrique, fallecimiento de Bernardo M. Cremades y operación de Florentino Pérez",
-      "section": "Sociedad",
-      "facts": [
-        "El príncipe Enrique expresó su deseo de reconciliación con la familia real y mencionó un plazo de 10 años (El País).",
-        "Bernardo M. Cremades, abogado pionero del arbitraje internacional, ha muerto (El Mundo).",
-        "Florentino Pérez fue operado del tendón de Aquiles (ABC).",
-        "Florentino Pérez fue sometido a una intervención quirúrgica y, según declaraciones citadas, iniciará un periodo de convalecencia (20minutos)."
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El príncipe Enrique expresa de nuevo su deseo de reconciliación con la familia real: “Ojalá no tenga que esperar 10 años y haya paz”",
-          "link": "https://elpais.com/gente/2026-12-08/el-principe-enrique-expresa-de-nuevo-su-deseo-de-reconciliacion-con-la-familia-real-ojala-no-tenga-que-esperar-10-anos-y-haya-paz.html",
-          "position": 50,
-          "focus": "Informa sobre declaraciones del príncipe Enrique respecto a la reconciliación familiar; no guarda relación con las demás piezas."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Muere el abogado Bernardo M. Cremades, pionero del arbitraje internacional",
-          "link": "https://www.elmundo.es/espana/2026/12/08/6b181ad8e85ece954b8b4590.html",
-          "position": 50,
-          "focus": "Informa sobre el fallecimiento de un abogado especializado en arbitraje; noticia independiente de las demás."
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Florentino Pérez, operado del tendón de Aquiles",
-          "link": "https://www.abc.es/deportes/real-madrid/florentino-perez-operado-exito-rotura-tendon-aquiles-20261208120446-nt.html",
-          "position": 50,
-          "focus": "Describe la operación de Florentino Pérez del tendón de Aquiles, centrado en el dato médico."
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Florentino Pérez, sometido a una intervención quirúrgica: \"Iniciará un periodo de convalecencia\"",
-          "link": "https://www.20minutos.es/deportes/futbol/florentino-perez-operado-una-rotura-tendon-aquiles_7070753_0.html",
-          "position": 50,
-          "focus": "Describe la misma intervención quirúrgica de Florentino Pérez, añadiendo una cita sobre la convalecencia, sin contradecir a ABC."
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "El Espanol",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Piezas culturales: reencuentro de Radcliffe con su doble de acción, debate sobre el atractivo de Jane Austen y reconocimiento de Bad Bunny por 'Time'",
-      "section": "Cultura",
-      "facts": [
-        "Daniel Radcliffe se reencontró con su doble de acción de las películas de Harry Potter",
-        "El doble de acción quedó paralítico durante el rodaje de la saga",
-        "Se publica un artículo sobre por qué sigue habiendo interés por las novelas de Jane Austen",
-        "Una fuente citada afirma que la historia romántica es el gancho pero no lo más interesante del relato",
-        "La revista 'Time' ha nombrado a Bad Bunny icono del año",
-        "Bad Bunny declara 'Ser uno mismo es la mejor sensación'",
-        "Según 20minutos, se cita a Bad Bunny diciendo que 'ha reverberado a través de países y pueblos del mundo'"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Daniel Radcliffe se reencuentra con su doble de acción en ‘Harry Potter’, quien se quedó paralítico durante el rodaje",
-          "link": "https://elpais.com/gente/2026-12-08/daniel-radcliffe-se-reencuentra-con-su-doble-de-accion-en-harry-potter-quien-se-quedo-paralitico-durante-el-rodaje.html",
-          "position": 50,
-          "focus": "Centra la noticia en el reencuentro emotivo entre Radcliffe y su doble, destacando la lesión sufrida; no hay comparación con otros medios sobre este hecho"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "¿Por qué nos seguimos enamorando de Jane Austen? \"La historia romántica es el gancho y el hilo conductor pero lo que sucede alrededor es todavía más interesante\"",
-          "link": "https://www.elmundo.es/la-lectura/2026/12/07/6b09485bfc6c832b5d8b457f.html",
-          "position": 50,
-          "focus": "Explora el porqué del atractivo perdurable de Jane Austen a través de una cita que matiza que lo romántico es solo el hilo conductor"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "'Time' encumbra a Bad Bunny como icono del año: \"Ser uno mismo es la mejor sensación\"",
-          "link": "https://www.elespanol.com/el-cultural/escenarios/musica/20261208/time-encumbra-bad-bunny-icono-ano-mismo-mejor-sensacion/1003744487007_0.html",
-          "position": 50,
-          "focus": "Resalta la declaración de Bad Bunny sobre la autenticidad personal como motivo de su reconocimiento por 'Time'"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Bad Bunny, icono para la revista 'Time': \"Ha reverberado a través de países y pueblos del mundo\"",
-          "link": "https://www.20minutos.es/musica/bad-bunny-icono-ano-2026-para-revista-time_7070829_0.html",
-          "position": 50,
-          "focus": "Resalta una cita distinta de Bad Bunny centrada en su impacto cultural global, complementaria a la de El Español, sin contradicción editorial"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Cuatro piezas sobre temas distintos: industria audiovisual, política catalana del PP, bilingüismo histórico en TV3 y el caso Barça-City",
-      "section": "Cultura",
-      "facts": [
-        "La industria audiovisual española destaca un papel protagonista",
-        "El PP gana presencia política en Sant Cugat, históricamente ligado a CiU/Junts",
-        "Pujol defendió en su momento el bilingüismo para TV3",
-        "Feijóo participa en un acto o inicio de actividad en Cataluña",
-        "Existe un caso judicial sobre el Barça en España sin sentencia firme",
-        "En Inglaterra hubo un caso similar con un culpable ya determinado"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La industria audiovisual española celebra su papel protagonista",
-          "link": "https://elpais.com/economia/branded/el-poder-de-las-empresas/2026-11-17/la-industria-audiovisual-espanola-celebra-su-papel-protagonista.html",
-          "position": 50,
-          "focus": "Celebra el rol de la industria audiovisual española; no hay conflicto ni divergencia que señalar"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El asalto del PP al feudo 'convergente' de Sant Cugat: \"Se ha acabado el espantajo de que llega la catalanofobia\"",
-          "link": "https://www.elmundo.es/cataluna/2026/12/08/6b144c14e85ece616e8b4570.html",
-          "position": 50,
-          "focus": "Narra el avance del PP en un municipio catalán; cita declaraciones sobre fin de la 'catalanofobia' como argumento interno de la pieza"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Del Pujol que defendía el bilingüismo para TV3 a la Cataluña que arranca con Feijóo",
-          "link": "https://www.abc.es/espana/cataluna/pujol-defendia-bilinguismo-tv3-cataluna-hereda-feijoo-20261208101553-nt.html",
-          "position": 50,
-          "focus": "Contrasta la postura histórica de Pujol sobre bilingüismo con el presente político de Feijóo en Cataluña"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "El Barça-City, un partido bajo sospecha: las diferencias entre dos casos sin juicio en España y con un culpable en Inglaterra",
-          "link": "https://www.elespanol.com/deportes/futbol/20261208/barca-city-partido-sospecha-diferencias-casos-sin-juicio-espana-culpable-inglaterra/1003744486585_0.html",
-          "position": 50,
-          "focus": "Compara el tratamiento judicial del caso Barça en España con el caso similar ya resuelto en Inglaterra"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
         "20minutos",
-        "La Vanguardia",
-        "eldiario.es"
+        "El Mundo"
       ]
     },
     {
-      "neutral_headline": "Tres piezas informativas sin relacion tematica entre si: imagen publica de una lider politica japonesa, difusion de imagenes del telescopio Roman y declaraciones de Vox sobre un pacto con el PP",
-      "section": "Politica",
+      "neutral_headline": "Eisenkot alcanza un acuerdo con un partido ultraortodoxo que podría desplazar a Netanyahu del poder en Israel",
+      "section": "Internacional",
       "facts": [
-        "Sanae Takaichi es descrita por Forbes como la mujer mas poderosa del mundo segun El Mundo",
-        "El Mundo menciona mas de 30.000 euros vinculados a dulcificar la imagen de Takaichi",
-        "La NASA publico imagenes del telescopio Roman que muestran el centro de la Via Lactea segun El Espanol",
-        "Las imagenes del telescopio Roman ofrecen una vista panoramica mas amplia del universo segun El Espanol",
-        "Vox afirma que lo fundamental es pactar un programa con el PP segun 20minutos",
-        "Vox considera secundario si entra en el Gobierno segun 20minutos"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Mundo",
-          "headline": "Sanae Takaichi, la mujer más poderosa del mundo (según Forbes) y los más de 30.000 euros para dulcificar su imagen",
-          "link": "https://www.elmundo.es/internacional/2026/12/08/6b17b85afdddffef488b456f.html",
-          "position": 50,
-          "focus": "Se centra en el gasto destinado a mejorar la imagen publica de Takaichi, sin relacion con las otras dos piezas"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La NASA revela las primeras imágenes del telescopio Roman: el centro de la Vía Láctea y una mayor panorámica del universo",
-          "link": "https://www.elespanol.com/ciencia/20261208/nasa-revela-primeras-imagenes-telescopio-roman-centro-via-lactea-mayor-panoramica-universo/1003744486990_0.html",
-          "position": 50,
-          "focus": "Se centra en el contenido cientifico de las imagenes del telescopio Roman, sin relacion con las otras dos piezas"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Vox sostiene que lo \"fundamental\" ahora es pactar un \"programa\" con el PP y es \"secundario\" si entra al Gobierno",
-          "link": "https://www.20minutos.es/nacional/vox-sostiene-que-fundamental-es-pactar-un-programa-con-pp-es-secundario-si-entra-gobierno_7070785_0.html",
-          "position": 50,
-          "focus": "Se centra en la postura de Vox sobre las condiciones de un pacto con el PP, sin relacion con las otras dos piezas"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
-        "El Pais",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Tres informaciones distintas sin relacion entre si: un juicio por abuso sexual en Guipuzcoa, una entrevista a Roca Rey y el caso de una nina criada en una carcel en Irlanda del Norte",
-      "section": "Sociedad",
-      "facts": [
-        "Un hombre se enfrenta en Lasarte (Guipuzcoa) a 15 anos de carcel por ofrecer a su pareja dormida o inconsciente a otros hombres para tener sexo, segun El Mundo",
-        "El torero Roca Rey ha hablado publicamente de sus ataques de panico y de un ingreso, segun ABC",
-        "Una nina se crio hasta los tres anos en una carcel para delincuentes violentas en Irlanda del Norte, generando conmocion, segun La Vanguardia"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Mundo",
-          "headline": "Un hombre se enfrenta en Lasarte (Guipúzcoa) a 15 años de cárcel por ofrecer a su pareja \"dormida o inconsciente\" a otros hombres para tener sexo",
-          "link": "https://www.elmundo.es/pais-vasco/2026/12/08/6b17e55be9cf4a097d8b456d.html",
-          "position": 50,
-          "focus": "Centra el caso judicial en el delito y la pena potencial del acusado en Guipuzcoa"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Roca Rey se confiesa: de sus ataques de pánico a su ingreso",
-          "link": "https://www.abc.es/gente/roca-rey-confiesa-ataques-panico-arrastra-nino-20261208143552-nt.html",
-          "position": 50,
-          "focus": "Se centra en la confesion personal del torero sobre su salud mental"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Conmoción en Irlanda del Norte: una niña se crió hasta los tres años en una cárcel para delincuentes violentas",
-          "link": "https://www.lavanguardia.com/vida/20261208/11703265/conmocion-irlanda-norte-nina-crio-tres-anos-carcel-delincuentes-violentas.html",
-          "position": 50,
-          "focus": "Resalta el impacto social del caso de la nina criada en prision en Irlanda del Norte"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "El Espanol",
-        "El Pais",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Ataques contra agentes de las fuerzas de seguridad en Álava",
-      "section": "Sociedad",
-      "facts": [
-        "Según ABC, atacaron con petardos la casa de un ertzaina en Álava mientras gritaban \"zipaio\"",
-        "Según eldiario.es, se trata de un nuevo ataque al domicilio particular de un agente de la Ertzaintza en el norte de Álava, lo que indica que ya había ocurrido antes",
-        "Según 20minutos, un guardia civil fuera de servicio sufrió lo que calificó como una \"brutal agresión\" y afirmó que le dijeron que lo iban a matar"
+        "Gadi Eisenkot cerró un pacto con un partido ultraortodoxo",
+        "El acuerdo se relaciona con la posibilidad de formar gobierno en Israel",
+        "Netanyahu es el primer ministro actual cuya continuidad está en juego",
+        "El Pais sitúa la votación clave este jueves"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "foco en ataque a vivienda de ertzaina",
-        "polo_b": "foco en agresión personal a guardia civil",
-        "resumen": "Los medios eligen como protagonista a cuerpos de seguridad distintos (Ertzaintza vs Guardia Civil) y tipos de ataque distintos (domicilio vs agresión física directa)"
+        "polo_a": "proceso incierto en curso",
+        "polo_b": "resultado ya consumado",
+        "resumen": "los medios difieren en si presentan el acuerdo como un paso que aumenta probabilidades o como un desenlace ya decidido"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
+          "link": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
+          "position": 25,
+          "focus": "destaca que el pacto 'aumenta opciones' de desbancar a Netanyahu, encuadrando el hecho como un paso favorable pero no definitivo, y fija una fecha concreta (jueves) para el desenlace"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Eisenkot cierra un pacto con un partido ultraortodoxo para gobernar en Israel",
+          "link": "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
+          "position": 45,
+          "focus": "describe el pacto de forma neutra como un acuerdo para gobernar, sin pronunciarse sobre si esto implica la caída de Netanyahu ni sobre la certeza del desenlace"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Eisenkot sella su pacto con los ultraortodoxos y deja a Netanyahu a un paso de la salida",
+          "link": "https://www.lavanguardia.com/internacional/20261209/11703661/eisenkot-somete-jueves-investidura-sustituir-netanyahu.html",
+          "position": 35,
+          "focus": "enfatiza que Netanyahu queda 'a un paso de la salida', sugiriendo inminencia pero manteniendo que aún no se ha consumado el cambio"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Gadi Eisenkot será el nuevo primer ministro de Israel tras alcanzar un acuerdo de coalición con los ultraortodoxos",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261209/gadi-eisenkot-nuevo-primer-ministro-israel-alcanzar-acuerdo-coalicion-ultraortodoxos/1003744488020_0.html",
+          "position": 90,
+          "focus": "afirma categóricamente que Eisenkot 'será' el nuevo primer ministro, presentando el resultado como un hecho consumado pese a que el acuerdo solo se refiere a una coalición, omitiendo la incertidumbre del proceso"
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Sánchez y Feijóo se reunirán el lunes 14 en Moncloa para iniciar el traspaso de poderes",
+      "section": "Politica",
+      "facts": [
+        "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa",
+        "El objetivo del encuentro es iniciar o organizar el traspaso de poderes",
+        "eldiario.es señala que Moncloa critica al PP por intentar gobernar 'por anticipado'",
+        "20minutos señala que Moncloa acusa al PP de realizar 'maniobras de distracción' en su diálogo con Vox",
+        "El Español afirma que ningún presidente derrotado había tardado tanto en reunirse"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "crítica a Sánchez por la demora",
+        "polo_b": "crítica al PP por anticiparse",
+        "resumen": "Los medios difieren en si el foco de la crítica implícita recae sobre la tardanza de Sánchez o sobre la actitud del PP ante el traspaso"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
+          "position": 50,
+          "focus": "Informa de la cita y su propósito sin introducir juicios sobre ninguna de las partes"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Sánchez y Feijóo se reunirán el lunes para iniciar el traspaso y Moncloa critica al PP por intentar gobernar por \"anticipado\"",
+          "link": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
+          "position": 65,
+          "focus": "Añade la crítica de Moncloa al PP por 'gobernar por anticipado', orientando el foco hacia la actitud del PP"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
+          "link": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
+          "position": 50,
+          "focus": "Describe el hecho de forma neutra, centrada en la organización del traspaso"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Sánchez se reunirá con Feijóo el próximo lunes para iniciar el traspaso: ningún presidente derrotado había tardado tanto",
+          "link": "https://www.elespanol.com/espana/politica/20261209/sanchez-reunira-feijoo-proximo-lunes-iniciar-traspaso-ningun-presidente-derrotado-tardado/1003744487945_0.html",
+          "position": 35,
+          "focus": "Introduce un juicio implícito sobre la tardanza de Sánchez en reunirse, comparándolo con precedentes históricos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Sánchez y Feijóo se reunirán el día 14 mientras en Moncloa se acusa al PP de realizar \"maniobras de distracción\" en su diálogo con Vox",
+          "link": "https://www.20minutos.es/nacional/sanchez-feijoo-se-veran-antes-dia-17-mientras-moncloa-acusa-pp-maniobras-distraccion-su-negociacion-con-vox_7071156_0.html",
+          "position": 65,
+          "focus": "Recoge la acusación de Moncloa al PP por 'maniobras de distracción', desplazando el foco hacia el comportamiento del PP"
+        }
+      ],
+      "rango": 30,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "AfD gana unas elecciones regionales en Alemania, la primera victoria de la ultraderecha desde el fin del nazismo",
+      "section": "Internacional",
+      "facts": [
+        "AfD logra la victoria en una elección regional en Alemania",
+        "Es el primer gobierno regional de la ultraderecha alemana desde la derrota del nazismo y el fin de la Segunda Guerra Mundial",
+        "La victoria genera grietas entre los conservadores alemanes, según ABC",
+        "AfD celebra la ruptura del cortafuegos (cordón sanitario) y mira hacia el próximo Gobierno federal, según La Vanguardia",
+        "Partidos de la extrema derecha europea evitan acercarse a AfD, según El Español"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "alarma por normalización histórica de la ultraderecha",
+        "polo_b": "aislamiento/rechazo del partido incluso en su propio espectro",
+        "resumen": "Los medios difieren en si enfatizar la gravedad histórica y el avance de AfD o su carácter marginal y rechazado incluso por aliados ideológicos"
       },
       "frames": [
         {
           "outlet": "ABC",
-          "headline": "Atacan con petardos y al grito de «zipaio» la casa de un ertzaina en Álava",
-          "link": "https://www.abc.es/espana/pais-vasco/atacan-petardos-grito-zipaio-casa-ertzaina-ayala-20261208134434-nt.html",
-          "position": 10,
-          "focus": "Destaca el ataque a la vivienda de un ertzaina con petardos y el grito identitario \"zipaio\", omitiendo cualquier referencia a otros cuerpos de seguridad"
+          "headline": "La victoria ultra de AfD abre grietas entre los conservadores de Alemania",
+          "link": "https://www.abc.es/internacional/victoria-ultra-afd-abre-grietas-conservadores-alemania-20261209185829-nt.html",
+          "position": 35,
+          "focus": "Centra el foco en las consecuencias internas para los conservadores alemanes, usando 'ultra' como calificativo pero sin profundizar en el impacto histórico ni en el rechazo externo"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Vuelven a atacar el domicilio particular de un agente de la Ertzaintza en el norte de Álava",
-          "link": "https://www.eldiario.es/euskadi/vuelven-atacar-domicilio-particular-agente-ertzaintza-norte-alava_1_13722692.html",
+          "headline": "Qué significa que la ultraderecha alemana logre su primer gobierno regional desde la derrota del nazismo y el fin de la Segunda Guerra Mundial",
+          "link": "https://www.eldiario.es/internacional/significa-ultraderecha-alemana-logre-primer-gobierno-regional-derrota-nazismo-segunda-guerra-mundial_129_13722997.html",
           "position": 15,
-          "focus": "Enfatiza la repetición del ataque al domicilio de un agente de la Ertzaintza, situando el hecho en una serie de incidentes similares; no menciona a la Guardia Civil"
+          "focus": "Enfatiza la dimensión histórica y democrática del hecho, vinculándolo explícitamente a la derrota del nazismo, lo que subraya la gravedad y alarma"
         },
         {
-          "outlet": "20minutos",
-          "headline": "Alertan de una \"brutal agresión\" a un guardia civil fuera de servicio: \"Dijeron que me iban a matar\"",
-          "link": "https://www.20minutos.es/andalucia/huelva/augc-alerta-una-brutal-agresion-un-guardia-civil-fuera-servicio-me-dijeron-que-sabian-quien-era-que-me-iban-matar_7070808_0.html",
-          "position": 90,
-          "focus": "Centra la noticia en la agresión física y las amenazas de muerte sufridas por un guardia civil fuera de servicio, sin referencia a ataques contra viviendas de ertzainas"
+          "outlet": "La Vanguardia",
+          "headline": "La ultraderecha alemana celebra la ruptura del cortafuegos y piensa ya en el próximo Gobierno federal",
+          "link": "https://www.lavanguardia.com/internacional/20261209/11704037/alemania-afd-ultraderecha-sajonia-anhalt-weidel-gobierno-federal-cortafuegos.html",
+          "position": 60,
+          "focus": "Adopta la perspectiva de AfD, describiendo su celebración y ambiciones futuras sin cuestionar ni alarmar, dando voz al triunfo del partido"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "AfD: cuando ni siquiera la extrema derecha europea quiere cerca a este partido alemán",
+          "link": "https://www.elespanol.com/mundo/20261209/afd-siquiera-extrema-derecha-europea-quiere-cerca-partido-aleman/1003744488430_0.html",
+          "position": 85,
+          "focus": "Destaca el rechazo que sufre AfD incluso dentro de la extrema derecha europea, minimizando su legitimidad y normalización"
         }
       ],
-      "rango": 80,
+      "rango": 70,
       "discrepancia": "alta",
       "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "España registra un récord en el consumo de hipnosedantes, tranquilizantes y opioides mientras cae el de alcohol, tabaco y cannabis",
+      "section": "Sociedad",
+      "facts": [
+        "El consumo de alcohol, tabaco y cannabis ha caído en España (eldiario.es)",
+        "El consumo de hipnosedantes y opioides alcanza su récord en España (eldiario.es)",
+        "El consumo de pastillas para dormir y para la ansiedad registra su máximo histórico (ABC)",
+        "Según ABC, este consumo afecta más a mujeres que a hombres",
+        "El consumo de tranquilizantes y analgésicos opioides bate su récord en España (El País)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "eldiario.es",
+          "headline": "España registra una caída en el consumo de alcohol, tabaco y cannabis, pero hipnosedantes y opioides marcan récord",
+          "link": "https://www.eldiario.es/sociedad/espana-registra-caida-consumo-alcohol-tabaco-cannabis-hipnosedantes-opioides-marcan-record_1_13724608.html",
+          "position": 50,
+          "focus": "Contrasta la caída de sustancias tradicionales (alcohol, tabaco, cannabis) con el récord de hipnosedantes y opioides; no menciona diferencias de género."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El consumo de pastillas para dormir y para la ansiedad registra su máximo y afecta más a mujeres que a hombres",
+          "link": "https://www.abc.es/sociedad/consumo-pastillas-dormir-ansiedad-registra-maximo-afecta-20261209140954-nt.html",
+          "position": 50,
+          "focus": "Se centra en el récord de pastillas para dormir y ansiedad, y añade el dato de que afecta más a mujeres; omite la caída de otras sustancias."
+        },
+        {
+          "outlet": "El Pais",
+          "headline": "El consumo de tranquilizantes y analgésicos opioides bate su récord en España",
+          "link": "https://elpais.com/sociedad/2026-12-09/el-consumo-de-tranquilizantes-y-analgesicos-opioides-bate-su-record-en-espana.html",
+          "position": 50,
+          "focus": "Reporta únicamente el récord de tranquilizantes y analgésicos opioides, sin mencionar la caída de otras sustancias ni diferencias por género."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
         "El Espanol",
         "El Mundo",
-        "El Pais",
         "La Vanguardia"
       ]
     }
