@@ -1,530 +1,285 @@
 {
-  "fecha": "2026-12-10T20:04:08.467519+00:00",
+  "fecha": "2026-12-11T21:18:27.743178+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "Inés Fernández-Ordóñez, elegida primera directora de la RAE",
-      "section": "Cultura",
+      "neutral_headline": "Trump anuncia una tregua navideña entre Rusia y Ucrania tras hablar con Putin",
+      "section": "Internacional",
       "facts": [
-        "Inés Fernández-Ordóñez ha sido elegida directora de la RAE",
-        "Es la primera mujer en dirigir la institución en sus tres siglos de historia",
-        "El Español precisa que la RAE tiene 313 años de historia",
-        "eldiario.es indica que ganó la votación a Cebrián",
-        "Fernández-Ordóñez declaró ser consciente del valor simbólico de la elección (El País)",
-        "Declaró que la Academia está haciendo bien sus deberes (El Mundo)",
-        "Declaró que la institución no ha sido sensible a los méritos de las mujeres (20minutos)"
+        "Trump anunció una tregua entre Rusia y Ucrania coincidiendo con la Navidad",
+        "El anuncio se produjo tras una conversación de Trump con Putin",
+        "El Mundo y 20minutos mencionan un intercambio o canje de prisioneros, cifrado por El Mundo en 3.400",
+        "ABC sitúa la tregua en Año Nuevo y señala el beneplácito de Putin",
+        "20minutos indica que Zelenski apoya la propuesta"
       ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "enfoque institucional/celebratorio",
-        "polo_b": "enfoque crítico sobre desigualdad de género",
-        "resumen": "los medios varían en si subrayan el logro institucional sin más o la crítica a la falta histórica de reconocimiento a las mujeres en la RAE"
-      },
+      "tipo_divergencia": "cronologica",
+      "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
-          "link": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
-          "position": 45,
-          "focus": "destaca el valor simbólico del hecho citando a la propia elegida, tono neutro-celebratorio"
+          "headline": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+          "link": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+          "position": 50,
+          "focus": "Anuncio básico de la tregua navideña por parte de Trump, sin detalles adicionales"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Inés Fernández-Ordóñez, primera directora de la RAE en tres siglos de historia: \"La Academia está haciendo bien sus deberes\"",
-          "link": "https://www.elmundo.es/papel/2026/12/10/6b1a9cc1fdddff68678b459d.html",
-          "position": 40,
-          "focus": "pone el foco en la continuidad institucional ('la Academia hace bien sus deberes'), tono institucional positivo"
+          "headline": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+          "link": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html",
+          "position": 50,
+          "focus": "Añade detalle del intercambio de prisioneros y menciona dos treguas, con cifra concreta de 3.400"
         },
         {
           "outlet": "ABC",
-          "headline": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
-          "link": "https://www.abc.es/cultura/ines-fernandezordonez-convierte-primera-mujer-dirigir-rae-20261210160040-nt.html",
+          "headline": "La Casa Blanca anuncia una tregua de Año Nuevo en Ucrania con el beneplácito de Putin",
+          "link": "https://www.abc.es/internacional/trump-anuncia-tregua-ano-nuevo-ucrania-beneplacito-20261211182813-nt.html",
           "position": 50,
-          "focus": "titular puramente descriptivo, sin cita ni matiz adicional"
+          "focus": "Atribuye el anuncio a la Casa Blanca y sitúa la tregua en Año Nuevo, destacando el respaldo de Putin"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Inés Fernández-Ordóñez gana a Cebrián y se convierte en la primera mujer en dirigir la RAE",
-          "link": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html",
+          "headline": "Trump anuncia varios días de alto el fuego en Ucrania durante la Navidad tras hablar con Putin",
+          "link": "https://www.eldiario.es/internacional/trump-anuncia-dias-alto-fuego-ucrania-durante-navidad-hablar-putin_1_13731099.html",
           "position": 50,
-          "focus": "añade el dato de que ganó a Cebrián, enfoque informativo sobre el proceso electivo"
+          "focus": "Describe un alto el fuego de varios días tras la llamada con Putin, sin cifras de prisioneros"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Inés Fernández-Ordóñez hace historia al convertirse en la primera directora de la RAE",
-          "link": "https://www.lavanguardia.com/cultura/20261210/11705135/ines-fernandez-ordonez-historia-convertirse-primera-directora-rae.html",
+          "headline": "Trump anuncia que Putin ha aceptado una tregua durante la Navidad",
+          "link": "https://www.lavanguardia.com/internacional/20261211/11706370/trump-anuncia-putin-aceptado-tregua-ucrania-festividades-navidenas.html",
           "position": 50,
-          "focus": "titular descriptivo centrado en el carácter histórico del nombramiento"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Inés Fernández-Ordóñez se convierte en la primera mujer directora de la RAE en sus 313 años de historia",
-          "link": "https://www.elespanol.com/el-cultural/letras/20261210/ines-fernandez-ordonez-convierte-primera-mujer-directora-rae-anos-historia/1003744489931_0.html",
-          "position": 50,
-          "focus": "enfatiza la dimensión histórica citando los 313 años de la institución"
+          "focus": "Centra el hecho en la aceptación de Putin de la tregua navideña"
         },
         {
           "outlet": "20minutos",
-          "headline": "Inés Fernández-Ordóñez será la primera directora de la RAE: \"La institución no ha sido sensible a los méritos de las mujeres\"",
-          "link": "https://www.20minutos.es/cultura/ines-fernandez-ordonez-rompe-con-tradicion-sera-primera-mujer-que-dirigira-rae-313-anos-historia_7071859_0.html",
-          "position": 65,
-          "focus": "elige una cita crítica sobre la falta histórica de sensibilidad hacia los méritos femeninos, tono reivindicativo"
+          "headline": "Trump acuerda con Putin un alto el fuego por Navidad y un canje de prisioneros: Zelenski apoya la propuesta",
+          "link": "https://www.20minutos.es/internacional/trump-acuerda-con-putin-un-alto-fuego-ucrania-por-navidad-un-canje-prisioneros_7072467_0.html",
+          "position": 50,
+          "focus": "Incluye el acuerdo de canje de prisioneros y añade el respaldo explícito de Zelenski"
         }
       ],
-      "rango": 25,
+      "rango": 0,
       "discrepancia": "baja",
-      "silenciosos": []
+      "silenciosos": [
+        "El Espanol"
+      ]
     },
     {
-      "neutral_headline": "Costa pospone a enero el Consejo Europeo sobre el presupuesto de la UE tras petición de Sánchez",
+      "neutral_headline": "El Gobierno español pide a la UE posponer la votación sobre las sanciones a dirigentes venezolanos tras un choque con el PP",
       "section": "Politica",
       "facts": [
-        "António Costa, presidente del Consejo Europeo, aplaza la cumbre sobre el presupuesto de la UE a enero",
-        "Sánchez solicitó el aplazamiento",
-        "El aplazamiento permitiría que Feijóo acuda como presidente",
-        "El Espanol añade que la petición se hizo por carta y 'de espaldas a Feijóo'"
+        "El Gobierno español solicitó a la Unión Europea posponer la votación sobre las sanciones a dirigentes venezolanos, entre ellos Delcy Rodríguez",
+        "El Pais señala que la petición llega tras un choque entre el Gobierno y el PP",
+        "El Mundo afirma que Feijóo exigió a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y que Moncloa se negó a cambiar su posición",
+        "eldiario.es y 20minutos vinculan el aplazamiento al momento en que Feijóo sea investido presidente",
+        "ABC sostiene que el asunto de las sanciones agrava las tensiones del traspaso de poder entre Sánchez y Feijóo"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "Sánchez como gestor legítimo/protagonista neutral",
-        "polo_b": "Sánchez actuando de forma opaca o a espaldas de Feijóo",
-        "resumen": "Los medios difieren en si presentan la petición de Sánchez como una gestión normal o como una maniobra hecha a espaldas de Feijóo"
+        "polo_a": "gestión técnica del aplazamiento",
+        "polo_b": "maniobra política ligada a Feijóo/PP",
+        "resumen": "Los medios difieren en si presentan la petición de aplazamiento como un trámite diplomático neutro o como una jugada política vinculada al relevo de poder y al pulso con el PP"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-          "position": 20,
-          "focus": "Destaca a Sánchez como sujeto activo que 'logra' el aplazamiento, sin mencionar a Feijóo ni motivos ocultos"
+          "headline": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+          "link": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
+          "position": 45,
+          "focus": "Centra en la petición del Gobierno y menciona el choque con el PP sin profundizar en motivaciones políticas"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
-          "link": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
-          "position": 50,
-          "focus": "Describe el proceso (Costa acepta petición) y explicita que es para que Feijóo acuda como presidente, sin juicio de valor"
+          "headline": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
+          "link": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
+          "position": 55,
+          "focus": "Resalta el enfrentamiento directo entre Feijóo y Sánchez, mostrando a Moncloa a la defensiva"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
+          "link": "https://www.abc.es/espana/moncloa-advierte-pp-mantener-sanciones-delcy-rodriguez-20261211141736-nt.html",
+          "position": 75,
+          "focus": "Enmarca el hecho como un síntoma de deterioro en el traspaso de poder, con tono crítico hacia el Gobierno saliente"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "El presidente del Consejo Europeo acuerda posponer la cumbre a enero para que acuda Feijóo como presidente",
-          "link": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
-          "position": 45,
-          "focus": "Pone a Costa como sujeto que acuerda el aplazamiento, centrado en la futura presidencia de Feijóo"
+          "headline": "El Gobierno solicita a Europa posponer las sanciones a Venezuela hasta que Feijóo sea presidente",
+          "link": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html",
+          "position": 62,
+          "focus": "Subraya que el aplazamiento coincide con la futura investidura de Feijóo, insinuando un cálculo político"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Costa aplaza la cumbre europea del presupuesto a petición de Sánchez hasta enero",
-          "link": "https://www.lavanguardia.com/politica/20261210/11705030/costa-cancela-cumbre-dedicada-presupuesto-europeo-peticion-sanchez.html",
-          "position": 40,
-          "focus": "Versión neutral centrada en Costa como actor y Sánchez como solicitante, sin detalles adicionales"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "António Costa aplaza a enero la negociación del Presupuesto de la UE tras pedírselo Sánchez por carta de espaldas a Feijóo",
-          "link": "https://www.elespanol.com/espana/politica/20261210/sanchez-pide-retrasar-enero-consejo-europeo-presidente-funciones-no-puede-tomar-decisiones/1003744489384_0.html",
-          "position": 85,
-          "focus": "Enfatiza que la petición fue 'por carta' y 'de espaldas a Feijóo', sugiriendo opacidad o maniobra política"
+          "headline": "El Gobierno pide aplazar también la votación sobre las sanciones a Venezuela en la UE",
+          "link": "https://www.lavanguardia.com/politica/20261211/11706087/feijoo-exige-sanchez-rechace-levanten-sanciones-delcy-rodriguez-ue.html",
+          "position": 45,
+          "focus": "Informa de forma escueta sobre la petición de aplazamiento sin atribuir motivaciones"
         },
         {
           "outlet": "20minutos",
-          "headline": "Costa aplaza el Consejo Europeo tras recibir la petición de Sánchez de dejar a Feijóo votar el Presupuesto",
-          "link": "https://www.20minutos.es/nacional/sanchez-pide-posponer-consejo-europeo-este-mes-enero-cuando-previsiblemente-espana-ya-tendra-un-nuevo-gobierno_7071729_0.html",
-          "position": 55,
-          "focus": "Enmarca el aplazamiento como una concesión para 'dejar votar' a Feijóo, con tono ligeramente condescendiente hacia Sánchez"
+          "headline": "El Gobierno en funciones pide a la UE aplazar la votación sobre las sanciones a Venezuela hasta que Feijóo sea investido",
+          "link": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html",
+          "position": 62,
+          "focus": "Destaca el carácter de Gobierno en funciones y vincula la demora a la investidura de Feijóo"
         }
       ],
-      "rango": 65,
-      "discrepancia": "alta",
+      "rango": 30,
+      "discrepancia": "media",
       "silenciosos": [
-        "ABC"
+        "El Espanol"
       ]
     },
     {
-      "neutral_headline": "El PP confirma su compromiso de derogar la ley de Amnistía y la de Memoria Democrática",
+      "neutral_headline": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre las elecciones de Melilla",
       "section": "Politica",
       "facts": [
-        "El PP ha confirmado que derogará la ley de memoria democrática",
-        "El PP ha confirmado que derogará la ley de amnistía",
-        "El PP plantea cambiar la 'ley de nietos'"
+        "La Junta Electoral Central rechazó los recursos presentados por PP y Vox sobre las elecciones del 29-N en Melilla",
+        "El Pais y eldiario.es indican que el rechazo fue por unanimidad",
+        "PP y Vox pedian la repeticion de las elecciones en Melilla",
+        "El Espanol se refiere a 'las primeras reclamaciones de Vox' relacionadas con el escrutinio del voto exterior, lo que sugiere una fase distinta o anterior del proceso"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
+          "position": 50,
+          "focus": "Destaca la unanimidad de la decision y menciona a ambos partidos recurrentes"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+          "link": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
+          "position": 50,
+          "focus": "Describe el rechazo de los recursos contra el resultado electoral sin mencionar unanimidad"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
+          "link": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
+          "position": 50,
+          "focus": "Centra el titular en la peticion de repetir las elecciones, omitiendo la unanimidad"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
+          "link": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
+          "position": 50,
+          "focus": "Igual que El Pais, resalta la unanimidad y el objetivo de repetir las elecciones"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
+          "link": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html",
+          "position": 50,
+          "focus": "Usa el termino 'supuesto pucherazo' para describir la acusacion de PP y Vox, sin aportar mas detalle sobre la unanimidad"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Junta Electoral Central rechaza las primeras reclamaciones de Vox por el escrutinio del voto exterior",
+          "link": "https://www.elespanol.com/espana/tribunales/20261211/junta-electoral-central-rechaza-primeras-reclamaciones-vox-escrutinio-voto-exterior/1003744490851_0.html",
+          "position": 50,
+          "focus": "Parece referirse a una fase anterior del proceso, centrada en las reclamaciones de Vox sobre el voto exterior, lo que indica una diferencia temporal mas que editorial"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "EE.UU. presiona a Díaz-Canel y los Castro para que acepten el exilio en Turquía o se arriesguen a una invasión, como ocurrió con Maduro",
+      "section": "Internacional",
+      "facts": [
+        "Estados Unidos presiona a los líderes de Cuba",
+        "Se ofrece el exilio como opción, con Turquía mencionada como destino",
+        "La alternativa planteada es una invasión o detención",
+        "Se compara la situación con el caso previo de Maduro en Venezuela"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
-          "link": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+          "headline": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+          "link": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
           "position": 50,
-          "focus": "Se centra en la confirmación de la derogación de ambas leyes, sin mencionar la 'ley de nietos'"
+          "focus": "Destaca la presión de EE.UU. y la disyuntiva exilio/invasión, sin especificar el país de destino del exilio"
         },
         {
           "outlet": "El Mundo",
-          "headline": "El PP se reafirma en derogar las leyes de Amnistía y Memoria Democrática y en \"cambiar\" la 'ley de nietos'",
-          "link": "https://www.elmundo.es/espana/2026/12/10/6b1a9011fdddffe94d8b4588.html",
+          "headline": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
+          "link": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html",
           "position": 50,
-          "focus": "Añade el detalle de que el PP plantea 'cambiar' la ley de nietos, además de reafirmar la derogación de las otras dos leyes"
+          "focus": "Subraya el paralelismo con el ultimátum previo a Maduro y menciona Turquía como destino concreto"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "El PP mantiene su compromiso de derogar la ley de Amnistía y la ley de Memoria Democrática",
-          "link": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html",
+          "outlet": "ABC",
+          "headline": "Trump exige el exilio en Turquía a Díaz-Canel y los Castro o los detendrá como a Maduro",
+          "link": "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html",
           "position": 50,
-          "focus": "Destaca el mantenimiento del compromiso de derogación, sin mencionar la ley de nietos"
+          "focus": "Enfatiza la exigencia directa de exilio en Turquía y la amenaza de detención, citando el precedente de Maduro"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "EEUU ofrece a los líderes cubanos exiliarse a Turquía como ya le propuso a Maduro o una posible invasión militar",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261211/eeuu-ofrece-lideres-cubanos-exiliarse-turquia-ofrecio-dia-maduro-sufrir-destino/1003744491483_0.html",
+          "position": 50,
+          "focus": "Resalta la oferta de exilio en Turquía junto a la posibilidad de invasión militar, vinculándolo al caso Maduro"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
         "20minutos",
-        "ABC",
-        "El Espanol",
+        "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Detención del narcotraficante Sito Miñanco en una operación policial en A Guarda con un alijo de cocaína",
+      "neutral_headline": "Julieta recibe un trasplante de pulmones considerado el más pequeño realizado hasta la fecha",
       "section": "Sociedad",
       "facts": [
-        "Sito Miñanco fue detenido en A Guarda",
-        "Se incautaron 167 fardos de cocaína según eldiario.es y La Vanguardia",
-        "El Español y El Mundo cifran el alijo en 5.500 kilos (cinco toneladas y media) de cocaína",
-        "Se utilizó una planeadora o lancha de 1.800 caballos según eldiario.es y La Vanguardia",
-        "El Mundo señala que la vigilancia policial duró un año y menciona conexiones con los Balcanes",
-        "eldiario.es indica que hubo 15 detenidos",
-        "Sito Miñanco intentó huir lanzándose al mar o nadando, según El País, ABC, El Mundo y El Español",
-        "ABC recoge una frase atribuida a Miñanco durante la huida: 'Dejadme disfrutar de mis últimos momentos de libertad'",
-        "El País describe que Miñanco reaccionó con cabezazos durante la detención"
+        "Julieta ha recibido un trasplante de pulmones",
+        "Los pulmones trasplantados son descritos como los más pequeños del mundo",
+        "El Pais indica que la operación tuvo un coste de 500.000 euros y que solo fue posible en la sanidad pública",
+        "eldiario.es cita que los pulmones cabían en la palma de la mano",
+        "Julieta ya respira, segun La Vanguardia y eldiario.es por sí sola"
       ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Así cayó Sito Miñanco: el viejo capo intentó huir lanzándose al mar y descargó su rabia a cabezazos",
-          "link": "https://elpais.com/espana/2026-12-10/asi-cayo-sito-minanco-el-viejo-capo-intento-huir-lanzandose-al-mar-y-descargo-su-rabia-a-cabezazos.html",
-          "position": 50,
-          "focus": "Centra el relato en el momento de la detención y la reacción violenta de Miñanco, con énfasis en el intento de huida al mar"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Así cayó Sito Miñanco con cinco toneladas y media de cocaína: un año de vigilancia, conexiones con los Balcanes y un intento de fuga a nado por el Miño",
-          "link": "https://www.elmundo.es/espana/2026/12/10/6b1a8dc621efa0da648b457f.html",
-          "position": 50,
-          "focus": "Aporta detalles de la investigación previa (un año de vigilancia) y conexiones internacionales, además de la cifra de droga incautada"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Sito Miñanco, en plena huida a nado: «Dejadme disfrutar de mis últimos momentos de libertad»",
-          "link": "https://www.abc.es/espana/galicia/sito-minanco-plena-huida-nado-policia-dejadme-20261210132241-nt.html",
-          "position": 50,
-          "focus": "Destaca la frase personal de Miñanco durante la huida, humanizando el momento de la fuga"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Así cayó Sito Miñanco en A Guarda: 167 fardos de cocaína, una planeadora de 1.800 caballos y 15 detenidos",
-          "link": "https://www.eldiario.es/galicia/167-fardos-cocaina-planeadora-1-800-caballos-15-detenidos-cayo-sito-minanco-guarda_1_13728213.html",
-          "position": 50,
-          "focus": "Detalla datos operativos: número de fardos, características de la lancha y total de detenidos"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Así fue la caída de Sito Miñanco: una lancha de 1.800 caballos con 167 fardos de cocaína delató al histórico narcotraficante",
-          "link": "https://www.lavanguardia.com/vida/20261210/11705039/potente-lancha-167-fardos-cocaina-interior-delato-historico-narcotraficante-sito-minanco.html",
-          "position": 50,
-          "focus": "Similar a eldiario.es, pone el foco en la lancha como elemento clave que permitió la detección"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Sito Miñanco se tiró al agua para huir a nado de la Policía: así fue detenido cuando descargaba 5.500 kilos de coca",
-          "link": "https://www.elespanol.com/reportajes/20261210/sito-minanco-tiro-agua-huir-nado-policia-detenido-descargaba-kilos-coca/1003744489365_0.html",
-          "position": 50,
-          "focus": "Combina el intento de huida a nado con la cifra total de cocaína en kilos"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Así fue la operación que hizo caer a Sito Miñanco: una embarcación le delató \"con las manos en la masa\"",
-          "link": "https://www.20minutos.es/galicia/asi-fue-operacion-nemina-que-hizo-caer-minanco-una-lancha-le-delato-con-las-manos-masa-desarticulo-su-nucleo-duro_7071711_0.html",
-          "position": 50,
-          "focus": "Resume la operación centrándose en la embarcación como elemento delator, con expresión coloquial sobre la detención en flagrancia"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Negociaciones entre PP y Vox sobre la prioridad nacional generan distintas lecturas",
-      "section": "Politica",
-      "facts": [],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "negociación en calma/avance",
-        "polo_b": "negociación en tensión/conflicto"
+        "polo_a": "enfasis en el logro medico-tecnico",
+        "polo_b": "enfasis en el sistema sanitario publico y su coste",
+        "resumen": "El Pais enmarca el caso como una defensa del valor de la sanidad publica frente al coste economico, mientras eldiario.es y La Vanguardia centran el titular en la hazaña medica del tamaño de los pulmones trasplantados."
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Vox pide a Ayuso que aplique la prioridad nacional y ella advierte: “Ahora que van a gobernar nos van a demostrar si es tan fácil”",
-          "link": "https://elpais.com/espana/madrid/2026-12-10/ayuso-vuelve-a-la-asamblea-de-madrid-tras-cuestionar-la-limpieza-de-las-elecciones-y-oponerse-a-recibir-menores-de-ceuta.html",
-          "position": 75,
-          "focus": "Destaca la advertencia de Ayuso a Vox como un desafío, enmarcando la relación como tensa; omite cualquier mención a avances positivos."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "La prioridad nacional tensa las costuras de la nueva relación entre Ayuso y Vox: \"No deberíamos hacer las cosas de esta manera\"",
-          "link": "https://www.elmundo.es/madrid/2026/12/10/6b1a745bfc6c8390728b457f.html",
+          "headline": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
+          "link": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html",
           "position": 85,
-          "focus": "Usa explícitamente la palabra 'tensa' y cita una fuente crítica interna, maximizando el conflicto; omite versiones oficiales de PP o Vox sobre buen entendimiento."
-        },
-        {
-          "outlet": "ABC",
-          "headline": "PP y Vox aseguran que las negociaciones avanzan en la «línea correcta»",
-          "link": "https://www.abc.es/espana/pp-vox-desvelan-negociaciones-avanzan-linea-correcta-20261210180746-nt.html",
-          "position": 15,
-          "focus": "Recoge la versión oficial de ambos partidos que afirman que todo avanza bien, sin mencionar fricciones o advertencias de Ayuso."
+          "focus": "Destaca el coste economico (500.000 euros) y que la operacion solo fue posible en la sanidad publica, con una cita que subraya el valor del sistema; omite detalles tecnicos del trasplante."
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Page critica a Vox por la prioridad nacional en Sanidad: \"Lo único prioritario son los enfermos\"",
-          "link": "https://www.eldiario.es/castilla-la-mancha/politica/page-critica-vox-prioridad-nacional-sanidad-unico-prioritario-son-enfermos_1_13726983.html",
-          "position": 60,
-          "focus": "Introduce la crítica de un tercero (Page, PSOE) centrada en el contenido de la política sanitaria, desplazando el foco de la relación PP-Vox hacia el debate sobre sanidad."
+          "headline": "Julieta ya respira gracias al trasplante de los pulmones más pequeños del mundo: “Cabían en la palma de la mano”",
+          "link": "https://www.eldiario.es/sociedad/julieta-respira-gracias-trasplante-pulmones-pequenos-mundo-cabian-palma-mano_1_13697019.html",
+          "position": 20,
+          "focus": "Destaca el hito medico de los pulmones mas pequeños del mundo y una cita descriptiva sobre su tamaño; omite el coste o el debate sobre sanidad publica."
         },
         {
-          "outlet": "20minutos",
-          "headline": "Vox reúne a su cúpula y reitera su voluntad de negociar con el PP con \"prudencia\" pero critica que pacten con los socialistas en la UE",
-          "link": "https://www.20minutos.es/nacional/vox-reune-su-cupula-reitera-su-voluntad-negociar-con-pp-con-prudencia-pero-critica-que-pacten-con-los-socialistas-ue_7071654_0.html",
-          "position": 55,
-          "focus": "Presenta la perspectiva interna de Vox, mezclando voluntad de negociar con críticas a pactos del PP en la UE, mostrando ambigüedad entre cooperación y desconfianza."
+          "outlet": "La Vanguardia",
+          "headline": "Julieta, que ha recibido los pulmones más pequeños del mundo, ya respira por sí sola",
+          "link": "https://www.lavanguardia.com/vida/20261211/11705714/paz-trasplanta-exito-pulmones-mas-pequenos-mundo-bebe-seis-meses.html",
+          "position": 15,
+          "focus": "Destaca el hito medico (pulmones mas pequeños del mundo) y que la paciente ya respira por si sola; no menciona coste ni sistema sanitario."
         }
       ],
       "rango": 70,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "El Espanol",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Eisenkot asume la investidura en Israel tras votación parlamentaria marcada por tensiones",
-      "section": "Internacional",
-      "facts": [
-        "Eisenkot pronunció un discurso antes de la votación de investidura",
-        "Eisenkot afirmó 'no podemos cambiar el pasado ni borrar el dolor de la guerra, pero podemos escribir el futuro'",
-        "La sesión de investidura en el Parlamento israelí generó gritos y reproches, incluido '¡Qué vergüenza!'",
-        "Netanyahu criticó la dependencia de Eisenkot de los partidos árabes",
-        "Se produce un cambio de gobierno en Israel, sustituyendo a Netanyahu"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "cambio histórico/moderación",
-        "polo_b": "conflicto/crítica al nuevo gobierno",
-        "resumen": "Los medios difieren entre presentar la investidura como un cambio positivo y moderado, o como un proceso conflictivo y cuestionado"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Eisenkot promete “cambiar el rumbo” de Israel antes de la votación de investidura para desbancar a Netanyahu",
-          "link": "https://elpais.com/internacional/2026-12-10/eisenkot-afronta-en-el-parlamento-de-israel-la-votacion-de-investidura-para-desbancar-a-netanyahu.html",
-          "position": 20,
-          "focus": "Destaca la promesa de cambio de Eisenkot como protagonista, omite las tensiones de la sesión"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Eisenkot, en su discurso antes de la votación: \"No podemos cambiar el pasado ni borrar el dolor de la guerra, pero podemos escribir el futuro\"",
-          "link": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
-          "position": 35,
-          "focus": "Reproduce el discurso de Eisenkot de forma descriptiva, con tono conciliador, sin enfatizar el conflicto"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Bronca sesión de investidura a Eisenkot en el Parlamento de Israel: «¡Qué vergüenza!»",
-          "link": "https://www.abc.es/internacional/comienza-bronca-sesion-investidura-eisenkot-verguenza-20261210170329-nt.html",
-          "position": 65,
-          "focus": "Centra el relato en la bronca y el caos parlamentario, sugiriendo rechazo o ilegitimidad"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Israel entierra la era Netanyahu con un gobierno más moderado",
-          "link": "https://www.lavanguardia.com/internacional/20261210/11704800/israel-pasa-pagina-netanyahu-gobierno-mas-moderado.html",
-          "position": 10,
-          "focus": "Enmarca el hecho como el fin de una era y la llegada de un gobierno 'más moderado', juicio claramente favorable al cambio"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Netanyahu arremete contra la dependencia de Eisenkot de los partidos árabes",
-          "link": "https://www.20minutos.es/internacional/investidura-israel-directo-eisenkot-llega-toma-posesion-con-posibles-deserciones-apoyo-los-arabes_7071836_6.html",
-          "position": 75,
-          "focus": "Da voz a la crítica de Netanyahu hacia el nuevo gobierno, enfatizando conflicto y cuestionamiento de legitimidad"
-        }
-      ],
-      "rango": 65,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "El Espanol",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "La Policía maneja la hipótesis de que una facción del Gobierno marroquí estuviera detrás de la crisis migratoria de Ceuta",
-      "section": "Politica",
-      "facts": [
-        "La Policía ha trasladado a la jueza una hipótesis sobre el origen de la entrada masiva de migrantes a Ceuta",
-        "La hipótesis señala que una parte del Gobierno marroquí pudo estar implicada en el origen de la crisis",
-        "El Español sitúa el origen de esta tesis policial en octubre",
-        "eldiario.es vincula la crisis a luchas internas en los servicios de seguridad marroquíes"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "conflicto interno entre servicios de seguridad",
-        "polo_b": "responsabilidad directa de una facción del Gobierno",
-        "resumen": "Los medios varían levemente entre presentar la crisis como una pugna interna de aparatos de seguridad o como una acción deliberada de parte del Gobierno marroquí"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La Policía plantea a la jueza la “hipótesis” de que parte del Gobierno de Marruecos esté detrás de la entrada masiva a Ceuta",
-          "link": "https://elpais.com/espana/2026-12-10/la-policia-plantea-a-la-jueza-la-hipotesis-de-que-parte-del-gobierno-de-marruecos-este-detras-de-la-entrada-masiva-a-ceuta.html",
-          "position": 45,
-          "focus": "Usa un tono cauteloso ('hipótesis') y la presenta como una posibilidad entre varias, sin asumirla como la más sólida"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "La Policía ve como hipótesis más probable que \"una parte del Gobierno marroquí\" participara en la crisis migratoria de Ceuta",
-          "link": "https://www.elmundo.es/espana/2026/12/10/6b1a723cfc6c8323068b459f.html",
-          "position": 50,
-          "focus": "Recoge la misma hipótesis pero la califica de 'más probable', dando algo más de peso a la tesis sin descartar alternativas"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "La Policía apuesta por que las luchas en el seno de los servicios de seguridad marroquíes originaron la crisis de Ceuta",
-          "link": "https://www.eldiario.es/politica/policia-apuesta-luchas-seno-servicios-seguridad-marroquies-originaron-crisis-ceuta_1_13726812.html",
-          "position": 62,
-          "focus": "Desplaza el foco hacia una pugna interna entre servicios de seguridad marroquíes, más que hacia una decisión del Gobierno como tal"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La Policía cree desde octubre que la tesis más viable es que \"parte del Gobierno marroquí generó la crisis de Ceuta\"",
-          "link": "https://www.elespanol.com/espana/tribunales/20261210/policia-considero-octubre-hipotesis-viable-parte-gobierno-marroqui-genero-crisis-ceuta/1003744489036_0.html",
-          "position": 38,
-          "focus": "Presenta la tesis como consolidada desde hace meses ('desde octubre') y como la explicación 'más viable', reforzando la idea de responsabilidad directa del Gobierno"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Apuntan como la principal hipótesis que una \"parte del Gobierno marroquí\" generó o aprovechó la crisis ceutí",
-          "link": "https://www.20minutos.es/nacional/policia-senala-como-principal-hipotesis-que-parte-gobierno-marroqui-genero-se-aprovecho-crisis-ceuta_7071694_0.html",
-          "position": 55,
-          "focus": "Matiza la hipótesis añadiendo que el Gobierno pudo 'generar o aprovechar' la crisis, introduciendo ambigüedad sobre el grado de responsabilidad"
-        }
-      ],
-      "rango": 24,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Reacciones tras la sentencia del Tribunal Supremo que absuelve a Dani Alves",
-      "section": "Sociedad",
-      "facts": [
-        "El Tribunal Supremo ha dictado sentencia absolviendo a Dani Alves",
-        "Dani Alves canceló una rueda de prensa prevista y emitió un comunicado",
-        "Alves declaró que 'se ha hecho justicia' y mencionó la presunción de inocencia como 'pilar fundamental del Estado'",
-        "La abogada de la denunciante declaró que 'las mujeres no callarán'",
-        "La denunciante se plantea recurrir la absolución según 20minutos",
-        "Según 20minutos, la denunciante está 'entera y con muchas ganas de luchar'"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "foco en la denunciante y su lucha",
-        "polo_b": "foco en Alves y la presunción de inocencia",
-        "resumen": "Los medios eligen distinto protagonista tras la absolución: unos centran el relato en la denunciante y su abogada, otros en Alves y el principio de presunción de inocencia"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La abogada de la mujer que denunció a Dani Alves, tras la sentencia del Supremo: “Las mujeres no callarán”",
-          "link": "https://elpais.com/sociedad/2026-12-10/dani-alves-celebra-que-se-ha-hecho-justicia-y-denuncia-un-proceso-judicial-muy-duro.html",
-          "position": 10,
-          "focus": "Destaca la voz de la abogada de la denunciante y su mensaje de resistencia; omite la reacción de Alves"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Creer no es probar: el caso Alves y la presunción de inocencia",
-          "link": "https://www.elmundo.es/deportes/futbol/2026/12/09/6b1995f7e4d4d84d3b8b4597.html",
-          "position": 85,
-          "focus": "Analiza el caso desde el principio jurídico de presunción de inocencia, enmarcando la absolución como garantía procesal; omite la perspectiva de la denunciante"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Dani Alves cancela la rueda de prensa y emite un escueto comunicado: “Se ha hecho justicia”",
-          "link": "https://www.lavanguardia.com/vida/20261210/11705102/dani-alves-celebra-absolucion-escueto-comunicado-hecho-justicia.html",
-          "position": 65,
-          "focus": "Reporta la reacción pública de Alves y su comunicado, centrando el hecho en su versión de 'justicia hecha'"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Dani Alves celebra \"que se haya hecho justicia\" y recuerda que la presunción de inocencia \"es un pilar fundamental del Estado\"",
-          "link": "https://www.elespanol.com/deportes/futbol/20261210/dani-alves-celebra-hecho-justicia-recuerda-presuncion-inocencia-pilar-fundamental/1003744489981_0.html",
-          "position": 80,
-          "focus": "Enfatiza la celebración de Alves y su defensa de la presunción de inocencia como pilar del Estado; omite la reacción de la otra parte"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "La denunciante de Dani Alves se plantea recurrir la absolución: \"Está entera y con muchas ganas de luchar\"",
-          "link": "https://www.20minutos.es/deportes/futbol/denunciante-dani-alves-plantea-recurrir-constitucional-absolucion-brasileno-no-es-una-batalla-perdida_7071919_0.html",
-          "position": 15,
-          "focus": "Centra la noticia en la denunciante, su fortaleza y su intención de recurrir; omite la reacción de Alves"
-        }
-      ],
-      "rango": 75,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "ABC",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Éric Cantona habla sobre inmigración, memoria histórica y fútbol en una entrevista",
-      "section": "Cultura",
-      "facts": [
-        "Éric Cantona concedió una entrevista en la que habla de inmigración, memoria histórica y fútbol",
-        "Cantona afirma que hijos de inmigrantes están votando a la extrema derecha, según El País",
-        "Cantona valora el Gobierno de Pedro Sánchez como 'ejemplar' en memoria histórica, según eldiario.es",
-        "Cantona compara el fútbol con una sociedad perfecta donde el mejor puede ser inmigrante, según La Vanguardia"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "crítica social/advertencia política",
-        "polo_b": "elogio institucional al Gobierno",
-        "resumen": "Los medios eligen fragmentos distintos de la misma entrevista: unos destacan la crítica de Cantona al voto de hijos de inmigrantes a la extrema derecha, otro resalta su elogio explícito al Gobierno de Sánchez, y otro opta por una reflexión despolitizada sobre el fútbol y la inmigración."
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Éric Cantona: “Hijos de inmigrantes están votando a la extrema derecha. No aprendemos”",
-          "link": "https://elpais.com/espana/2026-12-10/eric-cantona-hijos-de-inmigrantes-estan-votando-a-la-extrema-derecha-no-aprendemos.html",
-          "position": 25,
-          "focus": "Destaca la advertencia de Cantona sobre el voto a la extrema derecha entre hijos de inmigrantes, con tono crítico hacia la sociedad; omite su valoración sobre el Gobierno."
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Éric Cantona advierte del retroceso en memoria histórica de PP y Vox: \"El Gobierno de Pedro Sánchez ha sido ejemplar\"",
-          "link": "https://www.eldiario.es/catalunya/eric-cantona-advierte-retroceso-memoria-historica-pp-vox-gobierno-pedro-sanchez-sido-ejemplar_1_13726684.html",
-          "position": 85,
-          "focus": "Centra el titular en el elogio de Cantona al Gobierno de Sánchez en materia de memoria histórica, enmarcando la entrevista en clave política favorable; omite la crítica social sobre el voto a la extrema derecha."
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Cantona: “El fútbol es la sociedad perfecta, el mejor puede ser un inmigrante”",
-          "link": "https://www.lavanguardia.com/deportes/futbol/20261210/11704977/cantona-entrevista-futbol-sociedad-perfecta-mejor-puede-ser-inmigrante.html",
-          "position": 50,
-          "focus": "Elige una reflexión metafórica sobre el fútbol como sociedad meritocrática e inclusiva, evitando el juicio político explícito presente en las otras dos piezas."
-        }
-      ],
-      "rango": 60,
       "discrepancia": "alta",
       "silenciosos": [
         "20minutos",
@@ -534,143 +289,265 @@
       ]
     },
     {
-      "neutral_headline": "Marc Márquez visita La Zarzuela en una moto Ducati y es recibido por el Rey",
-      "section": "Sociedad",
+      "neutral_headline": "El Gobierno de Milei impide la entrada a Argentina del diputado español Enrique Santiago y lo deporta",
+      "section": "Internacional",
       "facts": [
-        "Marc Márquez llegó a La Zarzuela conduciendo una Ducati",
-        "El Rey recibió a Marc Márquez",
-        "El Rey le dijo a Márquez '¡Pensaba que os habíais perdido!'",
-        "Hubo un abrazo durante el encuentro",
-        "Alguien comentó en broma 'Le voy a poner una multa'"
+        "El diputado español Enrique Santiago fue impedido de entrar a Argentina",
+        "El Gobierno de Milei deportó a Santiago, según El País y eldiario.es",
+        "El Mundo señala que el motivo alegado por el Gobierno fue 'falso turismo'",
+        "eldiario.es presenta la deportación como una denuncia del propio Santiago"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "hecho oficial/neutral",
+        "polo_b": "relato atribuido al afectado",
+        "resumen": "Los medios difieren en si narran el suceso como un hecho establecido, como la justificación oficial del Gobierno o como la versión denunciada por el propio diputado"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
+          "link": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
+          "position": 15,
+          "focus": "Presenta la deportación como hecho consumado y objetivo, sin matizar fuente ni justificación oficial"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
+          "link": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
+          "position": 35,
+          "focus": "Incluye la justificación del Gobierno ('falso turismo'), dando voz a la versión oficial aunque mantiene el hecho como central"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Enrique Santiago denuncia su \"deportación\" de Argentina por el Gobierno de Milei",
+          "link": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html",
+          "position": 75,
+          "focus": "Enmarca el suceso como una denuncia de Santiago, usando comillas en 'deportación', lo que sugiere distancia respecto a la versión oficial y da protagonismo a la voz del afectado"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "El PP ofreció a Landaluce frenar una denuncia por agresión sexual a cambio de que dejara sus cargos",
+      "section": "Politica",
+      "facts": [
+        "Existe una denuncia interna por agresión sexual contra Landaluce, alcalde de Algeciras",
+        "El PP ofreció a Landaluce intervenir para frenar esa denuncia",
+        "La oferta estaba condicionada a que Landaluce dejara la Alcaldía de Algeciras, según El Pais",
+        "La oferta estaba condicionada a que Landaluce dimitiera de todos sus cargos, según El Mundo",
+        "La gestión fue atribuida al PP andaluz liderado por Juanma Moreno, según El Pais y eldiario.es",
+        "La gestión fue atribuida al PP de Cádiz, según El Mundo"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "oferta institucional descrita de forma neutral",
+        "polo_b": "maniobra deliberada de encubrimiento",
+        "resumen": "Los medios difieren en la intensidad y el juicio implícito con que describen la acción del PP: desde una oferta institucional hasta una maniobra intencionada para destruir la denuncia."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PP de Moreno ofreció a Landaluce frenar una denuncia interna por agresión sexual si dejaba la Alcaldía de Algeciras",
+          "link": "https://elpais.com/espana/2026-12-11/el-pp-de-moreno-ofrecio-a-landaluce-frenar-una-denuncia-interna-por-agresion-sexual-si-dejaba-la-alcaldia-de-algeciras.html",
+          "position": 35,
+          "focus": "Usa un verbo neutro ('ofreció') y atribuye la acción al PP liderado por Moreno, centrando el foco en la cúpula autonómica sin calificar la intención"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El PP de Cádiz ofreció al alcalde de Algeciras intentar frenar una denuncia por agresión sexual si dimitía de todos sus cargos",
+          "link": "https://www.elmundo.es/andalucia/2026/12/11/6b1c46a521efa099108b45be.html",
+          "position": 30,
+          "focus": "Matiza aún más con 'intentar frenar', atribuye la responsabilidad al PP provincial de Cádiz y detalla que la condición era dimitir de todos los cargos, suavizando la narrativa de intencionalidad"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El PP de Juanma Moreno maniobró para \"cargarse\" la denuncia por agresión sexual contra Landaluce a cambio de su dimisión",
+          "link": "https://www.eldiario.es/andalucia/pp-juanma-moreno-maniobro-cargarse-denuncia-agresion-sexual-landaluce-cambio-dimision_1_13729757.html",
+          "position": 85,
+          "focus": "Emplea el verbo 'maniobró' y la expresión entrecomillada 'cargarse', atribuyendo una intención clara de encubrimiento al PP de Moreno, con un tono mucho más acusatorio"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "La Policía investiga la implicación de altos cargos marroquíes en la entrada masiva a Ceuta",
+      "section": "Politica",
+      "facts": [
+        "La Policía amplía sus sospechas sobre las estructuras del Estado marroquí vinculadas a la entrada masiva a Ceuta (El País)",
+        "La Policía identifica a otros cinco altos cargos marroquíes en la frontera de Ceuta, entre ellos el responsable de los servicios de Información (El Mundo)",
+        "La Policía halla vídeos de un líder político marroquí durante la entrada a Ceuta junto al jefe policial que guiaba la avalancha (El Español)"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Policía amplía sus sospechas sobre las estructuras del Estado marroquí por la entrada masiva a Ceuta",
+          "link": "https://elpais.com/espana/2026-12-11/la-policia-amplia-sus-sospechas-sobre-las-estructuras-del-estado-marroqui-por-la-entrada-masiva-a-ceuta.html",
+          "position": 50,
+          "focus": "Destaca la ampliación general de las sospechas sobre el Estado marroquí, sin detallar nombres concretos"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Policía identifica a otros cinco \"altos cargos\" marroquíes en la frontera de Ceuta, entre ellos el responsable de los servicios de Información",
+          "link": "https://www.elmundo.es/espana/2026/12/11/6b1be34be4d4d8b1648b45b8.html",
+          "position": 50,
+          "focus": "Aporta la identificación concreta de cinco nuevos altos cargos, incluyendo al jefe de inteligencia"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Policía halla vídeos de un líder político marroquí en plena invasión de Ceuta junto al jefe policial que guiaba la avalancha",
+          "link": "https://www.elespanol.com/espana/tribunales/20261211/policia-halla-videos-lider-politico-marroqui-plena-invasion-ceuta-junto-jefe-policial-guiaba/1003744491042_0.html",
+          "position": 50,
+          "focus": "Añade la evidencia audiovisual de un líder político junto al jefe policial que dirigía la avalancha"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+      "section": "Politica",
+      "facts": [
+        "La Audiencia Nacional suspendió cautelarmente la orden de Cultura para extinguir la Fundación Francisco Franco",
+        "La Audiencia Nacional prevé interrogar de nuevo al exjuez Fernando Presencia"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El Rey recibe a Marc Márquez, que llega en una Ducati Scrambler a La Zarzuela",
-          "link": "https://elpais.com/deportes/motociclismo/2026-12-10/el-rey-recibe-a-marc-marquez-que-llega-en-una-ducati-scrambler-a-la-zarzuela.html",
+          "headline": "El exjuez conspiranoico Fernando Presencia vuelve: la Audiencia Nacional prevé interrogarlo de nuevo",
+          "link": "https://elpais.com/espana/2026-12-11/el-exjuez-conspiranoico-fernando-presencia-vuelve-la-audiencia-nacional-preve-interrogarlo-de-nuevo.html",
           "position": 50,
-          "focus": "Centra en el recibimiento del Rey y el modelo de moto usado"
+          "focus": "Se centra en un asunto judicial distinto: el regreso del exjuez Fernando Presencia a la Audiencia Nacional, sin relación con la Fundación Franco"
         },
         {
-          "outlet": "ABC",
-          "headline": "Marc Márquez, a todo gas en Zarzuela",
-          "link": "https://www.abc.es/deportes/motos/marc-marquez-gas-zarzuela-20261210174014-nt.html",
+          "outlet": "eldiario.es",
+          "headline": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
+          "link": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html",
           "position": 50,
-          "focus": "Usa un tono coloquial ('a todo gas') para describir la llegada"
+          "focus": "Informa de la suspensión de la orden de Cultura para extinguir la Fundación Francisco Franco, sin detallar si es cautelar en el titular"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "“¡Pensaba que os habíais perdido!”: el saludo del Rey a Marc Márquez tras su llegada en Ducati a Zarzuela",
-          "link": "https://www.lavanguardia.com/deportes/motociclismo/20261210/11705176/pensaba-habiais-perdido-saludo-rey-marc-marquez-llegada-ducati-escolta-zarzuela.html",
+          "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
+          "link": "https://www.lavanguardia.com/politica/20261211/11706342/audiencia-nacional-suspende-cautetelarmente-extincion-fundacion-franco.html",
           "position": 50,
-          "focus": "Destaca la frase textual del Rey como saludo"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "La espectacular llegada de Marc Márquez a La Zarzuela: en moto y con un abrazo: \"Le voy a poner una multa\"",
-          "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/espectacular-llegada-marc-marquez-su-audiencia-con-felipe-vi-moto-carinoso-abrazo-con-rey_7071895_0.html",
-          "position": 50,
-          "focus": "Resalta el carácter 'espectacular' de la llegada y cita la broma sobre la multa"
+          "focus": "Informa de la misma suspensión, especificando en el titular que la medida es cautelar"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
+        "20minutos",
+        "ABC",
         "El Espanol",
-        "El Mundo",
-        "eldiario.es"
+        "El Mundo"
       ]
     },
     {
-      "neutral_headline": "Putin anuncia refuerzo militar en Kaliningrado y hace referencia al arsenal nuclear ruso frente a la OTAN",
+      "neutral_headline": "Tiroteo en un centro islámico de Milwaukee deja varias víctimas",
       "section": "Internacional",
       "facts": [
-        "Putin hizo declaraciones sobre el poderío militar de Rusia",
-        "Putin afirmó que Rusia tiene más armas nucleares que todos los países de la OTAN juntos (El País)",
-        "Putin anunció que Rusia reforzará su presencia militar en Kaliningrado (La Vanguardia, El Español)",
-        "Kaliningrado es un enclave ruso situado en el flanco oriental de la OTAN (El Español)"
+        "Hubo un tiroteo en un centro islámico/mezquita en Milwaukee",
+        "La policía de Milwaukee respondió al incidente",
+        "El Mundo reporta al menos dos muertos y un herido, con el autor de los disparos también fallecido",
+        "El Español reporta al menos un muerto y una persona herida",
+        "ABC reporta 'múltiples víctimas' sin precisar cifra"
       ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "énfasis en amenaza nuclear/ofensiva",
-        "polo_b": "énfasis en refuerzo defensivo regional",
-        "resumen": "Los medios eligen distinto aspecto de las declaraciones de Putin: uno resalta la retórica nuclear como amenaza global, los otros el refuerzo militar en un enclave concreto como medida defensiva/regional"
-      },
+      "tipo_divergencia": "cronologica",
+      "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Putin agita la retórica nuclear y presume de tener más armas “que todos los países de la OTAN juntos”",
-          "link": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
-          "position": 10,
-          "focus": "Destaca la comparación de arsenal nuclear con la OTAN, enmarcando la declaración como una amenaza retórica global; omite el detalle de Kaliningrado"
+          "headline": "La policía de Milwaukee responde a un tiroteo en una mezquita",
+          "link": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html",
+          "position": 50,
+          "focus": "Se centra en la respuesta policial al incidente, sin detallar aún víctimas ni autor, probablemente la primera actualización disponible"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Putin dice que Rusia reforzará su presencia militar en Kaliningrado",
-          "link": "https://www.lavanguardia.com/internacional/20261210/11704853/putin-dice-que-rusia-reforzara-su-presencia-militar-en-kaliningrado.html",
-          "position": 80,
-          "focus": "Se centra en el anuncio concreto de refuerzo militar en Kaliningrado, sin mencionar la retórica nuclear ni la comparación con la OTAN"
+          "outlet": "El Mundo",
+          "headline": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
+          "link": "https://www.elmundo.es/internacional/2026/12/11/6b1c5d5efc6c83af728b4591.html",
+          "position": 50,
+          "focus": "Aporta cifras más concretas y el dato de que el autor de los disparos también habría muerto, sugiriendo una actualización posterior"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "«Múltiples víctimas» tras un tiroteo en un centro islámico de Milwaukee",
+          "link": "https://www.abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html",
+          "position": 50,
+          "focus": "Usa la expresión genérica 'múltiples víctimas' entre comillas, posiblemente citando una fuente oficial preliminar"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Putin ordena reforzar la defensa militar de Kaliningrado, el enclave ruso que tensa el flanco oriental de la OTAN",
-          "link": "https://www.elespanol.com/observatorio-defensa/20261210/putin-ordena-reforzar-defensa-militar-kaliningrado-enclave-ruso-tensa-flanco-oriental-otan/1003744489407_0.html",
-          "position": 85,
-          "focus": "Añade contexto geopolítico sobre Kaliningrado como enclave que tensa el flanco oriental de la OTAN, enmarcando la medida como parte de una tensión regional más amplia, sin mencionar la retórica nuclear"
+          "headline": "Al menos un muerto y una persona herida en un tiroteo dentro de un centro islámico de Milwaukee",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261211/muerto-persona-herida-tiroteo-dentro-centro-islamico-milwaukee/1003744492043_0.html",
+          "position": 50,
+          "focus": "Ofrece una cifra inicial de un muerto y un herido, posiblemente una actualización intermedia entre las demás piezas"
         }
       ],
-      "rango": 75,
-      "discrepancia": "alta",
+      "rango": 0,
+      "discrepancia": "baja",
       "silenciosos": [
         "20minutos",
-        "ABC",
-        "El Mundo",
+        "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "PP y Vox confirman inicio de reuniones presenciales entre sus equipos negociadores y valoran positivamente el avance de las conversaciones",
-      "section": "Politica",
+      "neutral_headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras 12 años",
+      "section": "Cultura",
       "facts": [
-        "PP y Vox han mantenido las primeras reuniones presenciales entre sus equipos negociadores",
-        "Las reuniones se producen una semana después del arranque de la negociación, según El Mundo",
-        "Fuentes de ambos partidos califican el avance de las conversaciones como positivo",
-        "Según El Mundo, una fuente habla de 'ánimo de entendimiento total'",
-        "Según ABC, La Vanguardia y El Español, se describe que las negociaciones van en la 'línea correcta'",
-        "La Vanguardia sitúa las reuniones entre negociadores en Bruselas"
+        "Carmen Iglesias abandona la dirección de la Real Academia de la Historia",
+        "Estuvo al frente de la institución durante 12 años",
+        "Según El Mundo, tuvo dos reelecciones durante su mandato"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Mundo",
-          "headline": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
-          "link": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
+          "headline": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
+          "link": "https://www.elmundo.es/cultura/2026/12/11/6b1c4000e85ece970f8b4573.html",
           "position": 50,
-          "focus": "Destaca el tiempo transcurrido (una semana) y cita la expresión 'ánimo de entendimiento total'; no menciona la localización de las reuniones"
+          "focus": "Menciona el dato adicional de las dos reelecciones durante el mandato"
         },
         {
           "outlet": "ABC",
-          "headline": "PP y Vox aseguran que las negociaciones avanzan en la «línea correcta»",
-          "link": "https://www.abc.es/espana/pp-vox-desvelan-negociaciones-avanzan-linea-correcta-20261210180746-nt.html",
+          "headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras doce años al frente",
+          "link": "https://www.abc.es/cultura/carmen-iglesias-deja-direccion-real-academia-historia-20261211194327-nt.html",
           "position": 50,
-          "focus": "Se centra en la valoración de 'línea correcta' sin detallar cuándo ni dónde ocurren las reuniones"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "PP y Vox avanzan en la “línea correcta” y ya se celebran reuniones entre negociadores en Bruselas",
-          "link": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html",
-          "position": 50,
-          "focus": "Añade el dato de que las reuniones se celebran en Bruselas, además de la valoración de 'línea correcta'"
+          "focus": "Se centra en la duración del cargo sin detalles adicionales"
         },
         {
           "outlet": "El Espanol",
-          "headline": "PP y Vox confirman las primeras reuniones de sus equipos: \"Las conversaciones van en la línea correcta\"",
-          "link": "https://www.elespanol.com/espana/politica/20261210/pp-vox-confirman-primeras-reuniones-equipos-conversaciones-van-linea-correcta/1003744490074_0.html",
+          "headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras 12 años al frente de la institución",
+          "link": "https://www.elespanol.com/el-cultural/historia/20261211/carmen-iglesias-deja-direccion-real-academia-historia-anos-frente-institucion/1003744492024_0.html",
           "position": 50,
-          "focus": "Confirma las primeras reuniones de los equipos y cita la frase 'línea correcta', sin precisar lugar ni plazo transcurrido"
+          "focus": "Enfatiza su papel al frente de la institución durante el periodo"
         }
       ],
       "rango": 0,
@@ -678,6 +555,7 @@
       "silenciosos": [
         "20minutos",
         "El Pais",
+        "La Vanguardia",
         "eldiario.es"
       ]
     }
