@@ -1,282 +1,176 @@
 {
-  "fecha": "2026-12-11T21:18:27.743178+00:00",
+  "fecha": "2026-12-12T19:59:54.343380+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "Trump anuncia una tregua navideña entre Rusia y Ucrania tras hablar con Putin",
-      "section": "Internacional",
-      "facts": [
-        "Trump anunció una tregua entre Rusia y Ucrania coincidiendo con la Navidad",
-        "El anuncio se produjo tras una conversación de Trump con Putin",
-        "El Mundo y 20minutos mencionan un intercambio o canje de prisioneros, cifrado por El Mundo en 3.400",
-        "ABC sitúa la tregua en Año Nuevo y señala el beneplácito de Putin",
-        "20minutos indica que Zelenski apoya la propuesta"
-      ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
-          "link": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-          "position": 50,
-          "focus": "Anuncio básico de la tregua navideña por parte de Trump, sin detalles adicionales"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
-          "link": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html",
-          "position": 50,
-          "focus": "Añade detalle del intercambio de prisioneros y menciona dos treguas, con cifra concreta de 3.400"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "La Casa Blanca anuncia una tregua de Año Nuevo en Ucrania con el beneplácito de Putin",
-          "link": "https://www.abc.es/internacional/trump-anuncia-tregua-ano-nuevo-ucrania-beneplacito-20261211182813-nt.html",
-          "position": 50,
-          "focus": "Atribuye el anuncio a la Casa Blanca y sitúa la tregua en Año Nuevo, destacando el respaldo de Putin"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Trump anuncia varios días de alto el fuego en Ucrania durante la Navidad tras hablar con Putin",
-          "link": "https://www.eldiario.es/internacional/trump-anuncia-dias-alto-fuego-ucrania-durante-navidad-hablar-putin_1_13731099.html",
-          "position": 50,
-          "focus": "Describe un alto el fuego de varios días tras la llamada con Putin, sin cifras de prisioneros"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Trump anuncia que Putin ha aceptado una tregua durante la Navidad",
-          "link": "https://www.lavanguardia.com/internacional/20261211/11706370/trump-anuncia-putin-aceptado-tregua-ucrania-festividades-navidenas.html",
-          "position": 50,
-          "focus": "Centra el hecho en la aceptación de Putin de la tregua navideña"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Trump acuerda con Putin un alto el fuego por Navidad y un canje de prisioneros: Zelenski apoya la propuesta",
-          "link": "https://www.20minutos.es/internacional/trump-acuerda-con-putin-un-alto-fuego-ucrania-por-navidad-un-canje-prisioneros_7072467_0.html",
-          "position": 50,
-          "focus": "Incluye el acuerdo de canje de prisioneros y añade el respaldo explícito de Zelenski"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "El Espanol"
-      ]
-    },
-    {
-      "neutral_headline": "El Gobierno español pide a la UE posponer la votación sobre las sanciones a dirigentes venezolanos tras un choque con el PP",
+      "neutral_headline": "Puigdemont regresa a Cataluña tras nueve años en Bélgica acogiéndose a la amnistía",
       "section": "Politica",
       "facts": [
-        "El Gobierno español solicitó a la Unión Europea posponer la votación sobre las sanciones a dirigentes venezolanos, entre ellos Delcy Rodríguez",
-        "El Pais señala que la petición llega tras un choque entre el Gobierno y el PP",
-        "El Mundo afirma que Feijóo exigió a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y que Moncloa se negó a cambiar su posición",
-        "eldiario.es y 20minutos vinculan el aplazamiento al momento en que Feijóo sea investido presidente",
-        "ABC sostiene que el asunto de las sanciones agrava las tensiones del traspaso de poder entre Sánchez y Feijóo"
+        "Puigdemont regresó a Barcelona/Cataluña tras nueve años fuera de España",
+        "El regreso se produce tras la aplicación de la ley de amnistía",
+        "Puigdemont calificó el referéndum del 1-O y la proclamación de independencia como legítimos o legales",
+        "Puigdemont hizo declaraciones sobre el futuro del movimiento independentista"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "gestión técnica del aplazamiento",
-        "polo_b": "maniobra política ligada a Feijóo/PP",
-        "resumen": "Los medios difieren en si presentan la petición de aplazamiento como un trámite diplomático neutro o como una jugada política vinculada al relevo de poder y al pulso con el PP"
+        "polo_a": "regreso como cierre de un proceso legal (amnistía)",
+        "polo_b": "regreso como acto de reivindicación y relanzamiento independentista",
+        "resumen": "Los medios dividen el foco entre el regreso como consecuencia jurídica de la amnistía y el regreso como gesto político de desafío y continuidad del proceso independentista"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
-          "link": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
-          "position": 45,
-          "focus": "Centra en la petición del Gobierno y menciona el choque con el PP sin profundizar en motivaciones políticas"
+          "headline": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
+          "link": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html",
+          "position": 15,
+          "focus": "Destaca el marco legal: la amnistía y su aplicación; omite las declaraciones políticas de Puigdemont"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
-          "link": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
-          "position": 55,
-          "focus": "Resalta el enfrentamiento directo entre Feijóo y Sánchez, mostrando a Moncloa a la defensiva"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
-          "link": "https://www.abc.es/espana/moncloa-advierte-pp-mantener-sanciones-delcy-rodriguez-20261211141736-nt.html",
-          "position": 75,
-          "focus": "Enmarca el hecho como un síntoma de deterioro en el traspaso de poder, con tono crítico hacia el Gobierno saliente"
+          "headline": "Puigdemont reivindica su \"victoria\" tras regresar a España, defiende el 1-O como \"legal\" y promete \"retomar el combate por la independencia\"",
+          "link": "https://www.elmundo.es/cataluna/2026/12/12/6b1c417921efa0e7088b4576.html",
+          "position": 85,
+          "focus": "Destaca la reivindicación política, la palabra 'victoria' y la promesa de retomar el combate independentista; minimiza el aspecto jurídico-administrativo"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "El Gobierno solicita a Europa posponer las sanciones a Venezuela hasta que Feijóo sea presidente",
-          "link": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html",
-          "position": 62,
-          "focus": "Subraya que el aplazamiento coincide con la futura investidura de Feijóo, insinuando un cálculo político"
+          "headline": "Puigdemont regresa a Catalunya nueve años después: \"El referéndum y la proclamación de independencia fueron actos legítimos\"",
+          "link": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
+          "position": 70,
+          "focus": "Cita textual centrada en la legitimidad del 1-O y la independencia, dando voz directa al discurso político de Puigdemont"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "El Gobierno pide aplazar también la votación sobre las sanciones a Venezuela en la UE",
-          "link": "https://www.lavanguardia.com/politica/20261211/11706087/feijoo-exige-sanchez-rechace-levanten-sanciones-delcy-rodriguez-ue.html",
-          "position": 45,
-          "focus": "Informa de forma escueta sobre la petición de aplazamiento sin atribuir motivaciones"
+          "headline": "Puigdemont reivindica la legalidad del 1-O y llama a recuperar la mayoría independentista",
+          "link": "https://www.lavanguardia.com/politica/20261212/11706852/puigdemont-reivindica-legalidad-1-llama-recuperar-mayoria-independentista-retorno.html",
+          "position": 75,
+          "focus": "Enfatiza la reivindicación de legalidad del 1-O y la llamada a recuperar la mayoría independentista, con foco en el proyecto político futuro"
         },
         {
           "outlet": "20minutos",
-          "headline": "El Gobierno en funciones pide a la UE aplazar la votación sobre las sanciones a Venezuela hasta que Feijóo sea investido",
-          "link": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html",
-          "position": 62,
-          "focus": "Destaca el carácter de Gobierno en funciones y vincula la demora a la investidura de Feijóo"
+          "headline": "Puigdemont regresa tras nueve años de fuga y ser amnistiado y pide reactivar la \"fórmula\" y la unidad del independentismo",
+          "link": "https://www.20minutos.es/cataluna/puigdemont-llama-reactivar-independentismo-formula-existe-funciona-tenemos-que-volverla-poner-marcha_7072616_0.html",
+          "position": 55,
+          "focus": "Combina el marco de la fuga/amnistía con el llamado a la unidad independentista, posición más equilibrada entre ambos encuadres"
         }
       ],
-      "rango": 30,
-      "discrepancia": "media",
+      "rango": 70,
+      "discrepancia": "alta",
       "silenciosos": [
+        "ABC",
         "El Espanol"
       ]
     },
     {
-      "neutral_headline": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre las elecciones de Melilla",
+      "neutral_headline": "Abascal se reúne con Meloni en Roma y promete un cambio de rumbo en España",
       "section": "Politica",
       "facts": [
-        "La Junta Electoral Central rechazó los recursos presentados por PP y Vox sobre las elecciones del 29-N en Melilla",
-        "El Pais y eldiario.es indican que el rechazo fue por unanimidad",
-        "PP y Vox pedian la repeticion de las elecciones en Melilla",
-        "El Espanol se refiere a 'las primeras reclamaciones de Vox' relacionadas con el escrutinio del voto exterior, lo que sugiere una fase distinta o anterior del proceso"
+        "Abascal participó en un acto en Roma junto a Giorgia Meloni",
+        "Abascal mencionó una posible alianza con Francia si los franceses lo deciden en primavera",
+        "Abascal prometió un 'cambio tranquilo' o 'profundo pero tranquilo' para España",
+        "Abascal citó la corrupción, la mentira y las fronteras abiertas como problemas a resolver (El Español)",
+        "Abascal afirmó que no les votaron 'para ocupar un sitio' (ABC)"
       ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "cobertura crítica/alarmista sobre el discurso ultra",
+        "polo_b": "cobertura neutral/normalizadora del mensaje de Vox",
+        "resumen": "Los medios se dividen entre enmarcar el acto como una alianza de extrema derecha con tono excluyente y presentarlo como una simple promesa política de cambio moderado"
+      },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
-          "position": 50,
-          "focus": "Destaca la unanimidad de la decision y menciona a ambos partidos recurrentes"
+          "headline": "Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
+          "link": "https://elpais.com/espana/2026-12-12/abascal-reivindica-junto-a-meloni-una-alianza-ultra-global-esta-roma-madrid-y-paris-si-los-franceses-lo-deciden-en-primavera.html",
+          "position": 15,
+          "focus": "Destaca la dimensión de 'alianza ultra global' y la cita explícita sobre Francia, enmarcando el hecho en una estrategia de bloque de extrema derecha europea"
         },
         {
           "outlet": "El Mundo",
-          "headline": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
-          "link": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
-          "position": 50,
-          "focus": "Describe el rechazo de los recursos contra el resultado electoral sin mencionar unanimidad"
+          "headline": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
+          "link": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
+          "position": 55,
+          "focus": "Recoge la cita literal de 'cambio tranquilo' sin añadir calificativos, centrado en el mensaje de moderación"
         },
         {
           "outlet": "ABC",
-          "headline": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
-          "link": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
-          "position": 50,
-          "focus": "Centra el titular en la peticion de repetir las elecciones, omitiendo la unanimidad"
+          "headline": "Abascal promete un cambio político «profundo pero tranquilo»: «No nos votaron simplemente para ocupar un sitio»",
+          "link": "https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html",
+          "position": 55,
+          "focus": "Enfatiza la promesa de cambio 'profundo pero tranquilo' y la cita sobre no ocupar un sitio, con tono descriptivo"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
-          "link": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
-          "position": 50,
-          "focus": "Igual que El Pais, resalta la unanimidad y el objetivo de repetir las elecciones"
+          "headline": "Abascal se vende en Roma como salvador de la civilización occidental frente a \"los de fuera\" y a sus enemigos internos",
+          "link": "https://www.eldiario.es/politica/abascal-erige-roma-salvador-civilizacion-occidental-frente-fuera-enemigos-internos_1_13732486.html",
+          "position": 10,
+          "focus": "Usa un lenguaje marcadamente crítico ('salvador de la civilización occidental', 'los de fuera', 'enemigos internos'), enmarcando el discurso como excluyente y radical"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
-          "link": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html",
+          "headline": "Vox juega fuerte",
+          "link": "https://www.lavanguardia.com/politica/20261212/11706433/vox-juega-fuerte.html",
           "position": 50,
-          "focus": "Usa el termino 'supuesto pucherazo' para describir la acusacion de PP y Vox, sin aportar mas detalle sobre la unanimidad"
+          "focus": "Titular ambiguo y escueto ('Vox juega fuerte') que no detalla el contenido del discurso ni toma partido explícito"
         },
         {
           "outlet": "El Espanol",
-          "headline": "La Junta Electoral Central rechaza las primeras reclamaciones de Vox por el escrutinio del voto exterior",
-          "link": "https://www.elespanol.com/espana/tribunales/20261211/junta-electoral-central-rechaza-primeras-reclamaciones-vox-escrutinio-voto-exterior/1003744490851_0.html",
-          "position": 50,
-          "focus": "Parece referirse a una fase anterior del proceso, centrada en las reclamaciones de Vox sobre el voto exterior, lo que indica una diferencia temporal mas que editorial"
+          "headline": "Abascal promete \"un cambio de rumbo tranquilo\" para acabar con la corrupción, la mentira y las fronteras abiertas",
+          "link": "https://www.elespanol.com/espana/politica/20261212/abascal-promete-cambio-rumbo-tranquilo-acabar-corrupcion-mentira-fronteras-abiertas/1003744492554_0.html",
+          "position": 60,
+          "focus": "Recoge literalmente las promesas de Abascal (corrupción, mentira, fronteras abiertas) sin cuestionar el encuadre, presentándolas como objetivos políticos legítimos"
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
+      "rango": 50,
+      "discrepancia": "media",
       "silenciosos": [
         "20minutos"
       ]
     },
     {
-      "neutral_headline": "EE.UU. presiona a Díaz-Canel y los Castro para que acepten el exilio en Turquía o se arriesguen a una invasión, como ocurrió con Maduro",
+      "neutral_headline": "Álvarez de Toledo visita Venezuela y se reúne con Machado en medio del debate sobre las sanciones a Delcy Rodríguez",
       "section": "Internacional",
       "facts": [
-        "Estados Unidos presiona a los líderes de Cuba",
-        "Se ofrece el exilio como opción, con Turquía mencionada como destino",
-        "La alternativa planteada es una invasión o detención",
-        "Se compara la situación con el caso previo de Maduro en Venezuela"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
-          "link": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
-          "position": 50,
-          "focus": "Destaca la presión de EE.UU. y la disyuntiva exilio/invasión, sin especificar el país de destino del exilio"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
-          "link": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html",
-          "position": 50,
-          "focus": "Subraya el paralelismo con el ultimátum previo a Maduro y menciona Turquía como destino concreto"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Trump exige el exilio en Turquía a Díaz-Canel y los Castro o los detendrá como a Maduro",
-          "link": "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html",
-          "position": 50,
-          "focus": "Enfatiza la exigencia directa de exilio en Turquía y la amenaza de detención, citando el precedente de Maduro"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "EEUU ofrece a los líderes cubanos exiliarse a Turquía como ya le propuso a Maduro o una posible invasión militar",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261211/eeuu-ofrece-lideres-cubanos-exiliarse-turquia-ofrecio-dia-maduro-sufrir-destino/1003744491483_0.html",
-          "position": 50,
-          "focus": "Resalta la oferta de exilio en Turquía junto a la posibilidad de invasión militar, vinculándolo al caso Maduro"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Julieta recibe un trasplante de pulmones considerado el más pequeño realizado hasta la fecha",
-      "section": "Sociedad",
-      "facts": [
-        "Julieta ha recibido un trasplante de pulmones",
-        "Los pulmones trasplantados son descritos como los más pequeños del mundo",
-        "El Pais indica que la operación tuvo un coste de 500.000 euros y que solo fue posible en la sanidad pública",
-        "eldiario.es cita que los pulmones cabían en la palma de la mano",
-        "Julieta ya respira, segun La Vanguardia y eldiario.es por sí sola"
+        "Álvarez de Toledo viajó a Venezuela y se reunió con Machado",
+        "El Pais indica que Álvarez de Toledo exige un cronograma electoral y pide no levantar las sanciones a Delcy Rodríguez",
+        "El Mundo indica que Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de presos políticos",
+        "eldiario.es indica que la reunión con Machado trasladó el apoyo de Feijóo y que el PP exige mantener las sanciones a Delcy Rodríguez",
+        "El Espanol indica que Álvarez de Toledo trasladó el respaldo del PP a Machado y afirmó que 'va a tener en España un aliado'"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "enfasis en el logro medico-tecnico",
-        "polo_b": "enfasis en el sistema sanitario publico y su coste",
-        "resumen": "El Pais enmarca el caso como una defensa del valor de la sanidad publica frente al coste economico, mientras eldiario.es y La Vanguardia centran el titular en la hazaña medica del tamaño de los pulmones trasplantados."
+        "polo_a": "condicionar el apoyo (mantener sanciones/exigencias)",
+        "polo_b": "respaldo incondicional a Machado (alianza)",
+        "resumen": "Los medios difieren en si enfatizan las condiciones y exigencias que acompañan el apoyo (sanciones, cronograma, presos) o el respaldo político sin matices a Machado como aliado"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
-          "link": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html",
-          "position": 85,
-          "focus": "Destaca el coste economico (500.000 euros) y que la operacion solo fue posible en la sanidad publica, con una cita que subraya el valor del sistema; omite detalles tecnicos del trasplante."
+          "headline": "Álvarez de Toledo insiste en Venezuela en exigir un cronograma electoral y en no levantar las sanciones a Delcy Rodríguez",
+          "link": "https://elpais.com/espana/2026-12-12/alvarez-de-toledo-insiste-en-venezuela-en-exigir-un-cronograma-electoral-y-en-no-levantar-las-sanciones-a-delcy-rodriguez.html",
+          "position": 15,
+          "focus": "Destaca la exigencia de un cronograma electoral y el mantenimiento de las sanciones, subrayando la condicionalidad del apoyo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
+          "link": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html",
+          "position": 20,
+          "focus": "Centra el titular en la vinculación explícita entre levantar sanciones y liberar presos políticos, enfatizando la condición política"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Julieta ya respira gracias al trasplante de los pulmones más pequeños del mundo: “Cabían en la palma de la mano”",
-          "link": "https://www.eldiario.es/sociedad/julieta-respira-gracias-trasplante-pulmones-pequenos-mundo-cabian-palma-mano_1_13697019.html",
-          "position": 20,
-          "focus": "Destaca el hito medico de los pulmones mas pequeños del mundo y una cita descriptiva sobre su tamaño; omite el coste o el debate sobre sanidad publica."
+          "headline": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
+          "link": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
+          "position": 40,
+          "focus": "Combina el gesto de apoyo a Machado con la postura del PP de mantener sanciones, mostrando ambos lados sin inclinarse claramente"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Julieta, que ha recibido los pulmones más pequeños del mundo, ya respira por sí sola",
-          "link": "https://www.lavanguardia.com/vida/20261211/11705714/paz-trasplanta-exito-pulmones-mas-pequenos-mundo-bebe-seis-meses.html",
-          "position": 15,
-          "focus": "Destaca el hito medico (pulmones mas pequeños del mundo) y que la paciente ya respira por si sola; no menciona coste ni sistema sanitario."
+          "outlet": "El Espanol",
+          "headline": "Álvarez de Toledo llega a Venezuela para trasladar el respaldo del PP a Machado: \"Va a tener en España un aliado\"",
+          "link": "https://www.elespanol.com/espana/politica/20261212/alvarez-toledo-llega-venezuela-trasladar-respaldo-pp-machado-va-tener-espana-aliado/1003744492123_0.html",
+          "position": 85,
+          "focus": "Resalta el respaldo y la alianza con Machado, omitiendo cualquier mención a condiciones o sanciones"
         }
       ],
       "rango": 70,
@@ -284,278 +178,358 @@
       "silenciosos": [
         "20minutos",
         "ABC",
-        "El Espanol",
-        "El Mundo"
-      ]
-    },
-    {
-      "neutral_headline": "El Gobierno de Milei impide la entrada a Argentina del diputado español Enrique Santiago y lo deporta",
-      "section": "Internacional",
-      "facts": [
-        "El diputado español Enrique Santiago fue impedido de entrar a Argentina",
-        "El Gobierno de Milei deportó a Santiago, según El País y eldiario.es",
-        "El Mundo señala que el motivo alegado por el Gobierno fue 'falso turismo'",
-        "eldiario.es presenta la deportación como una denuncia del propio Santiago"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "hecho oficial/neutral",
-        "polo_b": "relato atribuido al afectado",
-        "resumen": "Los medios difieren en si narran el suceso como un hecho establecido, como la justificación oficial del Gobierno o como la versión denunciada por el propio diputado"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
-          "link": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
-          "position": 15,
-          "focus": "Presenta la deportación como hecho consumado y objetivo, sin matizar fuente ni justificación oficial"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
-          "link": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
-          "position": 35,
-          "focus": "Incluye la justificación del Gobierno ('falso turismo'), dando voz a la versión oficial aunque mantiene el hecho como central"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Enrique Santiago denuncia su \"deportación\" de Argentina por el Gobierno de Milei",
-          "link": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html",
-          "position": 75,
-          "focus": "Enmarca el suceso como una denuncia de Santiago, usando comillas en 'deportación', lo que sugiere distancia respecto a la versión oficial y da protagonismo a la voz del afectado"
-        }
-      ],
-      "rango": 60,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Espanol",
         "La Vanguardia"
       ]
     },
     {
-      "neutral_headline": "El PP ofreció a Landaluce frenar una denuncia por agresión sexual a cambio de que dejara sus cargos",
+      "neutral_headline": "Pasqual Maragall, expresidente de la Generalitat, se encuentra en estado grave",
       "section": "Politica",
       "facts": [
-        "Existe una denuncia interna por agresión sexual contra Landaluce, alcalde de Algeciras",
-        "El PP ofreció a Landaluce intervenir para frenar esa denuncia",
-        "La oferta estaba condicionada a que Landaluce dejara la Alcaldía de Algeciras, según El Pais",
-        "La oferta estaba condicionada a que Landaluce dimitiera de todos sus cargos, según El Mundo",
-        "La gestión fue atribuida al PP andaluz liderado por Juanma Moreno, según El Pais y eldiario.es",
-        "La gestión fue atribuida al PP de Cádiz, según El Mundo"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "oferta institucional descrita de forma neutral",
-        "polo_b": "maniobra deliberada de encubrimiento",
-        "resumen": "Los medios difieren en la intensidad y el juicio implícito con que describen la acción del PP: desde una oferta institucional hasta una maniobra intencionada para destruir la denuncia."
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El PP de Moreno ofreció a Landaluce frenar una denuncia interna por agresión sexual si dejaba la Alcaldía de Algeciras",
-          "link": "https://elpais.com/espana/2026-12-11/el-pp-de-moreno-ofrecio-a-landaluce-frenar-una-denuncia-interna-por-agresion-sexual-si-dejaba-la-alcaldia-de-algeciras.html",
-          "position": 35,
-          "focus": "Usa un verbo neutro ('ofreció') y atribuye la acción al PP liderado por Moreno, centrando el foco en la cúpula autonómica sin calificar la intención"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El PP de Cádiz ofreció al alcalde de Algeciras intentar frenar una denuncia por agresión sexual si dimitía de todos sus cargos",
-          "link": "https://www.elmundo.es/andalucia/2026/12/11/6b1c46a521efa099108b45be.html",
-          "position": 30,
-          "focus": "Matiza aún más con 'intentar frenar', atribuye la responsabilidad al PP provincial de Cádiz y detalla que la condición era dimitir de todos los cargos, suavizando la narrativa de intencionalidad"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "El PP de Juanma Moreno maniobró para \"cargarse\" la denuncia por agresión sexual contra Landaluce a cambio de su dimisión",
-          "link": "https://www.eldiario.es/andalucia/pp-juanma-moreno-maniobro-cargarse-denuncia-agresion-sexual-landaluce-cambio-dimision_1_13729757.html",
-          "position": 85,
-          "focus": "Emplea el verbo 'maniobró' y la expresión entrecomillada 'cargarse', atribuyendo una intención clara de encubrimiento al PP de Moreno, con un tono mucho más acusatorio"
-        }
-      ],
-      "rango": 55,
-      "discrepancia": "media",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Espanol",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "La Policía investiga la implicación de altos cargos marroquíes en la entrada masiva a Ceuta",
-      "section": "Politica",
-      "facts": [
-        "La Policía amplía sus sospechas sobre las estructuras del Estado marroquí vinculadas a la entrada masiva a Ceuta (El País)",
-        "La Policía identifica a otros cinco altos cargos marroquíes en la frontera de Ceuta, entre ellos el responsable de los servicios de Información (El Mundo)",
-        "La Policía halla vídeos de un líder político marroquí durante la entrada a Ceuta junto al jefe policial que guiaba la avalancha (El Español)"
-      ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La Policía amplía sus sospechas sobre las estructuras del Estado marroquí por la entrada masiva a Ceuta",
-          "link": "https://elpais.com/espana/2026-12-11/la-policia-amplia-sus-sospechas-sobre-las-estructuras-del-estado-marroqui-por-la-entrada-masiva-a-ceuta.html",
-          "position": 50,
-          "focus": "Destaca la ampliación general de las sospechas sobre el Estado marroquí, sin detallar nombres concretos"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "La Policía identifica a otros cinco \"altos cargos\" marroquíes en la frontera de Ceuta, entre ellos el responsable de los servicios de Información",
-          "link": "https://www.elmundo.es/espana/2026/12/11/6b1be34be4d4d8b1648b45b8.html",
-          "position": 50,
-          "focus": "Aporta la identificación concreta de cinco nuevos altos cargos, incluyendo al jefe de inteligencia"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La Policía halla vídeos de un líder político marroquí en plena invasión de Ceuta junto al jefe policial que guiaba la avalancha",
-          "link": "https://www.elespanol.com/espana/tribunales/20261211/policia-halla-videos-lider-politico-marroqui-plena-invasion-ceuta-junto-jefe-policial-guiaba/1003744491042_0.html",
-          "position": 50,
-          "focus": "Añade la evidencia audiovisual de un líder político junto al jefe policial que dirigía la avalancha"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
-      "section": "Politica",
-      "facts": [
-        "La Audiencia Nacional suspendió cautelarmente la orden de Cultura para extinguir la Fundación Francisco Franco",
-        "La Audiencia Nacional prevé interrogar de nuevo al exjuez Fernando Presencia"
+        "Pasqual Maragall es expresidente de la Generalitat de Cataluña",
+        "Pasqual Maragall fue alcalde de Barcelona",
+        "Su estado de salud es grave",
+        "El Mundo indica que padece Alzhéimer",
+        "20minutos recoge que está en casa, tranquilo y acompañado de su familia"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El exjuez conspiranoico Fernando Presencia vuelve: la Audiencia Nacional prevé interrogarlo de nuevo",
-          "link": "https://elpais.com/espana/2026-12-11/el-exjuez-conspiranoico-fernando-presencia-vuelve-la-audiencia-nacional-preve-interrogarlo-de-nuevo.html",
+          "headline": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
+          "link": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
           "position": 50,
-          "focus": "Se centra en un asunto judicial distinto: el regreso del exjuez Fernando Presencia a la Audiencia Nacional, sin relación con la Fundación Franco"
+          "focus": "Informa del estado grave sin detalles adicionales"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de  Alzhéimer",
+          "link": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html",
+          "position": 50,
+          "focus": "Añade contexto médico: padece Alzhéimer"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Pasqual Maragall, expresidente de Cataluña, en estado grave",
+          "link": "https://www.abc.es/espana/pasqual-maragall-expresidente-cataluna-estado-grave-20261212141247-nt.html",
+          "position": 50,
+          "focus": "Informa del estado grave, usa 'expresidente de Cataluña'"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
-          "link": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html",
+          "headline": "El expresident de la Generalitat Pasqual Maragall, en estado grave",
+          "link": "https://www.eldiario.es/catalunya/expresident-generalitat-pasqual-maragall-grave_1_13732066.html",
           "position": 50,
-          "focus": "Informa de la suspensión de la orden de Cultura para extinguir la Fundación Francisco Franco, sin detallar si es cautelar en el titular"
+          "focus": "Informa del estado grave, usa el término catalán 'expresident'"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
-          "link": "https://www.lavanguardia.com/politica/20261211/11706342/audiencia-nacional-suspende-cautetelarmente-extincion-fundacion-franco.html",
+          "headline": "Pasqual Maragall, en estado grave",
+          "link": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
           "position": 50,
-          "focus": "Informa de la misma suspensión, especificando en el titular que la medida es cautelar"
+          "focus": "Titular breve, solo el estado grave"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Pasqual Maragall, en estado grave: \"Está en casa, tranquilo y acompañado de su familia\"",
+          "link": "https://www.20minutos.es/cataluna/barcelona/pasqual-maragall-expresidente-cataluna-estado-grave-esta-casa-tranquilo-acompanado-su-familia_7072624_0.html",
+          "position": 50,
+          "focus": "Añade declaración sobre su situación familiar y entorno"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Espanol",
-        "El Mundo"
+        "El Espanol"
       ]
     },
     {
-      "neutral_headline": "Tiroteo en un centro islámico de Milwaukee deja varias víctimas",
+      "neutral_headline": "Explosiones en una fábrica de munición/armamento en Serbia dejan al menos 11 muertos y numerosos heridos",
       "section": "Internacional",
       "facts": [
-        "Hubo un tiroteo en un centro islámico/mezquita en Milwaukee",
-        "La policía de Milwaukee respondió al incidente",
-        "El Mundo reporta al menos dos muertos y un herido, con el autor de los disparos también fallecido",
-        "El Español reporta al menos un muerto y una persona herida",
-        "ABC reporta 'múltiples víctimas' sin precisar cifra"
+        "Hubo varias explosiones en una fábrica de munición o complejo industrial de defensa en Serbia",
+        "El Pais reporta más de 1.600 heridos y al menos 11 muertos",
+        "El Mundo reporta al menos 11 muertos y 1.700 heridos, y menciona que se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+        "ABC reporta once muertos y 1.770 heridos",
+        "eldiario.es reporta 11 muertos y más de 1.700 heridos en una cadena de explosiones en un complejo militar",
+        "La Vanguardia reporta once muertos y 1.600 heridos en una fábrica de armas",
+        "El Espanol reporta al menos 11 muertos y menciona que el Gobierno investiga un posible sabotaje",
+        "20minutos reporta 11 muertos y cientos de heridos, y describe un pueblo arrasado por las deflagraciones"
       ],
       "tipo_divergencia": "cronologica",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "La policía de Milwaukee responde a un tiroteo en una mezquita",
-          "link": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html",
+          "headline": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
+          "link": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
           "position": 50,
-          "focus": "Se centra en la respuesta policial al incidente, sin detallar aún víctimas ni autor, probablemente la primera actualización disponible"
+          "focus": "Cifra de heridos (1.600) y muertos (11), sin mención de causa"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
-          "link": "https://www.elmundo.es/internacional/2026/12/11/6b1c5d5efc6c83af728b4591.html",
+          "headline": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+          "link": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
           "position": 50,
-          "focus": "Aporta cifras más concretas y el dato de que el autor de los disparos también habría muerto, sugiriendo una actualización posterior"
+          "focus": "Cifra de heridos (1.700) y mención explícita de investigación por sabotaje ligado a Ucrania"
         },
         {
           "outlet": "ABC",
-          "headline": "«Múltiples víctimas» tras un tiroteo en un centro islámico de Milwaukee",
-          "link": "https://www.abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html",
+          "headline": "Al menos once muertos y 1.770 heridos por la explosión de un complejo industrial de defensa en Serbia",
+          "link": "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html",
           "position": 50,
-          "focus": "Usa la expresión genérica 'múltiples víctimas' entre comillas, posiblemente citando una fuente oficial preliminar"
+          "focus": "Cifra de heridos más alta (1.770) y caracterización como complejo industrial de defensa"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Al menos 11 muertos y más de 1.700 heridos en una cadena de explosiones en un complejo militar de Serbia",
+          "link": "https://www.eldiario.es/internacional/300-heridos-serie-fuertes-detonaciones-fabrica-explosivos-serbia_1_13731599.html",
+          "position": 50,
+          "focus": "Cifra de heridos (1.700+) y descripción como complejo militar con cadena de explosiones"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Al menos once muertos y 1.600 heridos en una serie de explosiones en una fábrica de armas en Serbia",
+          "link": "https://www.lavanguardia.com/internacional/20261212/11706716/potente-explosion-sacude-zona-industrial-serbia.html",
+          "position": 50,
+          "focus": "Cifra de heridos (1.600) y descripción como fábrica de armas"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Al menos un muerto y una persona herida en un tiroteo dentro de un centro islámico de Milwaukee",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261211/muerto-persona-herida-tiroteo-dentro-centro-islamico-milwaukee/1003744492043_0.html",
+          "headline": "Al menos 11 muertos tras una explosión en una instalación militar serbia: el Gobierno investiga un posible sabotaje",
+          "link": "https://www.elespanol.com/mundo/europa/20261212/varios-muertos-heridos-explosion-instalacion-militar-serbia/1003744492120_0.html",
           "position": 50,
-          "focus": "Ofrece una cifra inicial de un muerto y un herido, posiblemente una actualización intermedia entre las demás piezas"
+          "focus": "Sin cifra de heridos, pero menciona investigación por posible sabotaje"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Un pueblo arrasado, 11 muertos y cientos de heridos por deflagraciones en una fábrica de explosivos",
+          "link": "https://www.20minutos.es/internacional/un-pueblo-arrasado-11-muertos-cientos-heridos-explosion-una-fabrica-explosivos-serbia_7072665_0.html",
+          "position": 50,
+          "focus": "Énfasis en el impacto sobre el pueblo ('arrasado') y cifra de heridos más vaga ('cientos')"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
+      "silenciosos": []
     },
     {
-      "neutral_headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras 12 años",
-      "section": "Cultura",
+      "neutral_headline": "El Barcelona golea al Málaga, colista de LaLiga, en un partido con amplia diferencia de goles",
+      "section": "Deportes",
       "facts": [
-        "Carmen Iglesias abandona la dirección de la Real Academia de la Historia",
-        "Estuvo al frente de la institución durante 12 años",
-        "Según El Mundo, tuvo dos reelecciones durante su mandato"
+        "El Barcelona goleó al Málaga",
+        "El Málaga es colista de LaLiga y sigue sin ganar",
+        "El Barcelona jugó sin Lamine ni Pedri, según El Mundo",
+        "Fermín lideró la goleada del Barcelona, según El Español",
+        "El Barcelona se lanza a por el récord de goles de LaLiga, según 20minutos",
+        "El resultado del Barcelona presiona al Real Madrid antes de su partido ante el Osasuna, según El País"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
-          "outlet": "El Mundo",
-          "headline": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
-          "link": "https://www.elmundo.es/cultura/2026/12/11/6b1c4000e85ece970f8b4573.html",
+          "outlet": "El Pais",
+          "headline": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | El Barça golea al Málaga y le mete presión al Madrid ante el Osasuna",
+          "link": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html",
           "position": 50,
-          "focus": "Menciona el dato adicional de las dos reelecciones durante el mandato"
+          "focus": "Centra la noticia en el contexto de LaLiga y la presión sobre el Real Madrid, además del resultado del Barça"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Barça golea al colista sin Lamine ni Pedri y mantiene su marcha triunfal",
+          "link": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/12/6b1da1c6fdddff30628b4585.html",
+          "position": 50,
+          "focus": "Destaca las ausencias de jugadores clave del Barça y su buena racha"
         },
         {
           "outlet": "ABC",
-          "headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras doce años al frente",
-          "link": "https://www.abc.es/cultura/carmen-iglesias-deja-direccion-real-academia-historia-20261211194327-nt.html",
+          "headline": "El Barcelona se pega un festín en casa del colista",
+          "link": "https://www.abc.es/deportes/futbol/malaga-barcelona-directo-resultado-ganador-goles-partido-20261212120414-di.html",
           "position": 50,
-          "focus": "Se centra en la duración del cargo sin detalles adicionales"
+          "focus": "Resalta la abundancia de goles del Barça fuera de casa"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Un Barça de gala no perdona y también golea en Málaga",
+          "link": "https://www.lavanguardia.com/deportes/futbol/20261212/11706944/barca-gala-no-perdona-golea-malaga-liga-rosaleda.html",
+          "position": 50,
+          "focus": "Subraya el buen nivel de juego ('de gala') del Barça en la victoria"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras 12 años al frente de la institución",
-          "link": "https://www.elespanol.com/el-cultural/historia/20261211/carmen-iglesias-deja-direccion-real-academia-historia-anos-frente-institucion/1003744492024_0.html",
+          "headline": "Fermín lidera la goleada de un Barça que no tiene piedad del Málaga, que sigue colista y sin conocer la victoria en La Liga",
+          "link": "https://www.elespanol.com/deportes/futbol/20261212/fermin-lidera-goleada-barca-no-piedad-malaga-sigue-colista-sin-conocer-victoria-liga/1003744492540_0.html",
           "position": 50,
-          "focus": "Enfatiza su papel al frente de la institución durante el periodo"
+          "focus": "Pone el foco en Fermín como protagonista individual de la goleada"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Durísimo castigo del Barça al colista Málaga para lanzarse a por el récord de goles de LaLiga",
+          "link": "https://www.20minutos.es/deportes/futbol/malaga-barcelona-laliga-directo-ultima-hora-goles-resultado-jornada-16_7072409_6.html",
+          "position": 50,
+          "focus": "Enfatiza el objetivo estadístico del Barça de batir el récord de goles de la liga"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El primer ministro belga Bart De Wever dimite tras el fracaso de las negociaciones presupuestarias",
+      "section": "Internacional",
+      "facts": [
+        "El primer ministro de Bélgica dimitió tras el fracaso de la negociación presupuestaria",
+        "El Rey de Bélgica aceptó la dimisión del primer ministro",
+        "El primer ministro que dimite es Bart De Wever",
+        "Es la segunda dimisión de De Wever en menos de un mes y medio"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El primer ministro belga dimite tras otro fracaso en la negociación presupuestaria",
+          "link": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
+          "position": 50,
+          "focus": "Centra en la dimisión del jefe de gobierno y el fracaso presupuestario reiterado, sin mencionar nombres"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Rey de Bélgica acepta la dimisión del primer ministro tras el fracaso de la negociación del presupuesto",
+          "link": "https://www.abc.es/internacional/primer-ministro-belga-vuelve-presentar-dimision-ante-20261212131824-nt.html",
+          "position": 50,
+          "focus": "Destaca el papel formal del Rey al aceptar la dimisión, enfatizando el procedimiento institucional"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Gobierno de Bélgica cae tras la dimisión del primer ministro Bart De Wever",
+          "link": "https://www.eldiario.es/internacional/gobierno-belgica-cae-dimision-primer-ministro-bart-wever_1_13732282.html",
+          "position": 50,
+          "focus": "Pone el foco en la caída del Gobierno como consecuencia, identificando al primer ministro por nombre"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El Gobierno belga cae por la incapacidad de llegar a un acuerdo presupuestario",
+          "link": "https://www.lavanguardia.com/internacional/20261212/11706862/gobierno-belga-cae-incapacidad-llegar-acuerdo-presupuestario.html",
+          "position": 50,
+          "focus": "Enfatiza la causa estructural: la incapacidad de alcanzar acuerdo presupuestario, sin personalizar en el líder"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "De Wever presenta su dimisión por segunda vez en menos de un mes y medio tras fracasar las negociaciones presupuestarias",
+          "link": "https://www.elespanol.com/mundo/europa/20261212/primer-ministro-belga-presenta-dimision-segunda-vez-fracasar-negociaciones-presupuestarias/1003744492462_0.html",
+          "position": 50,
+          "focus": "Resalta la reincidencia de De Wever al dimitir por segunda vez en poco tiempo, aportando contexto temporal"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
         "20minutos",
-        "El Pais",
-        "La Vanguardia",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Localizan la avioneta caída al mar en Oia (Pontevedra) con sus tres tripulantes en el interior",
+      "section": "Sociedad",
+      "facts": [
+        "La avioneta caída al mar en Oia (Pontevedra) fue localizada a 70 metros de profundidad, según ABC y La Vanguardia",
+        "Los tres ocupantes de la avioneta fueron encontrados en su interior, según ABC y 20minutos",
+        "El Mundo señala que la búsqueda duró una semana antes de hallar los cuerpos",
+        "20minutos y El Mundo confirman que los tripulantes hallados fueron tres y estaban sin vida",
+        "El País reporta, en una noticia distinta, que se extiende el miedo en el metro de Nueva York tras el asesinato de un cocinero chino"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El miedo se extiende en el metro de Nueva York tras el brutal asesinato de un cocinero chino",
+          "link": "https://elpais.com/us/2026-12-12/el-miedo-se-extiende-en-el-metro-de-nueva-york-tras-el-brutal-asesinato-de-un-cocinero-chino.html",
+          "position": 50,
+          "focus": "Esta pieza trata un hecho distinto (un asesinato en el metro de Nueva York) y no es comparable con las demás, centradas en el hallazgo de la avioneta en Oia."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Localizan los cuerpos de los tripulantes de la avioneta caída al mar en Oia (Pontevedra) tras una semana de búsqueda",
+          "link": "https://www.elmundo.es/galicia/2026/12/12/6b1d5b18fdddff6e798b459f.html",
+          "position": 50,
+          "focus": "Destaca la duración de la búsqueda (una semana) y confirma el hallazgo de los cuerpos, sin mencionar la profundidad exacta."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Encuentran la avioneta caída al mar en Oia a 70 metros de profundidad, con sus tres ocupantes en el interior",
+          "link": "https://www.abc.es/espana/galicia/encuentran-avioneta-caida-mar-oia-metros-profundidad-20261212183629-nt.html",
+          "position": 50,
+          "focus": "Aporta el dato técnico de la profundidad (70 metros) y confirma que los tres ocupantes estaban dentro de la aeronave, sin mencionar el tiempo de búsqueda."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Localizan la avioneta caída al mar en Oia (Pontevedra) a 70 metros de profundidad",
+          "link": "https://www.lavanguardia.com/local/galicia/20261212/11706859/localizan-avioneta-caida-mar-oia-pontevedra-70-metros-profundidad.html",
+          "position": 50,
+          "focus": "Se centra en la localización física de la avioneta y su profundidad, sin precisar si los cuerpos fueron hallados dentro."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Localizan los cuerpos de los tres tripulantes de la avioneta que cayó al mar en Oia en su interior",
+          "link": "https://www.20minutos.es/galicia/pontevedra/localizan-los-cuerpos-los-tres-tripulantes-avioneta-que-cayo-mar-oia-su-interior_7072674_0.html",
+          "position": 50,
+          "focus": "Confirma que los tres cuerpos estaban en el interior de la avioneta, sin mencionar la profundidad ni el tiempo de búsqueda."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Puigdemont regresa a Cataluña tras años en el exilio",
+      "section": "Politica",
+      "facts": [
+        "Puigdemont vuelve a Cataluña",
+        "La Vanguardia señala que han pasado nueve años desde su marcha",
+        "La Vanguardia indica que no ha definido su futuro político"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "retrato crítico/irónico (anacronismo)",
+        "polo_b": "relato neutral/informativo",
+        "resumen": "Los medios difieren en si presentan el regreso con un tono crítico-irónico que sugiere desconexión con la realidad actual o como un hecho informativo sin carga valorativa"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Puigdemont, en otra Cataluña",
+          "link": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html",
+          "position": 35,
+          "focus": "El País enfatiza el cambio de contexto ('otra Cataluña'), sugiriendo una lectura interpretativa sobre la distancia entre el líder y la realidad actual, sin llegar al tono satírico"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "'Good Bye, Lenin!' en la Ciutadella",
+          "link": "https://www.abc.es/espana/cataluna/good-bye-lenin-ciutadella-20261212185216-nt.html",
+          "position": 10,
+          "focus": "ABC recurre a la referencia cinematográfica 'Good Bye, Lenin!' (película sobre alguien que vive en un mundo políticamente desaparecido), lo que constituye un encuadre claramente irónico y crítico hacia Puigdemont, sugiriendo anacronismo o desconexión"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+          "link": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html",
+          "position": 58,
+          "focus": "La Vanguardia se centra en datos objetivos (tiempo transcurrido, situación política indefinida) sin emitir juicio, el encuadre más descriptivo de los tres"
+        }
+      ],
+      "rango": 48,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Mundo",
         "eldiario.es"
       ]
     }
