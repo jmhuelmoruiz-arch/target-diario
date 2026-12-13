@@ -1,0 +1,575 @@
+{
+  "fecha": "2026-12-13T19:27:21.663569+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Israel anuncia el regreso de su embajadora a España",
+      "section": "Internacional",
+      "facts": [
+        "El nuevo Gobierno de Israel anuncia que su embajadora volverá a España",
+        "La relación diplomática entre Israel y España atravesó una crisis previa",
+        "eldiario.es añade que Israel también reabrirá su delegación en Irlanda",
+        "El Español sitúa la crisis en el contexto de la guerra en Gaza y la fecha en dos años",
+        "20minutos recoge una declaración que vincula el cambio al regreso de un Gobierno distinto en España"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "causa: fin de la crisis por Gaza",
+        "polo_b": "causa: cambio político en España",
+        "resumen": "Los medios varían levemente en si atribuyen el deshielo a la evolución del conflicto en Gaza o a un cambio de gobierno en España, aunque la mayoría se mantiene neutral al respecto"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+          "link": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+          "position": 50,
+          "focus": "Anuncio institucional sin atribuir causa explícita"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
+          "link": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
+          "position": 45,
+          "focus": "Menciona años de crisis diplomática sin especificar origen concreto"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El nuevo Gobierno de Israel anuncia que devolverá a su embajadora a España y que reabrirá su delegación en Irlanda",
+          "link": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_1_13733019.html",
+          "position": 50,
+          "focus": "Añade el dato de Irlanda, centrado en el anuncio diplomático múltiple"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Israel normaliza la relación con España con el regreso de su embajador",
+          "link": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
+          "position": 50,
+          "focus": "Habla de normalización sin señalar causa concreta"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Israel anuncia que su embajadora volverá a España después de dos años de crisis por la guerra en Gaza",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261213/israel-anuncia-devolvera-embajadora-espana-recuperar-estatus-internacional/1003744492798_0.html",
+          "position": 20,
+          "focus": "Vincula explícitamente la crisis a la guerra en Gaza"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Israel anuncia que devolverá a su embajadora a España: \"El país que recuerdan ha vuelto al poder\"",
+          "link": "https://www.20minutos.es/internacional/israel-anuncia-que-devolvera-su-embajadora-espana-pais-que-recuerdan-ha-vuelto-poder_7072789_0.html",
+          "position": 75,
+          "focus": "Incluye cita que sugiere que el cambio se debe al regreso de un gobierno afín en España"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Italia vence a España en la final del Mundial sub-17",
+      "section": "Deportes",
+      "facts": [
+        "Italia ganó la final del Mundial sub-17",
+        "España fue el rival derrotado en la final",
+        "Según El Mundo, es la quinta vez que España pierde una final de este torneo"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Italia prolonga el maleficio de España en el Mundial sub-17 y conquista el título",
+          "link": "https://elpais.com/deportes/futbol/2026-12-13/italia-se-impone-a-espana-en-la-final-y-conquista-su-primer-mundial-sub-17.html",
+          "position": 50,
+          "focus": "Destaca el triunfo de Italia y la repetición de la mala suerte española, sin atribuir culpas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia",
+          "link": "https://www.elmundo.es/deportes/futbol/2026/12/13/6b1ec06be4d4d8391f8b4575.html",
+          "position": 50,
+          "focus": "Enfatiza el sufrimiento reiterado de España, aportando el dato de la quinta derrota en finales"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Rojita vuelve a quedarse en la orilla y pierde el Mundial Sub-17",
+          "link": "https://www.abc.es/deportes/futbol/espana-vuelve-quedarse-orilla-queda-mundial-sub17-20261213191434-nt.html",
+          "position": 50,
+          "focus": "Describe la derrota como una nueva ocasión en que España queda cerca pero no logra el título"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "España se queda a las puertas de la gloria y cae con honores ante Italia en la final del Mundial sub-17",
+          "link": "https://www.elespanol.com/deportes/futbol/20261213/espana-queda-puertas-gloria-cae-honores-italia-final-mundial-sub-17/1003744492933_0.html",
+          "position": 50,
+          "focus": "Resalta el buen papel de España pese a la derrota, usando un tono de reconocimiento ('con honores')"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "PP y Vox negocian distintos puntos de su acuerdo (migración, alianzas europeas, economía)",
+      "section": "Politica",
+      "facts": [
+        "El PP busca encaje legal a la 'remigración' de Vox en el nuevo reglamento europeo de retorno (El País)",
+        "Vox ha lanzado dos mensajes en 48 horas contra el 'cordón del miedo' y presiona al PP para cambiar las alianzas de España en Europa (El Mundo)",
+        "Vox asegura que las negociaciones con el PP avanzan 'de forma positiva' y espera un acuerdo 'lo antes posible' (eldiario.es)",
+        "El PP evita el choque con Vox en materia económica (La Vanguardia)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Vox impone su agenda al PP",
+        "polo_b": "El PP controla y gestiona la relación",
+        "resumen": "Los medios difieren en quién aparece como protagonista activo de la negociación: Vox presionando y marcando la agenda, o el PP gestionando con autonomía para evitar conflictos."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
+          "link": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
+          "position": 25,
+          "focus": "Destaca que el PP se adapta al concepto de Vox ('remigración'), mostrando a Vox como origen de la agenda; omite si hay resistencia del PP"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+          "link": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+          "position": 15,
+          "focus": "Enfatiza la presión explícita de Vox sobre el PP en política exterior, con lenguaje de conflicto ('cordón del miedo'); omite avances o concesiones mutuas"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Vox asegura que las negociaciones con el PP avanzan \"de forma positiva\" y espera alcanzar el acuerdo \"lo antes posible\"",
+          "link": "https://www.eldiario.es/politica/vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-posible_1_13733273.html",
+          "position": 50,
+          "focus": "Recoge la versión de Vox sobre el estado de las negociaciones sin atribuir presión ni resistencia; omite la perspectiva del PP"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El PP evita el choque con Vox por la economía",
+          "link": "https://www.lavanguardia.com/economia/20261213/11706922/pp-evita-choque-vox-economia.html",
+          "position": 60,
+          "focus": "Presenta al PP como actor que gestiona activamente para evitar fricciones, sugiriendo control de la situación; omite si la calma se debe a concesiones a Vox"
+        }
+      ],
+      "rango": 45,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "Feijóo pedirá a Sánchez designar un equipo negociador para el traspaso de poderes",
+      "section": "Politica",
+      "facts": [
+        "Feijóo pedirá o pide a Sánchez la designación de un equipo negociador para el traspaso de poderes",
+        "El Mundo y El Español mencionan que se solicitará el inicio del intercambio de documentación",
+        "20minutos sitúa la petición en una reunión que tendrá lugar el lunes"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
+          "link": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
+          "position": 50,
+          "focus": "Incluye el detalle del intercambio de documentación y marca el momento futuro de la petición"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Feijóo pedirá a Sánchez un equipo negociador para el traspaso de poderes",
+          "link": "https://www.abc.es/espana/feijoo-pedira-sanchez-equipo-negociador-organizar-traspaso-20261213121655-nt.html",
+          "position": 50,
+          "focus": "Formulación general y escueta de la petición, sin detalles adicionales"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Feijóo pide a Sánchez que designe un \"equipo negociador\" para el traspaso de poderes",
+          "link": "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html",
+          "position": 50,
+          "focus": "Usa presente y entrecomilla 'equipo negociador', foco en la petición como hecho actual"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Feijóo pedirá a Sánchez crear un equipo para el traspaso de poderes",
+          "link": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+          "position": 50,
+          "focus": "Formulación simple centrada en la creación del equipo"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Feijóo pide a Sánchez formar un equipo negociador para el traspaso: \"Debe empezar ya el intercambio de documentos\"",
+          "link": "https://www.elespanol.com/espana/politica/20261213/feijoo-pide-sanchez-formar-equipo-negociador-traspaso-debe-empezar-intercambio-documentos/1003744492790_0.html",
+          "position": 50,
+          "focus": "Incluye cita textual sobre la urgencia de empezar el intercambio de documentos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Feijóo le pedirá a Sánchez en su reunión de este lunes nombrar un equipo negociador para el traspaso de poderes",
+          "link": "https://www.20minutos.es/nacional/feijoo-le-pedira-sanchez-su-reunion-este-lunes-nombrar-un-equipo-negociador-para-traspaso-poderes_7072776_0.html",
+          "position": 50,
+          "focus": "Añade el contexto temporal y logístico de la reunión del lunes"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "Explosión en una fábrica de armas en Serbia deja muertos y heridos; se investiga un posible sabotaje",
+      "section": "Internacional",
+      "facts": [
+        "Hubo una explosión masiva en un complejo industrial en Serbia (El Pais, El Mundo, eldiario.es, La Vanguardia, El Espanol)",
+        "eldiario.es cifra en 13 los muertos y 1.800 los heridos",
+        "El Gobierno serbio investiga un posible sabotaje (El Espanol, eldiario.es)",
+        "El Mundo vincula la investigación a la sombra de un sabotaje ruso",
+        "Testigos describen la explosión como comparable a una bomba atomica (El Pais) y como el inicio de una guerra (La Vanguardia)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "relato humano/testimonial sin atribuir causa",
+        "polo_b": "atribucion explicita de sabotaje externo (Rusia)",
+        "resumen": "Unos medios centran la pieza en el testimonio de los supervivientes sin senalar causa, mientras otros apuntan directamente a un sabotaje, llegando El Mundo a vincularlo con Rusia"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
+          "link": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
+          "position": 10,
+          "focus": "Centra el relato en el testimonio directo de supervivientes, sin mencionar causas ni investigacion"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
+          "link": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
+          "position": 90,
+          "focus": "Enmarca la tragedia dentro de una narrativa geopolitica, senalando explicitamente la sospecha de sabotaje ruso"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Serbia no descarta un sabotaje tras la explosión masiva con 13 muertos y 1.800 heridos en un complejo industrial",
+          "link": "https://www.eldiario.es/internacional/theguardian/serbia-no-descarta-sabotaje-explosion-masiva-13-muertos-1-800-heridos-complejo-industrial_1_13733354.html",
+          "position": 55,
+          "focus": "Informa de cifras concretas de victimas y menciona la hipotesis de sabotaje sin atribuir responsable"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
+          "link": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
+          "position": 15,
+          "focus": "Prioriza el testimonio emocional de los afectados, con enfasis en el terror vivido, sin entrar en causas"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Gobierno serbio investiga un posible sabotaje en una fábrica de armas que provocó una cadena de explosiones",
+          "link": "https://www.elespanol.com/mundo/20261213/gobierno-serbio-investiga-posible-sabotaje-fabrica-armas-provoco-cadena-explosiones/1003744492599_0.html",
+          "position": 50,
+          "focus": "Describe la investigacion oficial sobre un posible sabotaje sin senalar a un actor externo concreto"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "El expríncipe Andrés es investigado por su presunta mediación entre Epstein y Gadafi",
+      "section": "Internacional",
+      "facts": [
+        "El Reino Unido investiga al expríncipe Andrés",
+        "La investigación se centra en su presunta mediación o facilitación de tratos entre Jeffrey Epstein y Muamar Gadafi",
+        "El Español señala que habría gestionado una cita entre Gadafi y Epstein"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Reino Unido investiga al expríncipe Andrés por facilitar tratos entre Epstein y Gadafi",
+          "link": "https://elpais.com/internacional/2026-12-13/el-reino-unido-investiga-al-exprincipe-andres-por-facilitar-tratos-entre-epstein-y-gadafi.html",
+          "position": 50,
+          "focus": "Centra el titular en la investigación oficial del Reino Unido sobre el papel de Andrés como intermediario entre Epstein y Gadafi"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El nuevo escándalo del expríncipe Andrés: investigado por su presunta mediación entre Epstein y Gadafi",
+          "link": "https://www.abc.es/gente/nuevo-escandalo-exprincipe-andres-investigado-presunta-mediacion-20261213150000-nt.html",
+          "position": 50,
+          "focus": "Enmarca la noticia como un nuevo escándalo, destacando la presunta mediación entre Epstein y Gadafi"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La policía investiga al expríncipe Andrés por sus vínculos con Gadafi: movió hilos para una cita con Epstein",
+          "link": "https://www.elespanol.com/corazon/casas-reales/20261213/policia-investiga-exprincipe-andres-vinculos-gadafi-movio-hilos-cita-epstein/1003744492719_0.html",
+          "position": 50,
+          "focus": "Atribuye la investigación a la policía y añade el detalle de que Andrés habría gestionado una cita entre Gadafi y Epstein"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Puigdemont regresa a Cataluña: detalles del operativo y primeras actividades tras su llegada",
+      "section": "Politica",
+      "facts": [
+        "Puigdemont regresó a Cataluña en avión",
+        "Hubo un operativo con un equipo conocido y presencia de la Guardia Civil en la pista, según El Pais",
+        "El avión utilizado fue apodado 'Cat Force One' segun La Vanguardia",
+        "Segun El Espanol, Puigdemont visito la masia de Daniel Cardona tras llegar",
+        "El Espanol describe a Daniel Cardona como promotor de la lucha armada contra Espana",
+        "eldiario.es contrapone la narrativa de 'epica del regreso' con lo que llama 'la realidad de Junts'"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en logistica y espectaculo del regreso",
+        "polo_b": "foco en vinculos con el radicalismo/lucha armada",
+        "resumen": "Los medios difieren en que aspecto del regreso de Puigdemont eligen destacar: el operativo logistico y su puesta en escena, la tension interna de Junts, o sus contactos con figuras ligadas a la lucha armada"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "¿Cómo se ideó el retorno en avión de Puigdemont? Equipo conocido, Air Force Cat y la Guardia Civil en la pista",
+          "link": "https://elpais.com/espana/catalunya/2026-12-13/como-se-fraguo-el-retorno-en-avion-de-puigdemont-equipo-conocido-air-force-cat-y-la-guardia-civil-en-la-pista.html",
+          "position": 10,
+          "focus": "Detalla la logistica y el operativo de seguridad del regreso en avion, sin mencionar actividades politicas posteriores"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Puigdemont, la épica del regreso y la realidad de Junts",
+          "link": "https://www.eldiario.es/catalunya/puigdemont-epica-regreso-realidad-junts_129_13732046.html",
+          "position": 45,
+          "focus": "Contrasta la narrativa heroica del regreso con las tensiones internas del partido, sin entrar en detalles logisticos ni en contactos personales"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El bautismo del ‘Cat Force One’ de Puigdemont",
+          "link": "https://www.lavanguardia.com/politica/20261213/11706959/bautismo-cat-force-one.html",
+          "position": 15,
+          "focus": "Se centra en el aspecto anecdotico/logistico del avion con tono ligero, apodandolo 'Cat Force One'"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Lo primero que Puigdemont hizo al llegar fue visitar la masía de Daniel Cardona, promotor de la lucha armada contra España",
+          "link": "https://www.elespanol.com/espana/politica/20261213/primero-puigdemont-hizo-llegar-visitar-masia-daniel-cardona-promotor-lucha-armada-espana/1003744492959_0.html",
+          "position": 90,
+          "focus": "Destaca la visita a una figura vinculada a la lucha armada, enmarcando el regreso en clave de radicalismo politico, omitiendo detalles logisticos"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Pasqual Maragall, expresidente de la Generalitat, se encuentra en estado grave",
+      "section": "Politica",
+      "facts": [
+        "Pasqual Maragall fue presidente de la Generalitat de Catalunya",
+        "Se encuentra en estado grave"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
+          "link": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
+          "position": 50,
+          "focus": "Identifica a Maragall como expresidente de la Generalitat y señala su estado grave"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El expresident de la Generalitat Pasqual Maragall, en estado grave",
+          "link": "https://www.eldiario.es/catalunya/expresident-generalitat-pasqual-maragall-grave_1_13732066.html",
+          "position": 50,
+          "focus": "Identifica a Maragall como expresident de la Generalitat y señala su estado grave"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Pasqual Maragall, en estado grave",
+          "link": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
+          "position": 50,
+          "focus": "Señala el estado grave de Maragall sin especificar su cargo en el titular"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Dos profesores detenidos durante la firma de un libro de Isabel Díaz Ayuso en El Corte Inglés de Goya",
+      "section": "Politica",
+      "facts": [
+        "Dos profesores fueron detenidos",
+        "El hecho ocurrió en una firma del libro de Isabel Díaz Ayuso en El Corte Inglés de Goya",
+        "Según El Mundo, los profesores increparon a Ayuso y le pidieron sentarse a negociar con el comité de huelga",
+        "Según eldiario.es, los profesores intentaban que Ayuso dedicara su libro a la educación pública",
+        "Según La Vanguardia, los profesores irrumpieron en el acto"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "protesta legítima de docentes en huelga",
+        "polo_b": "irrupción/alteración de un acto público",
+        "resumen": "Los medios difieren en si presentan la acción de los profesores como una reivindicación laboral con causa o como una disrupción del evento de Ayuso"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Dos profesores detenidos por increpar a Ayuso en la firma de su libro en el Corte Inglés de Goya y pedirle que se siente a negociar con el comité de huelga",
+          "link": "https://www.elmundo.es/madrid/2026/12/13/6b1ed05be85ecec0188b457d.html",
+          "position": 35,
+          "focus": "Detalla el motivo reivindicativo (negociar con el comité de huelga) pero usa 'increpar', que tiene cierta carga negativa"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Dos profesores detenidos en la firma del libro de Isabel Díaz Ayuso en el Corte Inglés de Goya",
+          "link": "https://www.abc.es/espana/madrid/dos-detenidos-tras-irrumpir-grupo-docentes-firma-20261213182753-nt.html",
+          "position": 50,
+          "focus": "Describe el hecho de forma escueta sin atribuir motivación ni juicio sobre la acción"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Dos profesores madrileños intentan que Ayuso dedique su libro a la educación pública y acaban detenidos",
+          "link": "https://www.eldiario.es/madrid/profesores-madrilenos-ayuso-dedique-libro-educacion-publica-acaba-detenido_1_13733320.html",
+          "position": 15,
+          "focus": "Enmarca la acción como una petición simbólica por la educación pública, minimizando el conflicto y resaltando la detención como desproporcionada"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Dos profesores detenidos tras irrumpir en una firma de libros de Ayuso",
+          "link": "https://www.lavanguardia.com/politica/20261213/11707402/docentes-irrumpen-firma-libros-ayuso-corte-ingles-goya-madrid.html",
+          "position": 65,
+          "focus": "Usa 'irrumpir', que sugiere invasión o alteración del acto, sin mencionar el contexto reivindicativo"
+        }
+      ],
+      "rango": 50,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "Dirigentes y medios debaten la situación interna del PSOE tras los movimientos sobre la sucesión de Sánchez",
+      "section": "Politica",
+      "facts": [
+        "Sánchez permanece en Moncloa sin pronunciarse públicamente sobre su relevo, según El Mundo",
+        "Fuentes del PSOE citadas por El Mundo expresan preocupación y dudas sobre los posibles sucesores",
+        "Francina Armengol declaró que 'el proyecto político del PSOE está intacto'",
+        "El Español describe un enfrentamiento entre Óscar López y Armengol dentro del PSOE",
+        "El Español utiliza la expresión 'Sánchez se hace el muerto' para describir su actitud"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "crisis interna grave en el PSOE",
+        "polo_b": "normalidad y proyecto político intacto",
+        "resumen": "Los medios discrepan en si el PSOE atraviesa una crisis de liderazgo y división interna o si, como sostiene una dirigente citada, el proyecto sigue sólido"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
+          "link": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
+          "position": 20,
+          "focus": "Destaca el silencio de Sánchez, la falta de candidatos convincentes y la inquietud interna; omite voces que minimicen el conflicto"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Francina Armengol: “El proyecto político del PSOE está intacto”",
+          "link": "https://www.eldiario.es/politica/francina-armengol-proyecto-politico-psoe-intacto_1_13728576.html",
+          "position": 85,
+          "focus": "Recoge la declaración oficialista de Armengol que niega problemas internos; omite las tensiones o críticas que mencionan otros medios"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "\"Sánchez se hace el muerto\": el PSOE entre el choque de Óscar López y Armengol y el delirio de 'la tercera venida del Perro'",
+          "link": "https://www.elespanol.com/espana/politica/20261213/sanchez-hace-muerto-psoe-choque-oscar-lopez-armengol-delirio-tercera-venida-perro/1003744492393_0.html",
+          "position": 10,
+          "focus": "Enfatiza el conflicto abierto entre dirigentes (López vs Armengol) y ridiculiza la pasividad de Sánchez con tono irónico; omite cualquier versión de normalidad"
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Pais",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Fallece el actor Lee Majors; por otro lado, hallan muerto a José Hernández, líder de Los Calis",
+      "section": "Sociedad",
+      "facts": [
+        "Lee Majors ha muerto a los 87 años (El Mundo)",
+        "Lee Majors fue el actor protagonista de 'El hombre de los seis millones de dólares' (El Mundo, ABC)",
+        "José Hernández, líder de Los Calis, fue hallado muerto dentro de su coche en Valdemingómez (20minutos)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Muere a los 87 años Lee Majors, actor de 'El hombre de los seis millones de dólares'",
+          "link": "https://www.elmundo.es/cultura/2026/12/13/6b1ebd95e4d4d8b5298b457a.html",
+          "position": 50,
+          "focus": "Destaca la edad del actor (87 años) y la serie que lo hizo famoso; no añade más detalles sobre causas o contexto."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Muere Lee Majors, el hombre de los seis millones de dólares",
+          "link": "https://www.abc.es/play/television/noticias/muere-lee-majors-hombre-seis-millones-dolares-20261213162918-nt.html",
+          "position": 50,
+          "focus": "Se centra únicamente en identificar al actor por su papel icónico, sin mencionar edad ni otros datos."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Hallan muerto a José Hernández, líder de Los Calis, dentro de su coche en Valdemingómez",
+          "link": "https://www.20minutos.es/gente/hallan-muerto-jose-hernandez-lider-los-calis-dentro-su-coche-valdemingomez_7072884_0.html",
+          "position": 50,
+          "focus": "Informa sobre un suceso distinto: identifica a la víctima, su rol como líder de Los Calis y las circunstancias del hallazgo (coche, Valdemingómez), sin relación con la noticia de Lee Majors."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
