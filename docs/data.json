@@ -1,66 +1,68 @@
 {
-  "fecha": "2026-12-16T00:41:20.149354+00:00",
+  "fecha": "2026-12-16T15:36:35.911236+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el caso Kitchen",
+      "neutral_headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
       "section": "Politica",
       "facts": [
-        "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior Jorge Fernández Díaz por el caso/operación Kitchen",
-        "El ex secretario de Estado Francisco Martínez, descrito como 'número 2' de Interior, también es condenado a 12 años de cárcel en la misma causa",
-        "La operación Kitchen está relacionada con el espionaje contra Luis Bárcenas"
+        "La Fiscalía Europea solicita a la Eurocámara levantar la inmunidad parlamentaria de Jorge Buxadé",
+        "Buxadé es eurodiputado de Vox",
+        "El objetivo de la petición es poder investigarlo",
+        "20minutos vincula la investigación a presuntos contratos irregulares",
+        "Vox calificó la petición como 'el último coletazo de persecución del Gobierno de Sánchez', según El Mundo"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
-          "link": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+          "headline": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé",
+          "link": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
           "position": 50,
-          "focus": "Centra el titular únicamente en Fernández Díaz, omitiendo al coacusado Francisco Martínez"
+          "focus": "Informa el hecho central sin añadir reacciones ni detalles adicionales"
         },
         {
           "outlet": "El Mundo",
-          "headline": "La Audiencia Nacional condena a 12 años de cárcel al ex ministro del Interior Jorge Fernández Díaz y al ex secretario de Estado Francisco Martínez por la 'operación Kitchen'",
-          "link": "https://www.elmundo.es/espana/2026/12/15/6b214383fc6c834c298b45c5.html",
+          "headline": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
+          "link": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
           "position": 50,
-          "focus": "Incluye a ambos condenados, nombrando explícitamente a Francisco Martínez"
+          "focus": "Añade la reacción de Vox calificando la acción como persecución política"
         },
         {
           "outlet": "ABC",
-          "headline": "La Audiencia Nacional condena a 12 años de cárcel a Fernández Díaz por el caso Kitchen",
-          "link": "https://www.abc.es/espana/audiencia-nacional-condena-anos-carcel-exministro-fernandez-20261215144340-nt.html",
+          "headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
+          "link": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html",
           "position": 50,
-          "focus": "Centra el titular únicamente en Fernández Díaz, formato más escueto"
+          "focus": "Reporta el hecho de forma directa y escueta"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen",
-          "link": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
+          "headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
+          "link": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
           "position": 50,
-          "focus": "Destaca la afiliación política (PP) del exministro, se centra solo en él"
+          "focus": "Identifica a Buxadé como líder de Vox, añadiendo contexto de su cargo"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Condenado el exministro Fernández Díaz a 12 años de prisión por la operación Kitchen",
-          "link": "https://www.lavanguardia.com/politica/20261215/11709179/condenado-exministro-fernandez-diaz-12-anos-prision-operacion-kitchen.html",
+          "headline": "La Fiscalía Europea pide levantar la inmunidad de Buxadé",
+          "link": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
           "position": 50,
-          "focus": "Centra el titular únicamente en Fernández Díaz, usa 'condenado' en voz pasiva"
+          "focus": "Versión mínima del hecho, sin detalles adicionales"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Condenados a 12 años de prisión el exministro Fernández Díaz y su 'número 2' por el espionaje contra Luis Bárcenas",
-          "link": "https://www.elespanol.com/espana/tribunales/20261215/condenados-anos-prision-exministro-fernandez-diaz-numero-espionaje-barcenas/1003744495558_0.html",
+          "headline": "La Fiscalía Antifraude Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
+          "link": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html",
           "position": 50,
-          "focus": "Menciona al 'número 2' sin nombrarlo y añade contexto sobre la víctima del espionaje, Luis Bárcenas"
+          "focus": "Precisa el nombre completo del organismo: Fiscalía Antifraude Europea"
         },
         {
           "outlet": "20minutos",
-          "headline": "La Audiencia condena a 12 años de cárcel al exministro Jorge Fernández Díaz y a su ex número dos en Interior por la Kitchen",
-          "link": "https://www.20minutos.es/nacional/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-su-ex-numero-dos-por-caso-kitchen_7073768_0.html",
+          "headline": "La Fiscalía pide levantar la inmunidad de Buxadé para investigar sus presuntos contratos irregulares",
+          "link": "https://www.20minutos.es/internacional/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-para-ser-investigado_7074079_0.html",
           "position": 50,
-          "focus": "Incluye al exnúmero dos de Interior sin nombrarlo explícitamente"
+          "focus": "Aporta el motivo concreto de la investigación: presuntos contratos irregulares"
         }
       ],
       "rango": 0,
@@ -68,52 +70,117 @@
       "silenciosos": []
     },
     {
-      "neutral_headline": "La sentencia del caso Kitchen señala el origen y desarrollo de la trama de espionaje del PP contra Bárcenas",
+      "neutral_headline": "Rajoy declara que respeta la sentencia del caso Kitchen y recuerda que las responsabilidades políticas ya se sustanciaron",
       "section": "Politica",
       "facts": [
-        "Existe una sentencia judicial sobre el caso Kitchen",
-        "La sentencia menciona los papeles de Bárcenas y una exclusiva de El País como origen de la trama",
-        "El exministro Fernández Díaz fue condenado en relación con la operación Kitchen",
-        "eldiario.es ha producido un documental sobre la operación Kitchen",
-        "El Español afirma haber destapado el uso de una 'policía patriótica' contra el caso Gürtel"
+        "Rajoy afirmó respetar la sentencia de la operación Kitchen",
+        "Rajoy dijo que respeta las decisiones de los tribunales le parezcan bien o mal",
+        "Rajoy señaló que las responsabilidades políticas se sustanciaron hace unos años",
+        "20minutos recoge que Rajoy indicó que el proceso judicial no ha terminado"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "autobombo (el medio como protagonista)",
-        "polo_b": "foco neutral en los hechos judiciales/políticos",
-        "resumen": "Dos medios se atribuyen el mérito de haber destapado la trama, mientras otros centran el relato en la sentencia o en la trama política sin reivindicar autoría propia."
+        "polo_a": "enfasis en el respeto a la sentencia",
+        "polo_b": "enfasis en que las responsabilidades politicas ya quedaron cerradas",
+        "resumen": "Unos medios destacan la frase de acatamiento judicial de Rajoy, otros priorizan su mensaje de que el asunto politico ya esta zanjado"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Los papeles de Bárcenas: la exclusiva de EL PAÍS que desató la trama del caso Kitchen, según la sentencia",
-          "link": "https://elpais.com/espana/2026-12-15/los-papeles-de-barcenas-la-exclusiva-de-el-pais-que-desato-la-trama-del-caso-kitchen-segun-la-sentencia.html",
+          "headline": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+          "link": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
           "position": 10,
-          "focus": "El País se presenta como origen de la trama Kitchen gracias a su exclusiva sobre Bárcenas, citando la sentencia como aval"
+          "focus": "Centra el titular en la frase de respeto a los tribunales, sin mencionar el cierre de responsabilidades politicas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+          "link": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
+          "position": 65,
+          "focus": "Combina el respeto a la sentencia con la idea de que las responsabilidades politicas ya se resolvieron hace anos"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "'Juicio final a la guerra sucia del PP': un documental de elDiario.es sobre la Operación Kitchen",
-          "link": "https://www.eldiario.es/politica/juicio-final-guerra-sucia-pp-especial-eldiario-operacion-kitchen_1_13104422.html",
-          "position": 65,
-          "focus": "eldiario.es enmarca el caso como 'guerra sucia del PP', centrando el relato en la corrupción política más que en su propio papel"
+          "headline": "Rajoy afirma que \"respeta\" la sentencia contra la operación Kitchen le parezca \"bien o mal\"",
+          "link": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html",
+          "position": 10,
+          "focus": "Reproduce la misma frase de respeto judicial, sin mencion a responsabilidades politicas"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Documento | La condena al exministro Fernández Díaz por la operación Kitchen",
-          "link": "https://www.lavanguardia.com/politica/20261215/11709211/documento-condena-exministro-fernandez-diaz-operacion-kitchen.html",
-          "position": 85,
-          "focus": "La Vanguardia se limita a difundir el documento de la condena, sin atribuirse mérito periodístico ni enmarcar políticamente"
+          "headline": "Rajoy, sobre la sentencia de Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+          "link": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html",
+          "position": 10,
+          "focus": "Igual que El Pais, destaca solo la frase de acatamiento judicial"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Así operó la 'Policía patriótica', la cloaca para torpedear el 'caso Gürtel' en el Gobierno de Rajoy que destapó El Español",
-          "link": "https://www.elespanol.com/espana/20261215/opero-policia-patriotica-cloaca-destapo-espanol-gobierno-rajoy-torpedear-caso-gurtel/1003744495631_0.html",
-          "position": 10,
-          "focus": "El Español se atribuye el destape de la 'policía patriótica' usada contra el caso Gürtel, situándose como protagonista informativo"
+          "headline": "Rajoy, sobre la sentencia de 'Kitchen': \"Las responsabilidades políticas ya se han sustanciado hace unos cuantos años\"",
+          "link": "https://www.elespanol.com/espana/politica/20261216/rajoy-sentencia-kitchen-responsabilidades-politicas-sustanciado-hace-anos/1003744496821_0.html",
+          "position": 85,
+          "focus": "Omite la frase de respeto y centra el titular en que las responsabilidades politicas ya estan cerradas"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Rajoy respeta el fallo de la Kitchen más allá de que lo vea \"bien o mal\" y dice que el proceso no ha terminado",
+          "link": "https://www.20minutos.es/nacional/rajoy-respeta-sentencia-caso-kitchen-mas-alla-que-le-parezca-bien-mal-dice-que-procedimiento-no-ha-terminado_7074194_0.html",
+          "position": 20,
+          "focus": "Destaca el respeto al fallo pero añade que el proceso judicial continua, matizando la idea de cierre"
         }
       ],
       "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "La Audiencia Nacional dicta sentencia en el caso Kitchen contra el exministro Fernández Díaz",
+      "section": "Politica",
+      "facts": [
+        "La Audiencia Nacional ha dictado sentencia en el caso Kitchen",
+        "El Espanol afirma que la condena es de 12 años para el exministro del Interior",
+        "El caso Kitchen se relaciona con la obtención de información para proteger a figuras del PP en el caso Gürtel",
+        "Rajoy y Cospedal no estaban en el banquillo pero son mencionados en relación con la sentencia",
+        "Fernández Díaz es señalado como posible condenado a prisión según La Vanguardia"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "responsabilidad individual (Fernández Díaz)",
+        "polo_b": "trama política más amplia (Rajoy/Cospedal)",
+        "resumen": "Los medios difieren en si centran la noticia en la condena personal del exministro o en la implicación de otras figuras políticas no juzgadas"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+          "link": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
+          "position": 50,
+          "focus": "Ofrece un análisis técnico y detallado de la sentencia sin personalizar en un protagonista concreto"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Rajoy y Cospedal, presentes en la sentencia 'Kitchen' a pesar de su ausencia en el banquillo",
+          "link": "https://www.eldiario.es/politica/rajoy-cospedal-presentes-sentencia-kitchen-pesar-ausencia-banquillo_1_13738445.html",
+          "position": 80,
+          "focus": "Destaca la presencia simbólica de Rajoy y Cospedal en el relato judicial pese a no estar imputados, sugiriendo una trama más amplia"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "¿Acabará Fernández Díaz en la cárcel?",
+          "link": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html",
+          "position": 20,
+          "focus": "Centra el foco exclusivamente en el destino personal de Fernández Díaz, con tono interrogativo sobre su futuro en prisión"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Audiencia condena a 12 años al ministro del Interior de Rajoy por robar información para protegerle del 'caso Gürtel'",
+          "link": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
+          "position": 25,
+          "focus": "Resalta la condena concreta (12 años) al exministro como responsable directo, vinculándolo al caso Gürtel"
+        }
+      ],
+      "rango": 60,
       "discrepancia": "alta",
       "silenciosos": [
         "20minutos",
@@ -122,452 +189,303 @@
       ]
     },
     {
-      "neutral_headline": "Un ciberataque a Redsys afecta a tarjetas bancarias y los bancos responden con bloqueos y medidas de seguridad",
-      "section": "Economia",
+      "neutral_headline": "Barcelona despide a Pasqual Maragall con la participación de ciudadanos y líderes políticos",
+      "section": "Politica",
       "facts": [
-        "Se produjo un ciberataque a Redsys que afectó a datos de tarjetas bancarias",
-        "El Pais: los bancos bloquearon miles de tarjetas tras el ciberataque ocurrido en torno al Black Friday para evitar un aumento del fraude",
-        "El Mundo: los bancos españoles no avisaron a los clientes afectados por el robo de datos",
-        "ABC: existen tarjetas filtradas en el ataque a Redsys y la normativa de la UE permite exigir al banco la devolución del dinero",
-        "eldiario.es: el ciberataque no se comunicó antes de hacerse público",
-        "La Vanguardia: la banca bloquea operaciones calificadas como sospechosas a raíz del ciberataque",
-        "20minutos: Redsys pidió disculpas, cifra en 500.000 las tarjetas afectadas y asegura que pueden seguir usándose"
+        "Pasqual Maragall ha fallecido y se celebra un acto de despedida",
+        "Ciudadanos de Barcelona asistieron al homenaje",
+        "Pedro Sánchez participó en el acto de despedida",
+        "Maragall fue alcalde de Barcelona y president de la Generalitat",
+        "La pieza indexada 0 trata un hecho distinto: un secuestro en la autopista AP-7"
       ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "cuestionamiento/responsabilidad de bancos y Redsys",
-        "polo_b": "servicio informativo/tranquilizador al usuario",
-        "resumen": "Unos medios enfocan el fallo de comunicación y la responsabilidad de bancos y Redsys, mientras otros priorizan informar al usuario sobre cómo protegerse o minimizar la alarma"
-      },
+      "tipo_divergencia": "ninguna",
+      "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
-          "link": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
-          "position": 55,
-          "focus": "Destaca la reacción preventiva de los bancos bloqueando tarjetas; omite la crítica sobre la falta de aviso previo"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Ciberataque a Redsys: ¿Por qué los bancos españoles no avisaron a los clientes afectados por el robo de datos?",
-          "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/15/6b2118dfe85ece78578b4579.html",
-          "position": 15,
-          "focus": "Centra el titular en la falta de notificación a los clientes, planteando responsabilidad bancaria; omite detalles sobre soluciones prácticas"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "¿Tu tarjeta está entre las filtradas en Redsys? Cómo bloquearla y obligar al banco a devolverte el dinero según la UE",
-          "link": "https://www.abc.es/economia/cuentas-corrientes/tarjeta-filtradas-redsys-bloquearla-obligar-banco-devolverte-20261216010714-nt.html",
-          "position": 75,
-          "focus": "Prioriza la utilidad práctica para el usuario (cómo bloquear la tarjeta y reclamar devolución); minimiza el reproche a los bancos"
+          "headline": "Los secuestradores de la AP-7, unos especialistas en ‘vuelcos’ con chalecos antibalas, pistolas y equipos de transmisión",
+          "link": "https://elpais.com/espana/catalunya/2026-12-16/los-secuestradores-de-la-ap-7-unos-especialistas-en-vuelcos-con-chalecos-antibalas-pistolas-y-equipos-de-transmision.html",
+          "position": 50,
+          "focus": "Describe un suceso de seguridad (secuestro en la AP-7) no relacionado con el homenaje a Maragall; no es comparable al resto de piezas"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
-          "link": "https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html",
-          "position": 30,
-          "focus": "Combina la crítica por la demora en informar con información práctica, pero pone el acento en el porqué del retraso"
+          "headline": "Los barceloneses se despiden de Pasqual Maragall: \"Hoy nadie le llega a la suela de los zapatos\"",
+          "link": "https://www.eldiario.es/catalunya/barceloneses-despiden-pasqual-maragall-hoy-nadie-le-llega-suela-zapatos_1_13740158.html",
+          "position": 50,
+          "focus": "Centra la narración en el testimonio ciudadano anónimo que ensalza el legado de Maragall"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "La banca bloquea operaciones “sospechosas” con tarjetas ante el ciberataque a Redsys",
-          "link": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html",
-          "position": 55,
-          "focus": "Informa sobre la medida de bloqueo de operaciones sospechosas, en tono neutro sobre responsabilidades"
+          "headline": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
+          "link": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html",
+          "position": 50,
+          "focus": "Resalta la participación ciudadana general y resume su doble legado como alcalde y presidente"
         },
         {
           "outlet": "20minutos",
-          "headline": "Redsys pide disculpas por el ciberataque que afectó a 500.000 tarjetas y dice que se pueden seguir usando",
-          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/redsys-pide-disculpas-por-ciberataque-que-afecto-500-000-tarjetas-asegura-que-se-pueden-seguir-utilizando-con-normalidad_7073977_0.html",
-          "position": 85,
-          "focus": "Resalta la disculpa de Redsys y el mensaje tranquilizador de que las tarjetas siguen siendo utilizables, minimizando la gravedad"
-        }
-      ],
-      "rango": 70,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "El Espanol"
-      ]
-    },
-    {
-      "neutral_headline": "La película 'La bola negra' es preseleccionada en cinco categorías de los premios Oscar",
-      "section": "Cultura",
-      "facts": [
-        "'La bola negra' fue preseleccionada en cinco categorías de los Oscar",
-        "La preselección corresponde a la 'shortlist' o primer corte del proceso de nominaciones",
-        "Según El Mundo, la película iguala el récord de 'Sirat' en número de categorías",
-        "Según El Español, 'La bola negra' comparte el liderazgo de precandidaturas con 'La Odisea' de Christopher Nolan, también con cinco categorías"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "‘La bola negra’ allana su camino hacia los Oscar al ser preseleccionada en cinco categorías",
-          "link": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html",
+          "headline": "Sánchez se despide de Pasqual Maragall y destaca su \"visión de la España plural y diversa\"",
+          "link": "https://www.20minutos.es/cataluna/capilla-ardiente-pasqual-maragall-directo-los-catalanes-hacen-cola-las-puertas-generalitat-para-despedir-expresidente_7074028_6.html",
           "position": 50,
-          "focus": "Destaca que la preselección allana el camino hacia los Oscar; no menciona comparaciones con otras películas"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Los Javis, al asalto de los Oscar: La bola negra es preseleccionada en cinco categorías e iguala el récord de Sirat",
-          "link": "https://www.elmundo.es/cultura/cine/2026/12/15/6b216c1d21efa0ee138b4574.html",
-          "position": 50,
-          "focus": "Añade el dato de que iguala el récord de 'Sirat', aportando contexto comparativo adicional"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Día redondo para 'La bola negra': la 'shortlist' de los Oscar le da opciones en al menos cinco categorías",
-          "link": "https://www.abc.es/play/cine/noticias/dia-redondo-bola-negra-shortlist-oscar-opciones-20261215200659-nt.html",
-          "position": 50,
-          "focus": "Usa expresión 'al menos cinco categorías', sugiriendo posible ampliación; no compara con otras cintas"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "'La bola negra' pasa el primer corte de los Oscar en cinco categorías",
-          "link": "https://www.lavanguardia.com/cultura/20261215/11709424/bola-negra-pasa-primer-corte-oscar-cinco-categorias.html",
-          "position": 50,
-          "focus": "Informa de forma directa sobre el paso del primer corte en cinco categorías, sin añadidos"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "'La bola negra' entra pisando fuerte en los Oscar: domina junto a 'La Odisea' de Nolan con cinco precandidaturas",
-          "link": "https://www.elespanol.com/el-cultural/cine/20261215/bola-negra-entra-pisando-fuerte-oscar-domina-junto-odisea-nolan-precandidaturas/1003744496061_0.html",
-          "position": 50,
-          "focus": "Resalta que comparte el liderazgo con 'La Odisea' de Nolan, aportando dato comparativo distinto al de El Mundo"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "'La bola negra' pasa el primer corte en cinco categorías de los Oscar",
-          "link": "https://www.20minutos.es/cinemania/noticias/bola-negra-pasa-primer-corte-oscar-pelicula-internacional_7073617_0.html",
-          "position": 50,
-          "focus": "Reporta el hecho de forma escueta, igual que La Vanguardia, sin comparaciones adicionales"
+          "focus": "Pone el foco en la intervención de Sánchez y su valoración política de la visión de España de Maragall"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Cataluña despide a Pasqual Maragall con honores institucionales",
-      "section": "Politica",
-      "facts": [
-        "Pasqual Maragall ha fallecido",
-        "La Generalitat y el Parlament organizan un acto de despedida con honores",
-        "Se instala una capilla ardiente con los restos de Maragall en el Palau de la Generalitat"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Cataluña despide con los máximos honores a Pasqual Maragall",
-          "link": "https://elpais.com/espana/catalunya/2026-12-15/el-traslado-del-feretro-de-pasquall-maragall-del-parlament-a-la-generalitat.html",
-          "position": 50,
-          "focus": "Destaca el reconocimiento institucional con 'maximos honores', sin detallar el procedimiento"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "La Generalitat y el Parlament despiden con honores y carga simbólica a Pasqual Maragall",
-          "link": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html",
-          "position": 50,
-          "focus": "Menciona honores y 'carga simbolica', senalando a las instituciones organizadoras sin describir el acto fisico"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "La capilla ardiente con los restos de Maragall queda instalada en el Palau de la Generalitat",
-          "link": "https://www.lavanguardia.com/politica/20261215/11709292/recepcion-feretro-maragall-parlament-abre-actos-despedida.html",
-          "position": 50,
-          "focus": "Se centra en el detalle logistico-protocolario de la capilla ardiente en el Palau, sin valorar el significado"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
         "ABC",
         "El Espanol",
-        "eldiario.es"
+        "El Mundo"
       ]
     },
     {
-      "neutral_headline": "Delcy Rodríguez advierte a Feijóo sobre las inversiones españolas en Venezuela y el líder del PP responde",
-      "section": "Politica",
-      "facts": [
-        "Delcy Rodríguez dijo a Feijóo: 'No ponga en riesgo las inversiones (de empresas) españolas en Venezuela'",
-        "El Mundo sitúa la declaración en vísperas de un gran contrato con Repsol y añade la cita de Delcy Rodríguez: 'No estoy para extorsiones'",
-        "Feijóo respondió: 'Mantengo mi compromiso con una Venezuela libre'",
-        "Feijóo insistió en el papel del PP en los indultos en Venezuela y declaró: 'Hemos ayudado mucho'"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "Advertencia diplomática",
-        "polo_b": "Amenaza explícita",
-        "resumen": "Los medios difieren en si presentan las palabras de Delcy Rodríguez como una advertencia neutra o como una amenaza directa hacia Feijóo."
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
-          "link": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
-          "position": 15,
-          "focus": "Usa 'advierte', encuadre neutro centrado en el mensaje de Delcy sin calificar su intención"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Delcy Rodríguez advierte a Feijóo en vísperas de un gran contrato con Repsol: \"No estoy para extorsiones. No pongan en riesgo las inversiones españolas\"",
-          "link": "https://www.elmundo.es/espana/2026/12/15/6b218a70e85ececc2d8b458c.html",
-          "position": 25,
-          "focus": "Usa 'advierte' pero añade contexto del contrato con Repsol y cita 'no estoy para extorsiones', sugiriendo tensión económica sin acusar directamente"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Delcy Rodríguez amenaza a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
-          "link": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html",
-          "position": 85,
-          "focus": "Usa 'amenaza', encuadre que atribuye intención coercitiva a Delcy Rodríguez"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Delcy Rodríguez advierte a Feijóo: \"No ponga en riesgo las inversiones de empresas españolas en Venezuela\"",
-          "link": "https://www.eldiario.es/internacional/delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela_1_13739271.html",
-          "position": 15,
-          "focus": "Usa 'advierte', reproduce la cita literal sin interpretación adicional"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Feijóo replica a Delcy Rodríguez: “Mantengo mi compromiso con una Venezuela libre”",
-          "link": "https://www.lavanguardia.com/politica/20261215/11709468/feijoo-replica-delcy-rodriguez-mantengo-mi-compromiso-venezuela-libre.html",
-          "position": 50,
-          "focus": "Centra el foco en la respuesta de Feijóo, no en la frase original de Delcy, sin calificarla como amenaza o advertencia"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Delcy Rodríguez amenaza a Feijóo: \"No ponga en riesgo las inversiones de empresas españolas en Venezuela\"",
-          "link": "https://www.elespanol.com/espana/politica/20261215/delcy-amenaza-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela/1003744496269_0.html",
-          "position": 85,
-          "focus": "Usa 'amenaza', mismo encuadre que ABC, atribuye intimidación a Delcy"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Feijóo insiste en el papel del PP en los indultos en Venezuela tras la amenaza de Delcy Rodríguez: \"Hemos ayudado mucho\"",
-          "link": "https://www.20minutos.es/nacional/feijoo-reivindica-papel-pp-las-sanciones-venezuela-reclama-elecciones-libres-no-vamos-parar-hasta-conseguirlo_7073960_0.html",
-          "position": 70,
-          "focus": "Menciona la 'amenaza' de Delcy mientras destaca la respuesta de Feijóo sobre el papel del PP en los indultos, desplazando el protagonismo"
-        }
-      ],
-      "rango": 70,
-      "discrepancia": "alta",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "El Barça vence al Zaragoza y avanza en la Copa del Rey",
-      "section": "Deportes",
-      "facts": [
-        "El Barça venció al Zaragoza en un partido de Copa del Rey",
-        "Gabriel Jesús anotó un doblete de cabeza (El Mundo, El Espanol)",
-        "Cancelo fue expulsado durante el partido (20minutos)",
-        "El Mundo y El Espanol afirman que el Barça avanza a octavos de Copa",
-        "20minutos afirma que el Barça supera los dieciseisavos de Copa del Rey",
-        "ABC describe condiciones de niebla durante el encuentro",
-        "La Vanguardia describe una actitud hostil por parte del Zaragoza"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "Protagonismo individual (Gabriel Jesús/Cancelo)",
-        "polo_b": "Épica o dificultad del rival/partido",
-        "resumen": "Los medios se dividen entre resaltar el mérito de jugadores concretos del Barça o enfatizar la resistencia, hostilidad o dificultades del encuentro frente al Zaragoza"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "La cabeza del Barça puede con el corazón del Zaragoza",
-          "link": "https://elpais.com/deportes/futbol/2026-12-15/la-cabeza-del-barca-tumba-al-zaragoza.html",
-          "position": 50,
-          "focus": "Enmarca el partido como un duelo simbólico entre la 'cabeza' (táctica/gol) del Barça y el 'corazón' (entrega) del Zaragoza, sin inclinarse claramente hacia ningún protagonista individual"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Gabriel Jesus fulmina los sueños del Zaragoza con un doblete de cabeza y mete al Barça en octavos",
-          "link": "https://www.elmundo.es/deportes/futbol/2026/12/15/6b21b99b21efa0c60b8b4594.html",
-          "position": 15,
-          "focus": "Centra todo el relato en Gabriel Jesús como héroe individual del partido, destacando su doblete y minimizando el papel colectivo o la resistencia del Zaragoza"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "El Barça desgarra la espesa niebla",
-          "link": "https://www.abc.es/deportes/futbol/barca-desgarra-espesa-niebla-20261215230057-nt.html",
-          "position": 65,
-          "focus": "Usa una metáfora sobre la niebla para destacar las condiciones adversas del partido, poniendo el foco en la dificultad general más que en jugadores concretos"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "El Barça responde a la hostilidad de Zaragoza con goles",
-          "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261215/11709473/resumen-zaragoza-barcelona-cancelo-gabriel-jesus.html",
-          "position": 70,
-          "focus": "Resalta la hostilidad del Zaragoza como marco narrativo, presentando los goles del Barça como una respuesta a esa presión, sin personalizar en un jugador"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "El Barça supera sin apuros al Zaragoza de la mano de Cancelo y Gabriel Jesús para sellar el pase a los octavos de Copa",
-          "link": "https://www.elespanol.com/deportes/futbol/20261215/barca-supera-sin-apuros-zaragoza-mano-cancelo-gabriel-jesus-sellar-pase-octavos-copa/1003744496304_0.html",
-          "position": 30,
-          "focus": "Menciona a Cancelo y Gabriel Jesús como artífices del triunfo pero subraya que el Barça ganó 'sin apuros', restando dramatismo al partido"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "El Barça supera los dieciseisavos de Copa del Rey ante el Zaragoza a pesar de la expulsión de Cancelo",
-          "link": "https://www.20minutos.es/deportes/futbol/real-zaragoza-fc-barcelona-copa-rey-directo-goles-resultado-ultima-hora-los-dieciseisavos-final_7073594_6.html",
-          "position": 55,
-          "focus": "Pone el acento en la expulsión de Cancelo como dificultad añadida, mostrando que el Barça superó esa adversidad para avanzar de ronda"
-        }
-      ],
-      "rango": 55,
-      "discrepancia": "media",
-      "silenciosos": [
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "El Tribunal Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras recurso del Gobierno",
-      "section": "Politica",
-      "facts": [
-        "El Tribunal Constitucional suspende la ley del 'concebido no nacido' de Ayuso",
-        "La suspensión se produce tras un recurso presentado por el Gobierno",
-        "El Español menciona además que el TC also afecta a ayudas al cine de Mañueco"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "Decisión institucional del TC",
-        "polo_b": "Acción política personalizada de Sánchez",
-        "resumen": "El Pais y eldiario.es presentan la suspension como un acto institucional del TC motivado por un recurso del Gobierno, mientras El Espanol atribuye la accion directamente a Sanchez, enmarcandola como una ofensiva politica contra gobiernos autonomicos rivales"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
-          "link": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
-          "position": 15,
-          "focus": "Destaca al TC como actor institucional y al Gobierno como quien recurre; omite cualquier personalizacion politica"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras un recurso del Gobierno",
-          "link": "https://www.eldiario.es/madrid/constitucional-suspende-ley-concebido-no-nacido-ayuso-recurso-gobierno_1_13737475.html",
-          "position": 15,
-          "focus": "Igual que El Pais, enfatiza el proceso institucional (TC suspende tras recurso); no atribuye la accion a una figura politica concreta"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Sánchez bloquea a través del Tribunal Constitucional la ley del 'no nacido' de Ayuso y las ayudas al cine de Mañueco",
-          "link": "https://www.elespanol.com/espana/tribunales/20261215/sanchez-bloquea-traves-tribunal-constitucional-ley-no-nacido-ayuso-ayudas-cine-manueco/1003744495322_0.html",
-          "position": 85,
-          "focus": "Personaliza la accion en Sanchez como sujeto activo que 'bloquea', y amplia el marco a un patron de confrontacion con comunidades autonomas (incluyendo el caso de Mañueco), sugiriendo una estrategia politica mas amplia"
-        }
-      ],
-      "rango": 70,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Mundo",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "El Gobierno califica de \"abominable\" y \"limpieza étnica\" la remigración defendida por Vox, mientras el PP niega apoyar deportaciones masivas",
-      "section": "Politica",
-      "facts": [
-        "El Gobierno calificó la remigración de \"abominable\"",
-        "El Gobierno citó la definición de Merz de la remigración como \"limpieza étnica\"",
-        "El PP descarta deportaciones masivas (El País)",
-        "Vox propone la remigración (eldiario.es, El Español)",
-        "El Español afirma que el Gobierno dice que el PP acepta la remigración"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "foco en responsabilidad de PP/Vox por la remigración",
-        "polo_b": "foco en el uso político del Gobierno/Moncloa para atacar a la oposición",
-        "resumen": "Los medios difieren en si el protagonismo crítico recae sobre PP/Vox por defender la remigración o sobre el Gobierno por instrumentalizar la acusación desde la Moncloa"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
-          "position": 45,
-          "focus": "Equilibra ambas partes: recoge que el PP descarta deportaciones masivas y que el Gobierno carga con dureza citando a Merz, sin inclinarse claramente"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "El Gobierno tacha de “abominable” la remigración de PP y Vox y secunda la definición de “limpieza étnica” de Merz",
-          "link": "https://www.eldiario.es/politica/gobierno-tacha-abominable-remigracion-pp-vox-secunda-definicion-limpieza-etnica-mertz_1_13737719.html",
-          "position": 20,
-          "focus": "Adopta la narrativa del Gobierno sin matizar la postura del PP, presentando la crítica a PP y Vox como validada por la comparación con Merz"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "El Gobierno utiliza la Moncloa para tachar de \"abominable\" la \"remigración\" que propone Vox y que dice que acepta Feijóo",
-          "link": "https://www.elespanol.com/espana/politica/20261215/gobierno-utiliza-moncloa-tachar-abominable-remigracion-propone-vox-dice-acepta-feijoo/1003744495148_0.html",
-          "position": 75,
-          "focus": "Pone el acento en que el Gobierno usa la Moncloa como herramienta política, sugiriendo instrumentalización institucional más que un debate sobre la propuesta en sí"
-        }
-      ],
-      "rango": 55,
-      "discrepancia": "media",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Mundo",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "El G20 se celebra con Trump como anfitrión en medio de divisiones sobre Ucrania, Cuba y el futuro de Europa",
+      "neutral_headline": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez a la espera del nuevo Gobierno español",
       "section": "Internacional",
       "facts": [
-        "El G20 se celebró con Donald Trump como anfitrión",
-        "Lula se mostró en una postura de rebeldía frente a Trump, según El País",
-        "La declaración final del G20 fue calificada de 'blanda' y evitó los grandes debates, según ABC",
-        "Lula y Sheinbaum denunciaron ante Trump el bloqueo energético a Cuba, según eldiario.es",
-        "El Mundo afirma que Europa está al borde de la guerra"
+        "Bruselas/la UE prorroga las sanciones hasta el 31 de enero",
+        "Las sanciones afectan a Delcy Rodríguez (según El Mundo, ABC, eldiario.es, El Español y 20minutos; El País lo generaliza a Venezuela)",
+        "La prórroga se vincula a dar margen al nuevo Gobierno de España, encabezado por Feijóo según varios medios"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Bruselas prorroga las sanciones a Venezuela hasta el 31 de enero para dar tiempo a Feijóo",
+          "link": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html",
+          "position": 50,
+          "focus": "Generaliza el objeto de las sanciones a Venezuela y destaca el plazo dado a Feijóo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
+          "link": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
+          "position": 50,
+          "focus": "Especifica que las sanciones son a Delcy Rodríguez y que el Gobierno de Feijóo tendrá margen para pronunciarse"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
+          "link": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html",
+          "position": 50,
+          "focus": "Detalla que el acuerdo es de la UE y vincula la prórroga a la espera del nuevo Gobierno en España"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez a la espera de que gobierne Feijóo",
+          "link": "https://www.eldiario.es/internacional/ue-prorroga-31-enero-sanciones-delcy-rodriguez-pidio-feijoo_1_13740961.html",
+          "position": 50,
+          "focus": "Indica que las sanciones son contra Delcy Rodríguez a la espera de que gobierne Feijóo"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez a la espera del nuevo Gobierno de Feijóo",
+          "link": "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html",
+          "position": 50,
+          "focus": "Menciona a Delcy Rodríguez como objeto de las sanciones y al nuevo Gobierno de Feijóo"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
+          "link": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html",
+          "position": 50,
+          "focus": "Señala a Delcy Rodríguez como sancionada y la espera del nuevo Gobierno en España"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "María Jesús Lamas, elegida directora ejecutiva de la Agencia Europea del Medicamento",
+      "section": "Sociedad",
+      "facts": [
+        "María Jesús Lamas es española",
+        "Ha sido elegida/nombrada para dirigir la Agencia Europea del Medicamento",
+        "Ocupará el cargo de directora ejecutiva de dicha agencia"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
+          "link": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html",
+          "position": 50,
+          "focus": "Anuncia la elección de Lamas para el cargo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
+          "link": "https://www.elmundo.es/salud/2026/12/16/6b22824021efa080078b45af.html",
+          "position": 50,
+          "focus": "Anuncia que Lamas dirigirá la agencia"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La española María Jesús Lamas será la nueva directora ejecutiva de la Agencia Europea del Medicamento",
+          "link": "https://www.abc.es/sociedad/espanola-maria-jesus-lamas-nueva-directora-ejecutiva-20261216133334-nt.html",
+          "position": 50,
+          "focus": "Anuncia que será la nueva directora ejecutiva"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La española María Jesús Lamas, directora ejecutiva de la Agencia Europea de Medicamentos",
+          "link": "https://www.lavanguardia.com/vida/20261216/11710112/espanola-maria-jesus-lamas-sera-nueva-directora-ejecutiva-agencia-europea-medicamentos.html",
+          "position": 50,
+          "focus": "Confirma su nombramiento como directora ejecutiva"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
+          "link": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/espanola-maria-jesus-lamas-dirigira-agencia-europea-medicamento/1003744496983_0.html",
+          "position": 50,
+          "focus": "Anuncia que Lamas dirigirá la agencia"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La Comisión Europea lleva a España ante el Tribunal de Justicia de la UE por el uso abusivo de la temporalidad en el empleo público",
+      "section": "Politica",
+      "facts": [
+        "La Comisión Europea (Bruselas) ha llevado a España ante el Tribunal de Justicia de la Unión Europea (TJUE).",
+        "El motivo es el abuso de la temporalidad en el sector/empleo público.",
+        "20minutos añade que la denuncia incluye discriminación hacia quienes tienen contrato temporal."
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "Confrontación explícita con EEUU/Trump",
-        "polo_b": "Enfoque alejado del conflicto con EEUU",
-        "resumen": "Los medios difieren en si el G20 se narra como un choque directo con Trump/EEUU (Cuba, divisiones) o como un evento institucional cuyo resultado blando evita señalar responsables, mientras otro medio desplaza el foco a un riesgo geopolítico distinto (guerra en Europa)."
+        "polo_a": "Hecho institucional neutro (España/sector público)",
+        "polo_b": "Responsabilidad política directa de Sánchez",
+        "resumen": "La mayoría de medios enmarca la noticia como una acción institucional de Bruselas contra España, mientras El Español la presenta explícitamente como un fracaso personal del Gobierno de Sánchez."
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Ucrania, y Putin, exponen las divisiones de un G-20 con Trump de anfitrión y Lula en rebeldía",
-          "link": "https://elpais.com/us/2026-12-15/la-cumbre-del-g-20-deja-en-evidencia-las-discrepancias-entre-trump-y-sus-socios-europeos.html",
-          "position": 35,
-          "focus": "Destaca las divisiones internas del G20 y el papel de Trump como anfitrión frente a la rebeldía de Lula; no profundiza en temas concretos como Cuba."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Europa está al borde de la guerra, pero nadie quiere admitirlo",
-          "link": "https://www.elmundo.es/internacional/2026/12/14/6b2013b1fc6c83f3458b45c0.html",
-          "position": 55,
-          "focus": "Desplaza el foco hacia el riesgo bélico en Europa, sin mencionar directamente a Trump ni las tensiones del G20; otro eje de preocupación."
-        },
-        {
-          "outlet": "ABC",
-          "headline": "El G20 de Trump se cierra con una declaración blanda, que esquiva los grandes debates y con guiños amables al presidente de EE.UU.",
-          "link": "https://www.abc.es/internacional/g20-publica-declaracion-apoyo-brasil-mencionar-guerras-20261215223422-nt.html",
-          "position": 25,
-          "focus": "Subraya que la declaración final fue blanda y con 'guiños amables' a Trump, sugiriendo complacencia institucional hacia EEUU."
+          "headline": "Bruselas lleva a España ante la justicia europea por el abuso de temporalidad en el sector público",
+          "link": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html",
+          "position": 50,
+          "focus": "Describe la acción de Bruselas contra España de forma institucional, sin señalar a un responsable político concreto."
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Lula y Sheinbaum denuncian en el G20 ante Trump el bloqueo energético a Cuba: \"Los recursos no pueden ser instrumentos de coacción\"",
-          "link": "https://www.eldiario.es/internacional/lula-sheinbaum-denuncian-g20-trump-bloqueo-energetico-cuba-recursos-no-instrumentos-coaccion_1_13739326.html",
-          "position": 15,
-          "focus": "Resalta la denuncia explícita de Lula y Sheinbaum contra el bloqueo a Cuba directamente ante Trump, enfatizando la confrontación Sur-Norte."
+          "headline": "Bruselas lleva a España al Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público",
+          "link": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html",
+          "position": 50,
+          "focus": "Mismo enfoque institucional, precisa el órgano judicial (TJUE) sin atribuir responsabilidad personal."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Bruselas denuncia a España por el abuso de la temporalidad en el sector público",
+          "link": "https://www.lavanguardia.com/economia/20261216/11710141/bruselas-denuncia-espana-justicia-europea-abuso-temporalidad-sector-publico.html",
+          "position": 50,
+          "focus": "Usa el verbo 'denuncia' pero mantiene el foco en el país, no en el Gobierno."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Bruselas lleva a España al TJUE por el fracaso de Sánchez en combatir la temporalidad en el sector público",
+          "link": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html",
+          "position": 90,
+          "focus": "Atribuye explícitamente el fracaso en combatir la temporalidad a Sánchez, personalizando la responsabilidad política."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La UE denuncia a España por abuso con los interinos públicos y por discriminar a los que cuentan con un contrato temporal",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-denuncia-espana-ante-justicia-europea-por-discriminar-los-empleados-publicos-por-abuso-con-los-interinos_7074235_0.html",
+          "position": 55,
+          "focus": "Amplía el foco hacia la discriminación de los interinos, un ángulo distinto pero no atribuye culpa política directa."
+        }
+      ],
+      "rango": 40,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Los transportistas aplazan la huelga de Navidad y convocan un paro indefinido desde el 15 de enero",
+      "section": "Economia",
+      "facts": [
+        "Los transportistas suspenden la huelga prevista para el 23 y 24 de diciembre",
+        "Se convoca un paro indefinido a partir del 15 de enero"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+          "link": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+          "position": 50,
+          "focus": "Centra el titular en el aplazamiento navideño y el anuncio del paro de enero, sin mencionar implicaciones políticas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
+          "link": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
+          "position": 50,
+          "focus": "Añade que el conflicto queda abierto para el próximo Gobierno, un dato adicional no contradictorio con los otros medios"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El transporte por carretera suspende la huelga del 23 y 24 de diciembre y convoca un paro indefinido desde el 15 de enero",
+          "link": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/transporte-carretera-suspende-huelga-diciembre-convoca-paro-indefinido-enero/1003744497143_0.html",
+          "position": 50,
+          "focus": "Detalla las fechas concretas suspendidas (23 y 24 de diciembre) y repite el anuncio del paro indefinido"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Jensen Huang reconoce tener más relaciones con mujeres extranjeras de las que había declarado bajo juramento",
+      "section": "Sociedad",
+      "facts": [
+        "ABC afirma que Huang tuvo relaciones sexuales con más mujeres extranjeras pese a haberlo negado bajo juramento",
+        "La Vanguardia informa que Huang reconoce tener aún más relaciones con mujeres extranjeras",
+        "El Mundo publica que Bárcenas se mostró 'estupefacto' cuando el periódico le exhibió su clave de Movistar (hecho no relacionado con el caso Huang)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "énfasis en el perjurio/mentira bajo juramento",
+        "polo_b": "reconocimiento neutral de los hechos",
+        "resumen": "ABC subraya que Huang mintió al negar bajo juramento, mientras que La Vanguardia se limita a constatar que admite más relaciones sin cargar el juicio de falsedad"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "El día que Bárcenas \"se quedó estupefacto\" al exhibirle EL MUNDO su clave de Movistar",
+          "link": "https://www.elmundo.es/espana/2026/12/15/6b21a6b9fdddffb07f8b45a7.html",
+          "position": 50,
+          "focus": "Pieza sobre un asunto distinto (caso Bárcenas/Movistar), sin relación con la historia de Huang; no aporta ángulo comparable"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Huang tuvo relaciones sexuales con más mujeres extranjeras, pese a que lo cuestionó bajo juramento",
+          "link": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html",
+          "position": 20,
+          "focus": "Destaca la contradicción entre lo declarado bajo juramento y los hechos revelados, insinuando perjurio"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Jensen Huang reconoce aún más relaciones con mujeres extranjeras",
+          "link": "https://www.lavanguardia.com/economia/20261216/11709705/jensen-huang-relaciones-reconoce-nvidia.html",
+          "position": 60,
+          "focus": "Se centra en el reconocimiento de Huang sin mencionar el contexto judicial ni la posible falsedad previa"
         }
       ],
       "rango": 40,
@@ -575,7 +493,50 @@
       "silenciosos": [
         "20minutos",
         "El Espanol",
-        "La Vanguardia"
+        "El Pais",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Guerra en Ucrania: ataque en Kiev, cooperación defensiva europea y gestiones diplomáticas sobre un alto el fuego",
+      "section": "Internacional",
+      "facts": [
+        "ABC: un ataque ruso dejó siete muertos en Kiev antes de la visita de enviados de Trump por el canje de prisioneros",
+        "La Vanguardia: Europa y Ucrania aceleran un proyecto conjunto de defensa contra misiles y drones",
+        "El Español: Zelenski ofreció de nuevo su dimisión si Putin detiene la guerra, y Trump aumentó la presión pidiendo que lo haga"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "ABC",
+          "headline": "Un ataque ruso deja siete muertos en Kiev antes de la visita de los enviados de Trump por el canje de prisioneros",
+          "link": "https://www.abc.es/internacional/siete-muertos-kiev-tras-ataque-ruso-misiles-20261216073531-nt.html",
+          "position": 50,
+          "focus": "Se centra en el ataque militar ruso y sus víctimas, en el contexto de negociaciones sobre prisioneros; no aborda la dimisión ni la defensa conjunta."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Europa y Ucrania aceleran su proyecto de defensa contra misiles y drones",
+          "link": "https://www.lavanguardia.com/internacional/20261216/11710120/europa-ucrania-aceleran-proyecto-defensa-misiles-drones.html",
+          "position": 50,
+          "focus": "Destaca la cooperación europea-ucraniana en defensa antimisiles, sin mencionar el ataque concreto ni la oferta política de Zelenski."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Zelenski vuelve a ofrecer su dimisión a cambio de que Putin pare la guerra y Trump aumenta la presión: \"Que lo haga\"",
+          "link": "https://www.elespanol.com/mundo/europa/20261216/zelenski-vuelve-ofrecer-dimision-cambio-putin-pare-guerra-trump-aumenta-presion-haga/1003744496446_0.html",
+          "position": 50,
+          "focus": "Se enfoca en la dimensión política y diplomática, con la oferta de dimisión de Zelenski y la presión de Trump, sin detallar el ataque militar."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "El Pais",
+        "eldiario.es"
       ]
     }
   ]
