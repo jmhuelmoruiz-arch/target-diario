@@ -1,122 +1,120 @@
 {
-  "fecha": "2026-12-14T21:27:48.171250+00:00",
+  "fecha": "2026-12-16T00:41:20.149354+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "Feijóo incluye a Vox en el traspaso de poderes mientras Vox advierte sobre el peso del PPE en las políticas del PP",
+      "neutral_headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el caso Kitchen",
       "section": "Politica",
       "facts": [
-        "Feijóo invita a Vox a participar en el traspaso de poderes",
-        "Vox acepta participar en el traspaso de poderes",
-        "ABC indica que Feijóo traslada 'seis prioridades' a Sánchez",
-        "20minutos indica que Feijóo y Sánchez designan sus equipos para el traspaso",
-        "Vox declara que no formará parte de un gobierno si el PPE decide las políticas del PP"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "Vox como colaborador institucional",
-        "polo_b": "Vox como actor que amenaza/confronta al PP",
-        "resumen": "Los medios difieren en si presentan la relación Vox-PP como cooperación en el traspaso de poder o como un pulso/amenaza de Vox hacia Feijóo por su alineamiento con el PPE"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
-          "link": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html",
-          "position": 20,
-          "focus": "Destaca que Vox acepta la invitación y se suma al proceso institucional, sin mencionar tensiones"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-          "link": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-          "position": 55,
-          "focus": "Recoge el aviso de Vox usando un verbo neutro ('avisa'), situando el foco en la condición que pone Vox"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Feijóo traslada «seis prioridades» a Sánchez e invita a Vox al traspaso de poderes",
-          "link": "https://www.abc.es/espana/feijoo-traslada-seis-prioridades-sanchez-invita-vox-20261214145001-nt.html",
-          "position": 15,
-          "focus": "Centra el protagonismo en Feijóo y sus prioridades políticas, presentando la invitación a Vox como un gesto más dentro del proceso"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Vox amenaza a Feijóo: \"Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno\"",
-          "link": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
-          "position": 85,
-          "focus": "Usa el verbo 'amenaza', enmarcando la postura de Vox como un desafío directo a Feijóo"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Feijóo incluye a Vox en el traspaso de poderes",
-          "link": "https://www.lavanguardia.com/politica/20261214/11708158/feijoo-pide-sanchez-informacion-sobre-europa-marruecos-gibraltar-presupuestos.html",
-          "position": 15,
-          "focus": "Describe la inclusión de Vox como una decisión de Feijóo, sin tono de conflicto"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Vox tensa la cuerda: avisa de que no entrará en el Gobierno si Feijóo sigue la línea del PPE tras aceptar participar en el traspaso",
-          "link": "https://www.elespanol.com/espana/politica/20261214/vox-tensa-cuerda-avisa-no-entrara-gobierno-feijoo-sigue-linea-ppe-aceptar-participar-traspaso/1003744494527_0.html",
-          "position": 65,
-          "focus": "Combina la aceptación de Vox con la idea de que 'tensa la cuerda', subrayando la condición impuesta al PP"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Feijóo y Sánchez designan sus equipos para el traspaso y el PP incluye a Vox en el diálogo",
-          "link": "https://www.20minutos.es/nacional/sanchez-encarga-diego-rubio-felix-bolanos-traspaso-con-pp-moncloa-tilda-su-reunion-con-feijoo-cordial_7073164_0.html",
-          "position": 15,
-          "focus": "Enfatiza el proceso institucional conjunto entre Feijóo y Sánchez, mencionando a Vox solo como parte del diálogo"
-        }
-      ],
-      "rango": 70,
-      "discrepancia": "alta",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Fallece Pasqual Maragall a los 85 años, expresidente de la Generalitat y exalcalde de Barcelona",
-      "section": "Politica",
-      "facts": [
-        "Pasqual Maragall ha muerto a los 85 años",
-        "Fue alcalde de Barcelona durante los Juegos Olímpicos",
-        "Fue el primer socialista en presidir la Generalitat de Catalunya",
-        "Jordi Pujol hizo declaraciones sobre Maragall tras su muerte",
-        "Catalunya organizará un funeral con el Protocolo Canonges en su honor"
+        "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior Jorge Fernández Díaz por el caso/operación Kitchen",
+        "El ex secretario de Estado Francisco Martínez, descrito como 'número 2' de Interior, también es condenado a 12 años de cárcel en la misma causa",
+        "La operación Kitchen está relacionada con el espionaje contra Luis Bárcenas"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
-          "link": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
+          "headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
+          "link": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
           "position": 50,
-          "focus": "Destaca su faceta olímpica y su ambición de transformar España; omite detalles del funeral o reacciones políticas"
+          "focus": "Centra el titular únicamente en Fernández Díaz, omitiendo al coacusado Francisco Martínez"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Audiencia Nacional condena a 12 años de cárcel al ex ministro del Interior Jorge Fernández Díaz y al ex secretario de Estado Francisco Martínez por la 'operación Kitchen'",
+          "link": "https://www.elmundo.es/espana/2026/12/15/6b214383fc6c834c298b45c5.html",
+          "position": 50,
+          "focus": "Incluye a ambos condenados, nombrando explícitamente a Francisco Martínez"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Audiencia Nacional condena a 12 años de cárcel a Fernández Díaz por el caso Kitchen",
+          "link": "https://www.abc.es/espana/audiencia-nacional-condena-anos-carcel-exministro-fernandez-20261215144340-nt.html",
+          "position": 50,
+          "focus": "Centra el titular únicamente en Fernández Díaz, formato más escueto"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Pujol, sobre Maragall: \"Te conocí que eras un niño, hemos sido rivales pero con un compromiso parecido\"",
-          "link": "https://www.eldiario.es/catalunya/pujol-maragall-conoci-nino-hemos-sido-rivales-compromiso-parecido_1_13734344.html",
+          "headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen",
+          "link": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
           "position": 50,
-          "focus": "Centra el titular en la reacción personal de Pujol, aportando un testimonio humano; omite datos biográficos generales"
+          "focus": "Destaca la afiliación política (PP) del exministro, se centra solo en él"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Catalunya despedirá a Maragall con un gran funeral y el Protocolo Canonges",
-          "link": "https://www.lavanguardia.com/politica/20261214/11707925/asi-sera-protocolo-canonges-funeral-institucional-pasqual-maragall.html",
+          "headline": "Condenado el exministro Fernández Díaz a 12 años de prisión por la operación Kitchen",
+          "link": "https://www.lavanguardia.com/politica/20261215/11709179/condenado-exministro-fernandez-diaz-12-anos-prision-operacion-kitchen.html",
           "position": 50,
-          "focus": "Se enfoca en los preparativos institucionales del funeral; omite su trayectoria política previa"
+          "focus": "Centra el titular únicamente en Fernández Díaz, usa 'condenado' en voz pasiva"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Muere Pasqual Maragall a los 85 años, el alcalde de Barcelona en los Juegos y primer socialista en presidir la Generalitat",
-          "link": "https://www.elespanol.com/espana/20261213/pasqual-maragall-expresidente-cataluna-muere-anos-barcelona-sufria-alzheimer/1003744492544_0.html",
+          "headline": "Condenados a 12 años de prisión el exministro Fernández Díaz y su 'número 2' por el espionaje contra Luis Bárcenas",
+          "link": "https://www.elespanol.com/espana/tribunales/20261215/condenados-anos-prision-exministro-fernandez-diaz-numero-espionaje-barcenas/1003744495558_0.html",
           "position": 50,
-          "focus": "Resume su doble hito histórico (alcalde olímpico y primer presidente socialista); omite reacciones o actos posteriores"
+          "focus": "Menciona al 'número 2' sin nombrarlo y añade contexto sobre la víctima del espionaje, Luis Bárcenas"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La Audiencia condena a 12 años de cárcel al exministro Jorge Fernández Díaz y a su ex número dos en Interior por la Kitchen",
+          "link": "https://www.20minutos.es/nacional/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-su-ex-numero-dos-por-caso-kitchen_7073768_0.html",
+          "position": 50,
+          "focus": "Incluye al exnúmero dos de Interior sin nombrarlo explícitamente"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "La sentencia del caso Kitchen señala el origen y desarrollo de la trama de espionaje del PP contra Bárcenas",
+      "section": "Politica",
+      "facts": [
+        "Existe una sentencia judicial sobre el caso Kitchen",
+        "La sentencia menciona los papeles de Bárcenas y una exclusiva de El País como origen de la trama",
+        "El exministro Fernández Díaz fue condenado en relación con la operación Kitchen",
+        "eldiario.es ha producido un documental sobre la operación Kitchen",
+        "El Español afirma haber destapado el uso de una 'policía patriótica' contra el caso Gürtel"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "autobombo (el medio como protagonista)",
+        "polo_b": "foco neutral en los hechos judiciales/políticos",
+        "resumen": "Dos medios se atribuyen el mérito de haber destapado la trama, mientras otros centran el relato en la sentencia o en la trama política sin reivindicar autoría propia."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los papeles de Bárcenas: la exclusiva de EL PAÍS que desató la trama del caso Kitchen, según la sentencia",
+          "link": "https://elpais.com/espana/2026-12-15/los-papeles-de-barcenas-la-exclusiva-de-el-pais-que-desato-la-trama-del-caso-kitchen-segun-la-sentencia.html",
+          "position": 10,
+          "focus": "El País se presenta como origen de la trama Kitchen gracias a su exclusiva sobre Bárcenas, citando la sentencia como aval"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "'Juicio final a la guerra sucia del PP': un documental de elDiario.es sobre la Operación Kitchen",
+          "link": "https://www.eldiario.es/politica/juicio-final-guerra-sucia-pp-especial-eldiario-operacion-kitchen_1_13104422.html",
+          "position": 65,
+          "focus": "eldiario.es enmarca el caso como 'guerra sucia del PP', centrando el relato en la corrupción política más que en su propio papel"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Documento | La condena al exministro Fernández Díaz por la operación Kitchen",
+          "link": "https://www.lavanguardia.com/politica/20261215/11709211/documento-condena-exministro-fernandez-diaz-operacion-kitchen.html",
+          "position": 85,
+          "focus": "La Vanguardia se limita a difundir el documento de la condena, sin atribuirse mérito periodístico ni enmarcar políticamente"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Así operó la 'Policía patriótica', la cloaca para torpedear el 'caso Gürtel' en el Gobierno de Rajoy que destapó El Español",
+          "link": "https://www.elespanol.com/espana/20261215/opero-policia-patriotica-cloaca-destapo-espanol-gobierno-rajoy-torpedear-caso-gurtel/1003744495631_0.html",
+          "position": 10,
+          "focus": "El Español se atribuye el destape de la 'policía patriótica' usada contra el caso Gürtel, situándose como protagonista informativo"
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
       "silenciosos": [
         "20minutos",
         "ABC",
@@ -124,424 +122,460 @@
       ]
     },
     {
-      "neutral_headline": "Ciberataque a Redsys compromete datos de 500.000 tarjetas bancarias españolas",
+      "neutral_headline": "Un ciberataque a Redsys afecta a tarjetas bancarias y los bancos responden con bloqueos y medidas de seguridad",
       "section": "Economia",
       "facts": [
-        "Redsys sufrió un ciberataque",
-        "El ataque afectó a datos de aproximadamente 500.000 tarjetas bancarias españolas",
-        "El incidente ocurrió durante el periodo de Black Friday/Cyber Monday"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
-          "link": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
-          "position": 50,
-          "focus": "Centra el momento del ataque en el Cyber Monday y cifra en medio millón de tarjetas"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Un ciberataque a Redsys roba los datos de 500.000 tarjetas de bancos españoles en pleno Black Friday",
-          "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html",
-          "position": 50,
-          "focus": "Sitúa el ataque en el Black Friday y especifica 500.000 tarjetas de bancos españoles"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas",
-          "link": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
-          "position": 50,
-          "focus": "Usa 'al menos medio millón', sugiriendo que la cifra podría ser mayor, sin precisar el momento temporal"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Un ciberataque a Redsys roba datos de 500.000 tarjetas de crédito de bancos españoles",
-          "link": "https://www.elespanol.com/invertia/empresas/banca/20261214/ciberataque-redsys-sustrae-datos-tarjetas-credito-bancos-espanoles/1003744494568_0.html",
-          "position": 50,
-          "focus": "Reporta la cifra de 500.000 tarjetas de crédito de bancos españoles sin mencionar el contexto temporal específico"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Putin interviene en el G-20 de Doral y niega que la acción en Ucrania sea una invasión",
-      "section": "Internacional",
-      "facts": [
-        "Putin participó en la cumbre del G-20 celebrada en Doral",
-        "Putin afirmó que la situación en Ucrania 'no es una invasión'",
-        "Trump inauguró la cumbre",
-        "Von der Leyen instó a poner fin a la guerra",
-        "La intervención de Putin generó tensiones entre los asistentes",
-        "Trump recibió reproches por su postura ante la IA y los aranceles"
+        "Se produjo un ciberataque a Redsys que afectó a datos de tarjetas bancarias",
+        "El Pais: los bancos bloquearon miles de tarjetas tras el ciberataque ocurrido en torno al Black Friday para evitar un aumento del fraude",
+        "El Mundo: los bancos españoles no avisaron a los clientes afectados por el robo de datos",
+        "ABC: existen tarjetas filtradas en el ataque a Redsys y la normativa de la UE permite exigir al banco la devolución del dinero",
+        "eldiario.es: el ciberataque no se comunicó antes de hacerse público",
+        "La Vanguardia: la banca bloquea operaciones calificadas como sospechosas a raíz del ciberataque",
+        "20minutos: Redsys pidió disculpas, cifra en 500.000 las tarjetas afectadas y asegura que pueden seguir usándose"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "foco en Putin y su discurso revisionista",
-        "polo_b": "foco en Trump y su responsabilidad por darle plataforma",
-        "resumen": "los medios difieren en si el protagonista y responsable principal de la noticia es Putin, por su negación de la invasión, o Trump, por facilitarle el altavoz y no condenarlo"
+        "polo_a": "cuestionamiento/responsabilidad de bancos y Redsys",
+        "polo_b": "servicio informativo/tranquilizador al usuario",
+        "resumen": "Unos medios enfocan el fallo de comunicación y la responsabilidad de bancos y Redsys, mientras otros priorizan informar al usuario sobre cómo protegerse o minimizar la alarma"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
-          "link": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html",
-          "position": 60,
-          "focus": "centra en Trump como anfitrión y sus gestos hacia Xi y Putin, sugiriendo complacencia sin acusar directamente"
+          "headline": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+          "link": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
+          "position": 55,
+          "focus": "Destaca la reacción preventiva de los bancos bloqueando tarjetas; omite la crítica sobre la falta de aviso previo"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
-          "link": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
-          "position": 70,
-          "focus": "destaca que Trump 'ofrece' el altavoz a Putin, cargando la responsabilidad en el anfitrión además de en el revisionismo de Putin"
+          "headline": "Ciberataque a Redsys: ¿Por qué los bancos españoles no avisaron a los clientes afectados por el robo de datos?",
+          "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/15/6b2118dfe85ece78578b4579.html",
+          "position": 15,
+          "focus": "Centra el titular en la falta de notificación a los clientes, planteando responsabilidad bancaria; omite detalles sobre soluciones prácticas"
         },
         {
           "outlet": "ABC",
-          "headline": "La intervención de Putin desata las tensiones sobre Ucrania en el G20",
-          "link": "https://www.abc.es/internacional/g20-miami-20261214210903-nt.html",
-          "position": 40,
-          "focus": "centra en Putin como origen de las tensiones en el G20, sin mencionar a Trump"
+          "headline": "¿Tu tarjeta está entre las filtradas en Redsys? Cómo bloquearla y obligar al banco a devolverte el dinero según la UE",
+          "link": "https://www.abc.es/economia/cuentas-corrientes/tarjeta-filtradas-redsys-bloquearla-obligar-banco-devolverte-20261216010714-nt.html",
+          "position": 75,
+          "focus": "Prioriza la utilidad práctica para el usuario (cómo bloquear la tarjeta y reclamar devolución); minimiza el reproche a los bancos"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Trump recibe reproches por su inacción ante la IA y los aranceles mientras da voz a Putin para defender la invasión de Ucrania en el G20",
-          "link": "https://www.eldiario.es/internacional/trump-recibe-reproches-inaccion-ia-aranceles-regala-tribuna-putin-defender-invasion-ucrania_1_13735909.html",
-          "position": 85,
-          "focus": "enfatiza los reproches hacia Trump por inacción en IA y aranceles, y lo vincula directamente con dar voz a Putin"
+          "headline": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
+          "link": "https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html",
+          "position": 30,
+          "focus": "Combina la crítica por la demora en informar con información práctica, pero pone el acento en el porqué del retraso"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Putin intenta justificar la invasión de Ucrania ante la cumbre del G-20",
-          "link": "https://www.lavanguardia.com/internacional/20261214/11708451/putin-intenta-justificar-la-invasion-de-ucrania-ante-la-cumbre-del-g20.html",
-          "position": 35,
-          "focus": "centra en el intento de Putin de justificar la invasión, sin mencionar el papel de Trump"
+          "headline": "La banca bloquea operaciones “sospechosas” con tarjetas ante el ciberataque a Redsys",
+          "link": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html",
+          "position": 55,
+          "focus": "Informa sobre la medida de bloqueo de operaciones sospechosas, en tono neutro sobre responsabilidades"
         },
         {
           "outlet": "20minutos",
-          "headline": "Putin niega la invasión de Ucrania ante el G20 y Von der Leyen le insta a poner fin a la guerra: \"¿Por qué no hoy?\"",
-          "link": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
-          "position": 30,
-          "focus": "contrapone la negación de Putin con la exigencia de Von der Leyen, mostrando respuesta institucional más que crítica a Trump"
+          "headline": "Redsys pide disculpas por el ciberataque que afectó a 500.000 tarjetas y dice que se pueden seguir usando",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/redsys-pide-disculpas-por-ciberataque-que-afecto-500-000-tarjetas-asegura-que-se-pueden-seguir-utilizando-con-normalidad_7073977_0.html",
+          "position": 85,
+          "focus": "Resalta la disculpa de Redsys y el mensaje tranquilizador de que las tarjetas siguen siendo utilizables, minimizando la gravedad"
         }
       ],
-      "rango": 55,
-      "discrepancia": "media",
+      "rango": 70,
+      "discrepancia": "alta",
       "silenciosos": [
         "El Espanol"
       ]
     },
     {
-      "neutral_headline": "El BCE selecciona el diseño de aves y ríos para los nuevos billetes de euro que circularán desde 2030",
-      "section": "Economia",
+      "neutral_headline": "La película 'La bola negra' es preseleccionada en cinco categorías de los premios Oscar",
+      "section": "Cultura",
       "facts": [
-        "El BCE eligió un diseño ganador para los nuevos billetes de euro",
-        "El diseño incluye motivos de aves y ríos",
-        "La circulación de los nuevos billetes comenzará a partir de 2030",
-        "El diseño es obra de Goppel-Toperngpong, según El Español",
-        "Según eldiario.es, el diseño busca simbolizar 'la libertad' y la 'conexión con la naturaleza'"
+        "'La bola negra' fue preseleccionada en cinco categorías de los Oscar",
+        "La preselección corresponde a la 'shortlist' o primer corte del proceso de nominaciones",
+        "Según El Mundo, la película iguala el récord de 'Sirat' en número de categorías",
+        "Según El Español, 'La bola negra' comparte el liderazgo de precandidaturas con 'La Odisea' de Christopher Nolan, también con cinco categorías"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El diseño ganador para los nuevos billetes de euro incluirá aves y ríos",
-          "link": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html",
+          "headline": "‘La bola negra’ allana su camino hacia los Oscar al ser preseleccionada en cinco categorías",
+          "link": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html",
           "position": 50,
-          "focus": "Describe el diseño ganador y sus motivos, sin detalles adicionales sobre el proceso o la fecha"
+          "focus": "Destaca que la preselección allana el camino hacia los Oscar; no menciona comparaciones con otras películas"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Los nuevos billetes de euro tendrán motivos de 'Aves y Ríos' y su circulación comenzará a partir de 2030",
-          "link": "https://www.elmundo.es/economia/2026/12/14/6b2020f6e9cf4a232e8b458c.html",
+          "headline": "Los Javis, al asalto de los Oscar: La bola negra es preseleccionada en cinco categorías e iguala el récord de Sirat",
+          "link": "https://www.elmundo.es/cultura/cine/2026/12/15/6b216c1d21efa0ee138b4574.html",
           "position": 50,
-          "focus": "Nombra el diseño como 'Aves y Ríos' y añade la fecha de circulación 2030"
+          "focus": "Añade el dato de que iguala el récord de 'Sirat', aportando contexto comparativo adicional"
         },
         {
           "outlet": "ABC",
-          "headline": "El BCE elige un diseño con aves y ríos para que aparezca en los nuevos billetes de euro",
-          "link": "https://www.abc.es/economia/bce-elige-diseno-aves-rios-aparezcan-nuevos-20261214175419-nt.html",
+          "headline": "Día redondo para 'La bola negra': la 'shortlist' de los Oscar le da opciones en al menos cinco categorías",
+          "link": "https://www.abc.es/play/cine/noticias/dia-redondo-bola-negra-shortlist-oscar-opciones-20261215200659-nt.html",
           "position": 50,
-          "focus": "Atribuye explícitamente la decisión al BCE como institución elegidora"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Así son los nuevos billetes de euro: ríos y aves para simbolizar \"la libertad\" y la \"conexión con la naturaleza\"",
-          "link": "https://www.eldiario.es/economia/son-nuevos-billetes-euro-rios-aves-simbolizar-libertad-conexion-naturaleza_1_13735911.html",
-          "position": 50,
-          "focus": "Incluye citas textuales sobre el simbolismo del diseño (libertad, conexión con naturaleza)"
+          "focus": "Usa expresión 'al menos cinco categorías', sugiriendo posible ampliación; no compara con otras cintas"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "El euro renueva el diseño de sus billetes con la simbología de los pájaros",
-          "link": "https://www.lavanguardia.com/economia/20261214/11708352/euro-renueva-diseno-billetes-simbologia-pajaros.html",
+          "headline": "'La bola negra' pasa el primer corte de los Oscar en cinco categorías",
+          "link": "https://www.lavanguardia.com/cultura/20261215/11709424/bola-negra-pasa-primer-corte-oscar-cinco-categorias.html",
           "position": 50,
-          "focus": "Enfatiza la renovación del diseño general, centrado en la simbología de los pájaros"
+          "focus": "Informa de forma directa sobre el paso del primer corte en cinco categorías, sin añadidos"
         },
         {
           "outlet": "El Espanol",
-          "headline": "El BCE elige el diseño de los 'ríos y aves' de Goppel-Toperngpong para sus nuevos billetes del euro a partir de 2030",
-          "link": "https://www.elespanol.com/invertia/economia/20261214/bce-elige-diseno-rios-aves-goppel-toperngpong-nuevos-billetes-euro-partir/1003744494333_0.html",
+          "headline": "'La bola negra' entra pisando fuerte en los Oscar: domina junto a 'La Odisea' de Nolan con cinco precandidaturas",
+          "link": "https://www.elespanol.com/el-cultural/cine/20261215/bola-negra-entra-pisando-fuerte-oscar-domina-junto-odisea-nolan-precandidaturas/1003744496061_0.html",
           "position": 50,
-          "focus": "Identifica al autor del diseño (Goppel-Toperngpong) y la fecha de implementación"
+          "focus": "Resalta que comparte el liderazgo con 'La Odisea' de Nolan, aportando dato comparativo distinto al de El Mundo"
         },
         {
           "outlet": "20minutos",
-          "headline": "Así son los nuevos billetes de euro que podrán usarse a partir del año 2030",
-          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sigue-directo-presentacion-diseno-los-nuevos-billetes-euro_7073288_0.html",
+          "headline": "'La bola negra' pasa el primer corte en cinco categorías de los Oscar",
+          "link": "https://www.20minutos.es/cinemania/noticias/bola-negra-pasa-primer-corte-oscar-pelicula-internacional_7073617_0.html",
           "position": 50,
-          "focus": "Se centra en la utilidad práctica, mencionando cuándo podrán usarse los billetes"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Rusia amplía el alto el fuego en Ucrania para incluir la Navidad católica",
-      "section": "Internacional",
-      "facts": [
-        "Rusia extiende la tregua para incluir el 24 y 25 de diciembre",
-        "La ampliación cubre la Navidad católica",
-        "El Espanol añade que la tregua también cubre la Navidad ortodoxa y Año Nuevo"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Rusia promete extender la tregua navideña al 24 y 25 de diciembre",
-          "link": "https://elpais.com/internacional/2026-12-14/rusia-promete-extender-la-tregua-navidena-al-24-y-25-de-diciembre.html",
-          "position": 50,
-          "focus": "Destaca la promesa de extender la tregua a fechas concretas (24 y 25 de diciembre)"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Rusia acepta un alto el fuego en Ucrania también durante la Navidad católica",
-          "link": "https://www.lavanguardia.com/internacional/20261214/11708208/rusia-acepta-tambien-el-alto-el-fuego-en-ucrania-durante-la-navidad-catolica.html",
-          "position": 50,
-          "focus": "Enfatiza la aceptación del alto el fuego específicamente para la Navidad católica"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Rusia anuncia que respetará las treguas con Ucrania durante la Navidad católica, la ortodoxa y por Año Nuevo",
-          "link": "https://www.elespanol.com/mundo/europa/20261214/rusia-anuncia-respetara-treguas-ucrania-navidad-catolica-ortodoxa-ano-nuevo/1003744493824_0.html",
-          "position": 50,
-          "focus": "Ofrece el detalle más amplio, incluyendo Navidad católica, ortodoxa y Año Nuevo"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Rusia amplía el alto el fuego en Ucrania por Navidad incluyendo el 24 y 25 de diciembre",
-          "link": "https://www.20minutos.es/internacional/rusia-amplia-alto-fuego-ucrania-por-navidad-incluyendo-24-25-diciembre_7073218_0.html",
-          "position": 50,
-          "focus": "Se centra en la ampliación del alto el fuego con las fechas concretas de diciembre"
+          "focus": "Reporta el hecho de forma escueta, igual que La Vanguardia, sin comparaciones adicionales"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
-        "ABC",
-        "El Mundo",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Un estudiante de la Universidad de Vigo muere en una avalancha de nieve en Bulgaria",
-      "section": "Sociedad",
-      "facts": [
-        "Un estudiante de la Universidad de Vigo murio en una avalancha de nieve en Bulgaria",
-        "El estudiante estaba de Erasmus en Bulgaria",
-        "El estudiante pertenecia al campus de Ourense de la Universidad de Vigo"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Fallece en una avalancha de nieve un estudiante de la Universidad de Vigo que estaba de Erasmus en Bulgaria",
-          "link": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-          "position": 50,
-          "focus": "Destaca que el estudiante estaba de Erasmus en Bulgaria"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
-          "link": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
-          "position": 50,
-          "focus": "Especifica que pertenecia al campus de Ourense"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Muere un estudiante de la Universidad de Vigo en una avalancha de nieve en Bulgaria",
-          "link": "https://www.abc.es/espana/galicia/muere-estudiante-universidad-vigo-avalancha-nieve-bulgaria-20261214200254-nt.html",
-          "position": 50,
-          "focus": "Version escueta del hecho sin detalles adicionales"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Muere un estudiante de la Universidad de Vigo en una avalancha en Bulgaria",
-          "link": "https://www.20minutos.es/galicia/muere-un-estudiante-universidad-vigo-una-avalancha-bulgaria_7073399_0.html",
-          "position": 50,
-          "focus": "Version escueta del hecho sin detalles adicionales"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "El Espanol",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Detenidos cargos del PSOE aragonés en una operación de la Guardia Civil por la trama de renovables vinculada a Forestalia",
+      "neutral_headline": "Cataluña despide a Pasqual Maragall con honores institucionales",
       "section": "Politica",
       "facts": [
-        "El Pais informa de la detención de un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón en el caso Forestalia",
-        "El Mundo informa de la detención de dos altos cargos del PSOE aragonés y cifra el soborno en 3,2 millones de euros procedentes de Forestalia",
-        "ABC informa de cinco detenciones, entre ellas dos cargos del PSOE, en la trama de las renovables",
-        "El Espanol identifica a los detenidos como el concejal Alfonso Gómez Gámez y Jesús Lobera, vinculados a la trama de las renovables"
+        "Pasqual Maragall ha fallecido",
+        "La Generalitat y el Parlament organizan un acto de despedida con honores",
+        "Se instala una capilla ardiente con los restos de Maragall en el Palau de la Generalitat"
       ],
-      "tipo_divergencia": "cronologica",
+      "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Detenido un concejal socialista de Zaragoza y un ex alto cargo del Gobierno de Aragón por corrupción en el ‘caso Forestalia’",
-          "link": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html",
+          "headline": "Cataluña despide con los máximos honores a Pasqual Maragall",
+          "link": "https://elpais.com/espana/catalunya/2026-12-15/el-traslado-del-feretro-de-pasquall-maragall-del-parlament-a-la-generalitat.html",
           "position": 50,
-          "focus": "Se centra en dos detenidos identificados por su cargo, sin cifra de soborno ni número total de detenciones"
+          "focus": "Destaca el reconocimiento institucional con 'maximos honores', sin detallar el procedimiento"
         },
         {
           "outlet": "El Mundo",
-          "headline": "La Guardia Civil detiene a dos altos cargos del PSOE aragonés por cobrar 3,2 millones de soborno por parte de Forestalia",
-          "link": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+          "headline": "La Generalitat y el Parlament despiden con honores y carga simbólica a Pasqual Maragall",
+          "link": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html",
           "position": 50,
-          "focus": "Aporta una cifra concreta de soborno (3,2 millones) y limita a dos detenidos, posiblemente con información más avanzada"
+          "focus": "Menciona honores y 'carga simbolica', senalando a las instituciones organizadoras sin describir el acto fisico"
         },
         {
-          "outlet": "ABC",
-          "headline": "Cinco detenciones, entre ellas las de dos cargos del PSOE, por la trama de las renovables",
-          "link": "https://www.abc.es/espana/aragon/detenido-concejal-psoe-ayuntamiento-zaragoza-forestalia-20261214123636-nt.html",
+          "outlet": "La Vanguardia",
+          "headline": "La capilla ardiente con los restos de Maragall queda instalada en el Palau de la Generalitat",
+          "link": "https://www.lavanguardia.com/politica/20261215/11709292/recepcion-feretro-maragall-parlament-abre-actos-despedida.html",
           "position": 50,
-          "focus": "Amplía el número total de detenidos a cinco, mostrando una fase posterior o más completa de la operación"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La Guardia Civil detiene al concejal socialista Alfonso Gómez Gámez y a Jesús Lobera por la trama de las renovables",
-          "link": "https://www.elespanol.com/aragon/actualidad/20261214/guardia-civil-registra-varias-viviendas-zaragoza-huesca-alicante-presuntas-irregularidades-proyectos-energia/1003744493448_0.html",
-          "position": 50,
-          "focus": "Identifica con nombres propios a los detenidos, aportando un dato distinto (identidad) sin mencionar cifras ni número total"
+          "focus": "Se centra en el detalle logistico-protocolario de la capilla ardiente en el Palau, sin valorar el significado"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
         "20minutos",
-        "La Vanguardia",
+        "ABC",
+        "El Espanol",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Tres mujeres compiten más de 53 horas tocando un coche para ganar un Fiat 500 en A Coruña",
-      "section": "Sociedad",
+      "neutral_headline": "Delcy Rodríguez advierte a Feijóo sobre las inversiones españolas en Venezuela y el líder del PP responde",
+      "section": "Politica",
       "facts": [
-        "El concurso consistio en mantener la mano sobre un Fiat 500 durante el mayor tiempo posible",
-        "Quedaron tres mujeres finalistas",
-        "La prueba se prolongo mas de 53 horas sin dormir",
-        "El Mundo precisa la duracion en 52 horas y 49 minutos",
-        "El Mundo senala que las finalistas pactaron repartirse el premio y que una se desplomo al retirar la mano",
-        "ABC describe el desenlace como un empate",
-        "20minutos identifica a Nagore como ganadora de la competicion"
+        "Delcy Rodríguez dijo a Feijóo: 'No ponga en riesgo las inversiones (de empresas) españolas en Venezuela'",
+        "El Mundo sitúa la declaración en vísperas de un gran contrato con Repsol y añade la cita de Delcy Rodríguez: 'No estoy para extorsiones'",
+        "Feijóo respondió: 'Mantengo mi compromiso con una Venezuela libre'",
+        "Feijóo insistió en el papel del PP en los indultos en Venezuela y declaró: 'Hemos ayudado mucho'"
       ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Advertencia diplomática",
+        "polo_b": "Amenaza explícita",
+        "resumen": "Los medios difieren en si presentan las palabras de Delcy Rodríguez como una advertencia neutra o como una amenaza directa hacia Feijóo."
+      },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "53 horas con la mano pegada a un coche: el sufrimiento de tres mujeres en A Coruña para ganar un Fiat 500",
-          "link": "https://elpais.com/espana/2026-12-14/mas-de-50-horas-con-la-mano-pegada-a-un-coche-el-sufrimiento-de-tres-mujeres-en-a-coruna-para-ganarse-un-fiat-500.html",
-          "position": 50,
-          "focus": "Centra el titular en el sufrimiento fisico de las tres participantes durante el reto, sin precisar el desenlace final"
+          "headline": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+          "link": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+          "position": 15,
+          "focus": "Usa 'advierte', encuadre neutro centrado en el mensaje de Delcy sin calificar su intención"
         },
         {
           "outlet": "El Mundo",
-          "headline": "52 horas y 49 minutos sin dormir ni ir al baño por un Fiat 500: las tres finalistas pactan repartirse el premio y una se desploma al retirar la mano",
-          "link": "https://www.elmundo.es/galicia/2026/12/14/6b1fe5d2fdddffe33c8b45c2.html",
-          "position": 50,
-          "focus": "Aporta el detalle mas preciso de duracion y describe el pacto de reparto del premio junto al desplome de una concursante, capturando un momento intermedio del desenlace"
+          "headline": "Delcy Rodríguez advierte a Feijóo en vísperas de un gran contrato con Repsol: \"No estoy para extorsiones. No pongan en riesgo las inversiones españolas\"",
+          "link": "https://www.elmundo.es/espana/2026/12/15/6b218a70e85ececc2d8b458c.html",
+          "position": 25,
+          "focus": "Usa 'advierte' pero añade contexto del contrato con Repsol y cita 'no estoy para extorsiones', sugiriendo tensión económica sin acusar directamente"
         },
         {
           "outlet": "ABC",
-          "headline": "Más de 53 horas sin dormir por un Fiat 500: el polémico reto de La Coruña acaba en empate",
-          "link": "https://www.abc.es/espana/galicia/camino-horas-comer-orinar-ganar-coche-reto-20261214131650-nt.html",
+          "headline": "Delcy Rodríguez amenaza a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
+          "link": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html",
+          "position": 85,
+          "focus": "Usa 'amenaza', encuadre que atribuye intención coercitiva a Delcy Rodríguez"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Delcy Rodríguez advierte a Feijóo: \"No ponga en riesgo las inversiones de empresas españolas en Venezuela\"",
+          "link": "https://www.eldiario.es/internacional/delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela_1_13739271.html",
+          "position": 15,
+          "focus": "Usa 'advierte', reproduce la cita literal sin interpretación adicional"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Feijóo replica a Delcy Rodríguez: “Mantengo mi compromiso con una Venezuela libre”",
+          "link": "https://www.lavanguardia.com/politica/20261215/11709468/feijoo-replica-delcy-rodriguez-mantengo-mi-compromiso-venezuela-libre.html",
           "position": 50,
-          "focus": "Resalta el caracter polemico del reto y resuelve el final como un empate, una lectura distinta del resultado"
+          "focus": "Centra el foco en la respuesta de Feijóo, no en la frase original de Delcy, sin calificarla como amenaza o advertencia"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Delcy Rodríguez amenaza a Feijóo: \"No ponga en riesgo las inversiones de empresas españolas en Venezuela\"",
+          "link": "https://www.elespanol.com/espana/politica/20261215/delcy-amenaza-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela/1003744496269_0.html",
+          "position": 85,
+          "focus": "Usa 'amenaza', mismo encuadre que ABC, atribuye intimidación a Delcy"
         },
         {
           "outlet": "20minutos",
-          "headline": "Nagore gana la competición por un coche tras más de 53 horas sin dormir",
-          "link": "https://www.20minutos.es/galicia/coruna/nagore-gana-competicion-por-un-coche-coruna-firmar-un-pacto-con-las-otras-dos-finalistas-tras-mas-53-horas-sin-dormir_7073291_0.html",
-          "position": 50,
-          "focus": "Se centra en el resultado final nombrando a la ganadora, Nagore, probablemente tras una actualizacion posterior de la noticia"
+          "headline": "Feijóo insiste en el papel del PP en los indultos en Venezuela tras la amenaza de Delcy Rodríguez: \"Hemos ayudado mucho\"",
+          "link": "https://www.20minutos.es/nacional/feijoo-reivindica-papel-pp-las-sanciones-venezuela-reclama-elecciones-libres-no-vamos-parar-hasta-conseguirlo_7073960_0.html",
+          "position": 70,
+          "focus": "Menciona la 'amenaza' de Delcy mientras destaca la respuesta de Feijóo sobre el papel del PP en los indultos, desplazando el protagonismo"
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "El Barça vence al Zaragoza y avanza en la Copa del Rey",
+      "section": "Deportes",
+      "facts": [
+        "El Barça venció al Zaragoza en un partido de Copa del Rey",
+        "Gabriel Jesús anotó un doblete de cabeza (El Mundo, El Espanol)",
+        "Cancelo fue expulsado durante el partido (20minutos)",
+        "El Mundo y El Espanol afirman que el Barça avanza a octavos de Copa",
+        "20minutos afirma que el Barça supera los dieciseisavos de Copa del Rey",
+        "ABC describe condiciones de niebla durante el encuentro",
+        "La Vanguardia describe una actitud hostil por parte del Zaragoza"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Protagonismo individual (Gabriel Jesús/Cancelo)",
+        "polo_b": "Épica o dificultad del rival/partido",
+        "resumen": "Los medios se dividen entre resaltar el mérito de jugadores concretos del Barça o enfatizar la resistencia, hostilidad o dificultades del encuentro frente al Zaragoza"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La cabeza del Barça puede con el corazón del Zaragoza",
+          "link": "https://elpais.com/deportes/futbol/2026-12-15/la-cabeza-del-barca-tumba-al-zaragoza.html",
+          "position": 50,
+          "focus": "Enmarca el partido como un duelo simbólico entre la 'cabeza' (táctica/gol) del Barça y el 'corazón' (entrega) del Zaragoza, sin inclinarse claramente hacia ningún protagonista individual"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Gabriel Jesus fulmina los sueños del Zaragoza con un doblete de cabeza y mete al Barça en octavos",
+          "link": "https://www.elmundo.es/deportes/futbol/2026/12/15/6b21b99b21efa0c60b8b4594.html",
+          "position": 15,
+          "focus": "Centra todo el relato en Gabriel Jesús como héroe individual del partido, destacando su doblete y minimizando el papel colectivo o la resistencia del Zaragoza"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Barça desgarra la espesa niebla",
+          "link": "https://www.abc.es/deportes/futbol/barca-desgarra-espesa-niebla-20261215230057-nt.html",
+          "position": 65,
+          "focus": "Usa una metáfora sobre la niebla para destacar las condiciones adversas del partido, poniendo el foco en la dificultad general más que en jugadores concretos"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El Barça responde a la hostilidad de Zaragoza con goles",
+          "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261215/11709473/resumen-zaragoza-barcelona-cancelo-gabriel-jesus.html",
+          "position": 70,
+          "focus": "Resalta la hostilidad del Zaragoza como marco narrativo, presentando los goles del Barça como una respuesta a esa presión, sin personalizar en un jugador"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Barça supera sin apuros al Zaragoza de la mano de Cancelo y Gabriel Jesús para sellar el pase a los octavos de Copa",
+          "link": "https://www.elespanol.com/deportes/futbol/20261215/barca-supera-sin-apuros-zaragoza-mano-cancelo-gabriel-jesus-sellar-pase-octavos-copa/1003744496304_0.html",
+          "position": 30,
+          "focus": "Menciona a Cancelo y Gabriel Jesús como artífices del triunfo pero subraya que el Barça ganó 'sin apuros', restando dramatismo al partido"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El Barça supera los dieciseisavos de Copa del Rey ante el Zaragoza a pesar de la expulsión de Cancelo",
+          "link": "https://www.20minutos.es/deportes/futbol/real-zaragoza-fc-barcelona-copa-rey-directo-goles-resultado-ultima-hora-los-dieciseisavos-final_7073594_6.html",
+          "position": 55,
+          "focus": "Pone el acento en la expulsión de Cancelo como dificultad añadida, mostrando que el Barça superó esa adversidad para avanzar de ronda"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
       "silenciosos": [
-        "El Espanol",
-        "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "El sindicato de maquinistas da el visto bueno a las mejoras de Adif en la línea Madrid-Sevilla antes de su reapertura",
-      "section": "Sociedad",
+      "neutral_headline": "El Tribunal Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras recurso del Gobierno",
+      "section": "Politica",
       "facts": [
-        "El sindicato de maquinistas validó los arreglos/mejoras realizados por Adif en la línea de alta velocidad Madrid-Sevilla",
-        "La validación se produce antes de la reapertura de la línea",
-        "Según 20minutos, los maquinistas consideran que en enero ya casi no habrá límites de velocidad en el trayecto"
+        "El Tribunal Constitucional suspende la ley del 'concebido no nacido' de Ayuso",
+        "La suspensión se produce tras un recurso presentado por el Gobierno",
+        "El Español menciona además que el TC also afecta a ayudas al cine de Mañueco"
       ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Decisión institucional del TC",
+        "polo_b": "Acción política personalizada de Sánchez",
+        "resumen": "El Pais y eldiario.es presentan la suspension como un acto institucional del TC motivado por un recurso del Gobierno, mientras El Espanol atribuye la accion directamente a Sanchez, enmarcandola como una ofensiva politica contra gobiernos autonomicos rivales"
+      },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
-          "link": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html",
-          "position": 50,
-          "focus": "Centra el titular en la validación sindical de los arreglos como condición previa a la reapertura"
+          "headline": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+          "link": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+          "position": 15,
+          "focus": "Destaca al TC como actor institucional y al Gobierno como quien recurre; omite cualquier personalizacion politica"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Los maquinistas validan las mejoras de Adif en la línea Madrid-Sevilla",
-          "link": "https://www.lavanguardia.com/vida/20261214/11708396/maquinistas-validan-mejoras-adif-linea-madrid-sevilla.html",
-          "position": 50,
-          "focus": "Pone el acento en Adif como responsable de las mejoras validadas por los maquinistas"
+          "outlet": "eldiario.es",
+          "headline": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras un recurso del Gobierno",
+          "link": "https://www.eldiario.es/madrid/constitucional-suspende-ley-concebido-no-nacido-ayuso-recurso-gobierno_1_13737475.html",
+          "position": 15,
+          "focus": "Igual que El Pais, enfatiza el proceso institucional (TC suspende tras recurso); no atribuye la accion a una figura politica concreta"
         },
         {
-          "outlet": "20minutos",
-          "headline": "Los maquinistas dan el visto bueno a reabrir el AVE entre Madrid y Andalucía y consideran que en enero ya casi no habrá límites de velocidad",
-          "link": "https://www.20minutos.es/nacional/los-maquinistas-dan-visto-bueno-reabrir-ave-madrid-andalucia-creen-que-enero-casi-no-habra-limitaciones-velocidad_7073353_0.html",
-          "position": 50,
-          "focus": "Añade el detalle de que en enero casi no habrá límites de velocidad, sin cambiar el sentido general de la noticia"
+          "outlet": "El Espanol",
+          "headline": "Sánchez bloquea a través del Tribunal Constitucional la ley del 'no nacido' de Ayuso y las ayudas al cine de Mañueco",
+          "link": "https://www.elespanol.com/espana/tribunales/20261215/sanchez-bloquea-traves-tribunal-constitucional-ley-no-nacido-ayuso-ayudas-cine-manueco/1003744495322_0.html",
+          "position": 85,
+          "focus": "Personaliza la accion en Sanchez como sujeto activo que 'bloquea', y amplia el marco a un patron de confrontacion con comunidades autonomas (incluyendo el caso de Mañueco), sugiriendo una estrategia politica mas amplia"
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
+      "rango": 70,
+      "discrepancia": "alta",
       "silenciosos": [
+        "20minutos",
         "ABC",
-        "El Espanol",
         "El Mundo",
-        "eldiario.es"
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "El Gobierno califica de \"abominable\" y \"limpieza étnica\" la remigración defendida por Vox, mientras el PP niega apoyar deportaciones masivas",
+      "section": "Politica",
+      "facts": [
+        "El Gobierno calificó la remigración de \"abominable\"",
+        "El Gobierno citó la definición de Merz de la remigración como \"limpieza étnica\"",
+        "El PP descarta deportaciones masivas (El País)",
+        "Vox propone la remigración (eldiario.es, El Español)",
+        "El Español afirma que el Gobierno dice que el PP acepta la remigración"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en responsabilidad de PP/Vox por la remigración",
+        "polo_b": "foco en el uso político del Gobierno/Moncloa para atacar a la oposición",
+        "resumen": "Los medios difieren en si el protagonismo crítico recae sobre PP/Vox por defender la remigración o sobre el Gobierno por instrumentalizar la acusación desde la Moncloa"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
+          "position": 45,
+          "focus": "Equilibra ambas partes: recoge que el PP descarta deportaciones masivas y que el Gobierno carga con dureza citando a Merz, sin inclinarse claramente"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Gobierno tacha de “abominable” la remigración de PP y Vox y secunda la definición de “limpieza étnica” de Merz",
+          "link": "https://www.eldiario.es/politica/gobierno-tacha-abominable-remigracion-pp-vox-secunda-definicion-limpieza-etnica-mertz_1_13737719.html",
+          "position": 20,
+          "focus": "Adopta la narrativa del Gobierno sin matizar la postura del PP, presentando la crítica a PP y Vox como validada por la comparación con Merz"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Gobierno utiliza la Moncloa para tachar de \"abominable\" la \"remigración\" que propone Vox y que dice que acepta Feijóo",
+          "link": "https://www.elespanol.com/espana/politica/20261215/gobierno-utiliza-moncloa-tachar-abominable-remigracion-propone-vox-dice-acepta-feijoo/1003744495148_0.html",
+          "position": 75,
+          "focus": "Pone el acento en que el Gobierno usa la Moncloa como herramienta política, sugiriendo instrumentalización institucional más que un debate sobre la propuesta en sí"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "El G20 se celebra con Trump como anfitrión en medio de divisiones sobre Ucrania, Cuba y el futuro de Europa",
+      "section": "Internacional",
+      "facts": [
+        "El G20 se celebró con Donald Trump como anfitrión",
+        "Lula se mostró en una postura de rebeldía frente a Trump, según El País",
+        "La declaración final del G20 fue calificada de 'blanda' y evitó los grandes debates, según ABC",
+        "Lula y Sheinbaum denunciaron ante Trump el bloqueo energético a Cuba, según eldiario.es",
+        "El Mundo afirma que Europa está al borde de la guerra"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Confrontación explícita con EEUU/Trump",
+        "polo_b": "Enfoque alejado del conflicto con EEUU",
+        "resumen": "Los medios difieren en si el G20 se narra como un choque directo con Trump/EEUU (Cuba, divisiones) o como un evento institucional cuyo resultado blando evita señalar responsables, mientras otro medio desplaza el foco a un riesgo geopolítico distinto (guerra en Europa)."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Ucrania, y Putin, exponen las divisiones de un G-20 con Trump de anfitrión y Lula en rebeldía",
+          "link": "https://elpais.com/us/2026-12-15/la-cumbre-del-g-20-deja-en-evidencia-las-discrepancias-entre-trump-y-sus-socios-europeos.html",
+          "position": 35,
+          "focus": "Destaca las divisiones internas del G20 y el papel de Trump como anfitrión frente a la rebeldía de Lula; no profundiza en temas concretos como Cuba."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Europa está al borde de la guerra, pero nadie quiere admitirlo",
+          "link": "https://www.elmundo.es/internacional/2026/12/14/6b2013b1fc6c83f3458b45c0.html",
+          "position": 55,
+          "focus": "Desplaza el foco hacia el riesgo bélico en Europa, sin mencionar directamente a Trump ni las tensiones del G20; otro eje de preocupación."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El G20 de Trump se cierra con una declaración blanda, que esquiva los grandes debates y con guiños amables al presidente de EE.UU.",
+          "link": "https://www.abc.es/internacional/g20-publica-declaracion-apoyo-brasil-mencionar-guerras-20261215223422-nt.html",
+          "position": 25,
+          "focus": "Subraya que la declaración final fue blanda y con 'guiños amables' a Trump, sugiriendo complacencia institucional hacia EEUU."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Lula y Sheinbaum denuncian en el G20 ante Trump el bloqueo energético a Cuba: \"Los recursos no pueden ser instrumentos de coacción\"",
+          "link": "https://www.eldiario.es/internacional/lula-sheinbaum-denuncian-g20-trump-bloqueo-energetico-cuba-recursos-no-instrumentos-coaccion_1_13739326.html",
+          "position": 15,
+          "focus": "Resalta la denuncia explícita de Lula y Sheinbaum contra el bloqueo a Cuba directamente ante Trump, enfatizando la confrontación Sur-Norte."
+        }
+      ],
+      "rango": 40,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "La Vanguardia"
       ]
     }
   ]
