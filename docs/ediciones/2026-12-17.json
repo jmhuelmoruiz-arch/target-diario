@@ -1,0 +1,798 @@
+{
+  "fecha": "2026-12-17T11:14:11.704522+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "La UDEF registra la sede de Vox por orden de la Fiscalía Europea para investigar presunto fraude en contratos de asistentes de Buxadé",
+      "section": "Politica",
+      "facts": [
+        "La Fiscalía Europea ordenó una entrada y registro en la sede de Vox",
+        "La UDEF (Policía) ejecutó el registro buscando documentación y correos",
+        "La investigación se centra en Jorge Buxadé",
+        "El caso afecta a contratos de asistentes parlamentarios con fondos del Parlamento Europeo",
+        "Se investiga un presunto fraude relacionado con dichos contratos"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+          "link": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
+          "position": 50,
+          "focus": "Centra el titular en la Fiscalía Europea como origen de la orden, mencionando el registro policial; omite el nombre de Buxadé"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+          "link": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+          "position": 50,
+          "focus": "Detalla que es la UDEF quien ejecuta la entrada, especifica búsqueda de correos y nombra a Buxadé como investigado"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
+          "link": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
+          "position": 50,
+          "focus": "Resume la cadena de mando: Fiscalía Europea pide investigar a Buxadé y envía a la UDEF"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Fiscalía Europea entra en la sede de Vox por el caso de los asistentes de Buxadé",
+          "link": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+          "position": 50,
+          "focus": "Atribuye la acción directamente a la Fiscalía Europea y vincula el caso a los asistentes de Buxadé"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de varios contratos",
+          "link": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
+          "position": 50,
+          "focus": "Menciona varios contratos sin especificar que son de asistentes, foco en la UDEF como ejecutora"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por los contratos de sus asistentes",
+          "link": "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
+          "position": 50,
+          "focus": "Detalla que los contratos investigados son de los asistentes de Buxadé"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presuntos contratos irregulares",
+          "link": "https://www.20minutos.es/nacional/fiscalia-europea-entra-sede-vox-tras-pedir-investigar-buxade_7074605_0.html",
+          "position": 50,
+          "focus": "Usa el término 'irregulares' para los contratos, mismo encuadre que el resto sin variación valorativa relevante"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Jorge Buxadé, eurodiputado de Vox y posible ministro, investigado por la Fiscalía Europea por presuntos contratos irregulares",
+      "section": "Politica",
+      "facts": [
+        "Jorge Buxadé es eurodiputado de Vox",
+        "Es considerado un posible ministro en caso de que Vox entre en el gobierno",
+        "La Fiscalía Europea investiga a Buxadé por presuntos contratos irregulares"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "la investigacion como obstaculo",
+        "polo_b": "el perfil politico y su aptitud para el cargo",
+        "resumen": "Los medios difieren en si centran el titular en el riesgo judicial que puede frenar su carrera o en su perfil como posible ministro"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
+          "link": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
+          "position": 15,
+          "focus": "Destaca que la investigacion de la Fiscalia Europea puede impedir su llegada al ministerio, enmarcando el hecho como un obstaculo que lo deja 'en la cuneta'"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Buxadé, la cabeza jurídica de Vox que puede ser ministro",
+          "link": "https://www.lavanguardia.com/politica/20261217/11710787/buxade-cabeza-juridica-vox-ministro.html",
+          "position": 75,
+          "focus": "Resalta su perfil como 'cabeza juridica' de Vox y su potencial para ser ministro, minimizando o sin mencionar la investigacion en el titular"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Quién es Jorge Buxadé, el eurodiputado de Vox que la Fiscalía Europea investiga por presuntos contratos irregulares",
+          "link": "https://www.20minutos.es/nacional/quien-es-jorge-buxade-eurodiputado-vox-que-fiscalia-europea-investiga-por-presuntos-contratos-irregulares_7074628_0.html",
+          "position": 50,
+          "focus": "Presenta un enfoque explicativo tipo perfil, informando quien es Buxadé y mencionando la investigacion sin inclinarse claramente hacia un juicio"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El exciclista Óscar Freire, detenido por una presunta agresión a su exmujer y a un acompañante",
+      "section": "Deportes",
+      "facts": [
+        "Óscar Freire, exciclista, fue detenido",
+        "La detención se produjo tras una presunta agresión a su exmujer",
+        "Según varios medios (El País, El Mundo, ABC, eldiario.es, El Español, 20minutos) también resultó afectada otra persona, descrita como acompañante u hombre que estaba con ella",
+        "La Vanguardia y eldiario.es indican que se trata de una nueva detención ('vuelve a ser detenido', 'de nuevo')",
+        "20minutos sitúa el hecho en el contexto de una discusión en la vivienda de la exmujer"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+          "link": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
+          "position": 50,
+          "focus": "Informa la detención y menciona a las dos víctimas sin detalles adicionales de contexto"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Óscar Freire, detenido por una presunta agresión a su ex mujer y a un acompañante",
+          "link": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html",
+          "position": 50,
+          "focus": "Usa 'presunta' y especifica 'acompañante', manteniendo cautela judicial"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El exciclista Óscar Freire, detenido tras agredir a su exmujer y a un hombre",
+          "link": "https://www.abc.es/deportes/ciclismo/oscar-freire-detenido-tras-agredir-exmujer-hombre-20261217100611-nt.html",
+          "position": 50,
+          "focus": "Especifica que el segundo afectado es un hombre, sin matizar con 'presunta'"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El exciclista Óscar Freire, detenido de nuevo por una presunta agresión a su exmujer y a otra persona",
+          "link": "https://www.eldiario.es/cantabria/exciclista-oscar-freire-detenido-nuevo-presunta-agresion-exmujer-persona_1_13742803.html",
+          "position": 50,
+          "focus": "Añade el dato de reincidencia ('de nuevo') y mantiene cautela con 'presunta'"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El exciclista Óscar Freire vuelve a ser detenido por agredir a su exmujer",
+          "link": "https://www.lavanguardia.com/deportes/ciclismo/20261217/11710778/exciclista-oscar-freire-vuelve-detenido-agredir-exmujer.html",
+          "position": 50,
+          "focus": "Destaca la reincidencia ('vuelve a ser detenido') pero omite mención explícita a la segunda víctima"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Detienen al exciclista Óscar Freire tras agredir a su exmujer y a un hombre que estaba con ella",
+          "link": "https://www.elespanol.com/deportes/ciclismo/20261217/detienen-exciclista-oscar-freire-agredir-exmujer-hombre/1003744497964_0.html",
+          "position": 50,
+          "focus": "Detalla que el hombre agredido estaba con la exmujer, aportando contexto de la escena"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El exciclista Óscar Freire, detenido por agredir a su exmujer tras una discusión en la vivienda de ella",
+          "link": "https://www.20minutos.es/deportes/exciclista-oscar-freire-detenido-por-agredir-su-exmujer-tras-una-discusion-vivienda-ella_7074621_0.html",
+          "position": 50,
+          "focus": "Ubica el hecho en la vivienda de la exmujer tras una discusión, aportando contexto situacional, pero omite mención a una segunda víctima"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Repercusiones judiciales y políticas del caso Kitchen y temas conexos sobre el PP y Moncloa",
+      "section": "Politica",
+      "facts": [
+        "La Fiscalía valora no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme, según El País",
+        "El PP respalda a Rajoy y no le pedirá disculpas por el caso Kitchen, según El Mundo",
+        "Carlos Herrera comenta la actitud del PSOE tras la condena del exministro Fernández Díaz, según ABC",
+        "eldiario.es publica audios inéditos de Villarejo en los que se habla de ocultar papeles sobre un supuesto sueldo de Rajoy",
+        "Pérez Dolset declara ante el juez que la reunión de Moncloa no existió, después de que él y Leire Díez hubieran afirmado lo contrario, según El Español"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "defensa/minimización de la responsabilidad del PP-Rajoy",
+        "polo_b": "exposición de la responsabilidad y presuntas irregularidades del PP-Rajoy",
+        "resumen": "Los medios se dividen entre proteger la imagen del PP y Rajoy frente al caso Kitchen o destacar pruebas y reacciones que los comprometen"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
+          "link": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+          "position": 40,
+          "focus": "Se centra en la cautela judicial de la Fiscalía, sin atribuir culpa ni reforzar el relato de defensa o acusación"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El PP cierra filas con Rajoy y no le exigirá que pida perdón por Kitchen",
+          "link": "https://www.elmundo.es/espana/2026/12/16/6b22dcfce85ecef9368b4581.html",
+          "position": 15,
+          "focus": "Destaca la unidad del PP en torno a Rajoy y la ausencia de autocrítica, omitiendo el contenido de la condena"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Carlos Herrera pone en alerta a las filas del PSOE tras ver su actitud ante la condena del exministro Fernández Díaz",
+          "link": "https://www.abc.es/recreo/carlos-herrera-pone-alerta-filas-psoe-tras-20261217112648-nt.html",
+          "position": 20,
+          "focus": "Desvía el foco hacia la reacción del PSOE, presentándola como hipócrita, minimizando el papel del condenado del PP"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Los audios inéditos de Villarejo: \"Me piden que se pierdan los papeles donde se demuestra que Rajoy cobraba cada mes un sueldo\"",
+          "link": "https://www.eldiario.es/politica/audios-ineditos-villarejo-piden-pierdan-papeles-demuestra-rajoy-cobraba-mes-sueldo_1_13740101.html",
+          "position": 85,
+          "focus": "Expone presuntas pruebas de corrupción y ocultación de información que comprometen a Rajoy"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Pérez Dolset dice al juez que \"la reunión de Moncloa no existió\" tras haber alardeado Leire Díez y él de que sí llegaban a Sánchez",
+          "link": "https://www.elespanol.com/espana/tribunales/20261217/perez-dolset-dice-juez-reunion-moncloa-no-existio-alardeado-leire-llegaban-sanchez/1003744498065_0.html",
+          "position": 50,
+          "focus": "Trata un asunto distinto (caso Leire Díez/Moncloa) sin relación directa con el caso Kitchen, por lo que no se posiciona en el eje"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Se reanuda la circulación de alta velocidad entre Madrid y Sevilla tras el accidente de Urda; el primer tren sufre una avería técnica en Adamuz",
+      "section": "Sociedad",
+      "facts": [
+        "Se restableció el servicio de AVE entre Madrid y Sevilla/Andalucía",
+        "El primer tren en circular tras la reanudación sufrió una avería técnica en Adamuz",
+        "El accidente de Urda, origen de la suspensión, ocurrió 51 días antes según El Mundo",
+        "El accidente de Urda ocurrió casi dos meses antes según 20minutos",
+        "Según La Vanguardia, hubo tensión entre los pasajeros durante el trayecto",
+        "Según El Español, había vagones casi vacíos y jóvenes rezando el rosario",
+        "Según El País, había tranquilidad entre los viajeros y una declaración citada de que 'el alarmismo lo han puesto los políticos'"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "normalidad/tranquilidad",
+        "polo_b": "miedo/alarma",
+        "resumen": "Los medios difieren en si el primer trayecto tras Urda se vivió con calma o con temor entre los pasajeros"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Se reanuda la alta velocidad entre Sevilla y Madrid, con la tranquilidad entre los viajeros: “El alarmismo lo han puesto los políticos”",
+          "link": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html",
+          "position": 15,
+          "focus": "Destaca la tranquilidad de los viajeros y atribuye el alarmismo a los políticos, minimizando el miedo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
+          "link": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
+          "position": 55,
+          "focus": "Se centra en la avería técnica y recuerda la cercanía temporal con la tragedia, tono informativo con matiz de tensión"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La mañana que volvimos a pasar por Urda y Adamuz",
+          "link": "https://www.abc.es/espana/manana-volvimos-pasar-urda-adamuz-20261217110230-nt.html",
+          "position": 45,
+          "focus": "Crónica reflexiva sobre el regreso a los lugares del accidente, sin posicionarse claramente"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El primer AVE Madrid - Sevilla tras Urda sufre una incidencia en Adamuz: “Había tensión”",
+          "link": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
+          "position": 60,
+          "focus": "Reporta la incidencia técnica y cita directamente la tensión vivida por los pasajeros"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Miedo y silencio en el primer AVE a Sevilla tras Urda: vagones casi vacíos, jóvenes rezando el rosario y avería en Adamuz",
+          "link": "https://www.elespanol.com/reportajes/20261217/miedo-silencio-primer-ave-sevilla-urda-vagones-vacios-jovenes-rezando-rosario-averia-adamuz/1003744495908_0.html",
+          "position": 90,
+          "focus": "Enfatiza el miedo, el silencio, los vagones vacíos y gestos de ansiedad como rezar el rosario"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Restablecido el AVE entre Madrid y Andalucía: circulan los primeros trenes casi dos meses después del accidente de Urda",
+          "link": "https://www.20minutos.es/nacional/sale-primer-tren-ave-desde-andalucia-madrid-casi-dos-meses-despues-accidente-urda_7074566_0.html",
+          "position": 50,
+          "focus": "Informa de forma neutra sobre el restablecimiento del servicio sin valorar el ambiente emocional"
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El Papa León XIV recibirá a Juan Carlos I en audiencia privada el próximo sábado en el Vaticano",
+      "section": "Internacional",
+      "facts": [
+        "León XIV recibirá a Juan Carlos I en audiencia privada",
+        "El encuentro se celebrará el sábado",
+        "La audiencia tendrá lugar en el Vaticano / Ciudad del Vaticano",
+        "Según eldiario.es, la audiencia se celebra a petición del propio Juan Carlos I"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El papa León XIV recibirá a Juan Carlos I el próximo sábado en audiencia privada",
+          "link": "https://elpais.com/espana/2026-12-17/el-papa-leon-xiv-recibira-a-juan-carlos-i-el-proximo-sabado-en-audiencia-privada.html",
+          "position": 50,
+          "focus": "Informa del hecho central: recepción papal, sin detalles adicionales sobre la iniciativa"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Papa León XIV recibirá en audiencia al Rey Juan Carlos el sábado en Ciudad del Vaticano",
+          "link": "https://www.elmundo.es/espana/2026/12/17/6b239ce0e4d4d82e048b4596.html",
+          "position": 50,
+          "focus": "Igual que el resto, añade la ubicación exacta (Ciudad del Vaticano)"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Papa León XIV recibirá a Juan Carlos I este sábado en audiencia privada",
+          "link": "https://www.abc.es/espana/papa-leon-xiv-recibira-juan-carlos-sabado-20261217114139-nt.html",
+          "position": 50,
+          "focus": "Coincide en lo esencial, sin datos adicionales sobre el origen de la petición"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Papa se reunirá este sábado con Juan Carlos I en una audiencia privada a petición del emérito",
+          "link": "https://www.eldiario.es/sociedad/papa-reunira-sabado-juan-carlos-i-peticion-emerito_1_13742808.html",
+          "position": 50,
+          "focus": "Añade el dato de que la audiencia fue solicitada por el propio Juan Carlos I, no contradice a los demás sino que amplía la información"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "León XIV recibirá a Juan Carlos I este sábado en una audiencia privada en el Vaticano",
+          "link": "https://www.elespanol.com/espana/20261217/leon-xiv-recibira-juan-carlos-sabado-audiencia-privada-vaticano/1003744498003_0.html",
+          "position": 50,
+          "focus": "Describe el mismo hecho, situando el lugar en el Vaticano"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "León XIV recibirá a Juan Carlos I este sábado en audiencia en el Vaticano",
+          "link": "https://www.20minutos.es/nacional/papa-leon-xiv-recibira-juan-carlos-i-este-sabado-audiencia-privada-vaticano_7074691_0.html",
+          "position": 50,
+          "focus": "Mismo encuadre que el resto, sin información adicional sobre la petición"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Muere un militar tras volcar un vehículo en el campo de maniobras de Renedo-Cabezón, Valladolid",
+      "section": "Sociedad",
+      "facts": [
+        "Un militar murió tras el vuelco de un vehículo en unas maniobras en Valladolid",
+        "El Pais y eldiario.es y La Vanguardia y 20minutos indican que el militar tenia 21 anos",
+        "El Mundo indica que ademas del fallecido hubo otros cuatro heridos",
+        "ABC y El Espanol precisan que el suceso ocurrio en el campo de maniobras y tiro de Renedo-Cabezon",
+        "La Vanguardia y 20minutos y El Espanol se refieren al fallecido como soldado",
+        "El Pais, El Mundo, ABC y eldiario.es se refieren al fallecido como militar",
+        "El Espanol precisa que pertenecia al Ejercito de Tierra"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Muere un militar de 21 años tras volcar su vehículo en unas maniobras en Valladolid",
+          "link": "https://elpais.com/espana/2026-12-17/muere-un-militar-de-21-anos-en-unas-maniobras-en-valladolid.html",
+          "position": 50,
+          "focus": "Destaca la edad del fallecido; no menciona heridos ni ubicacion exacta"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Muere un militar y otros cuatro resultan heridos tras el vuelco de un vehículo en campo de maniobras de Valladolid",
+          "link": "https://www.elmundo.es/espana/2026/12/17/6b239847e85ece68038b4573.html",
+          "position": 50,
+          "focus": "Unico que anade el dato de los cuatro heridos; no precisa edad"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Muere un militar tras volcar un vehículo en el campo de maniobras y tiro de Renedo-Cabezón, en Valladolid",
+          "link": "https://www.abc.es/espana/castilla-leon/fallece-joven-militar-accidente-campo-maniobras-renedocabezon-20261217085241-nt.html",
+          "position": 50,
+          "focus": "Precisa la ubicacion exacta del campo de maniobras; no menciona edad ni heridos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Muere un militar de 21 años en unas maniobras en Valladolid",
+          "link": "https://www.eldiario.es/castilla-y-leon/sucesos/fallece-militar-durante-maniobras-valladolid_1_13742725.html",
+          "position": 50,
+          "focus": "Destaca la edad del fallecido; titular mas escueto, sin mas detalles"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Muere un soldado de 21 años al volcar su vehículo en el campo de maniobras y tiro de Valladolid",
+          "link": "https://www.lavanguardia.com/politica/20261217/11710711/muere-soldado-21-anos-volcar-vehiculo-campo-maniobras-tiro-valladolid.html",
+          "position": 50,
+          "focus": "Combina edad del fallecido y ubicacion exacta del campo de maniobras"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Muere un militar del Ejército de Tierra en unas maniobras en Renedo (Valladolid)",
+          "link": "https://www.elespanol.com/observatorio-defensa/20261217/muere-militar-ejercito-tierra-maniobras-renedo-valladolid/1003744497926_0.html",
+          "position": 50,
+          "focus": "Destaca la pertenencia al Ejercito de Tierra y la localizacion en Renedo, sin mencionar edad"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Muere un soldado de 21 años durante unas maniobras del Ejército en Valladolid",
+          "link": "https://www.20minutos.es/nacional/muere-un-soldado-durante-unas-maniobras-ejercito-valladolid_7074594_0.html",
+          "position": 50,
+          "focus": "Destaca la edad del fallecido y que las maniobras eran del Ejercito"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Trump veta la ley que exigía publicar más archivos del caso Epstein minutos antes de que entrara en vigor",
+      "section": "Politica",
+      "facts": [
+        "Trump vetó una ley relacionada con los archivos del caso Epstein",
+        "El veto se produjo pocos minutos/in extremis antes de que la ley entrara en vigor o venciera el plazo",
+        "La ley obligaba al Departamento de Justicia a publicar más documentos sobre el caso Epstein",
+        "ABC señala que el veto supone un enfrentamiento de Trump con republicanos"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+          "link": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+          "position": 50,
+          "focus": "Describe el veto y el momento in extremis, sin enfatizar el conflicto político"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Trump veta la ley de transparencia de archivos Epstein minutos antes de vencer el plazo",
+          "link": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html",
+          "position": 50,
+          "focus": "Describe el veto y el plazo vencido, sin enfatizar el conflicto político"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Trump se enfrenta a los republicanos y veta una nueva ley para revelar documentos sobre Epstein",
+          "link": "https://www.abc.es/internacional/trump-enfrenta-republicanos-congreso-veta-nueva-ley-20261217071534-nt.html",
+          "position": 50,
+          "focus": "Añade el dato del enfrentamiento con republicanos, pero mantiene el mismo hecho central del veto"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump veta in extremis la ley que le obligaba a desvelar más archivos de Epstein",
+          "link": "https://www.eldiario.es/internacional/trump-veta-ley-transparencia-archivos-caso-epstein-minutos-entrara-vigor_1_13742641.html",
+          "position": 50,
+          "focus": "Enfatiza la obligación legal que imponía la ley y el momento in extremis del veto"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Trump veta sobre la bocina la ley Epstein que obligaba a publicar los archivos censurados",
+          "link": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html",
+          "position": 50,
+          "focus": "Usa expresión coloquial 'sobre la bocina' para el momento del veto, menciona archivos censurados"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Trump veta la ley que obligaría al Departamento de Justicia a publicar más archivos del 'caso Epstein' en el último minuto",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261217/trump-veta-ley-obligaria-departamento-justicia-publicar-archivos-caso-epstein-ultimo-minuto/1003744497889_0.html",
+          "position": 50,
+          "focus": "Detalla que la ley obligaría al Departamento de Justicia, enfatiza el último minuto"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "El Tribunal Constitucional se pronuncia sobre la custodia compartida en casos de violencia de género",
+      "section": "Politica",
+      "facts": [
+        "El Tribunal Constitucional emitió una resolución sobre la custodia compartida en casos de violencia de género/machista",
+        "La resolución afecta a progenitores acusados o investigados por violencia de género",
+        "Según El Pais, eldiario.es y La Vanguardia, el TC avala que se retire la custodia compartida a los acusados",
+        "Según El Espanol, el TC elimina la negación automática de la custodia compartida al investigado",
+        "Según 20minutos, el TC avala que sean los jueces quienes decidan sobre la custodia en estos casos"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Validación de pérdida de custodia",
+        "polo_b": "Discrecionalidad judicial sin automatismo",
+        "resumen": "Los medios difieren en si el TC refuerza la retirada de custodia a acusados de violencia machista o si lo que hace es evitar que esa retirada sea automática, dejándola al criterio judicial"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
+          "link": "https://elpais.com/sociedad/2026-12-17/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la-custodia-compartida.html",
+          "position": 20,
+          "focus": "Destaca que el TC respalda la pérdida de custodia para acusados de violencia machista; omite que la decisión depende del juez caso por caso"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
+          "link": "https://www.eldiario.es/sociedad/constitucional-avala-padres-acusados-violencia-machista-pierdan-custodia-compartida_1_13741293.html",
+          "position": 20,
+          "focus": "Idéntico encuadre que El Pais: enfatiza la pérdida de custodia como resultado validado por el TC"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El TC avala la retirada de la custodia compartida a los padres acusados de violencia machista",
+          "link": "https://www.lavanguardia.com/vida/20261217/11710882/constitucional-avala-retirada-custodia-compartida-padres-acusados-violencia-machista.html",
+          "position": 20,
+          "focus": "Usa 'retirada' como marco, reforzando la idea de sanción al acusado; omite el componente de discrecionalidad judicial"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El TC elimina que la custodia compartida se niegue de forma \"automática\" al progenitor investigado por violencia",
+          "link": "https://www.elespanol.com/espana/tribunales/20261217/tc-elimina-custodia-compartida-niegue-forma-automatica-progenitor-investigado-violencia/1003744497757_0.html",
+          "position": 85,
+          "focus": "Enfatiza que el TC elimina el automatismo en la negación de custodia, presentando un matiz garantista hacia el investigado; omite que sigue habiendo posibilidad de retirada"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El Constitucional avala que sean los jueces quienes decidan si niegan o no la custodia a un padre acusado por violencia de género",
+          "link": "https://www.20minutos.es/nacional/tribunal-constitucional-avala-que-los-jueces-decidan-caso-caso-si-dar-custodia-un-padre-acusado-por-violencia-genero_7074639_0.html",
+          "position": 70,
+          "focus": "Centra el foco en el papel decisorio de los jueces, un encuadre procedimental que atenúa tanto la idea de retirada automática como la de garantía automática para el acusado"
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Pedro Sánchez asiste a su última cumbre del Consejo Europeo como presidente",
+      "section": "Politica",
+      "facts": [
+        "Pedro Sánchez participó en su último Consejo Europeo",
+        "El Consejo Europeo le dedicó un vídeo y una fotografía",
+        "En la cumbre participó el primer ministro indio",
+        "El Espanol señala reproches y aislamiento de Sánchez en Bruselas en su etapa final"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "despedida con reconocimiento y aplausos",
+        "polo_b": "despedida marcada por aislamiento y reproches",
+        "resumen": "Los medios discrepan sobre si la última cumbre de Sánchez fue un homenaje cálido o el cierre de una etapa de desgaste y distanciamiento con sus pares europeos"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Aplausos y reconocimiento a Sánchez en su despedida tras su último Consejo Europeo",
+          "link": "https://elpais.com/espana/2026-12-17/aplausos-y-reconocimiento-a-sanchez-en-su-despedida-tras-su-ultimo-consejo-europeo.html",
+          "position": 10,
+          "focus": "Destaca el reconocimiento y los aplausos recibidos por Sánchez, omite cualquier tensión previa"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La última cumbre europea de Pedro Sánchez: una reunión sin transcendencia para agasajar al primer ministro indio",
+          "link": "https://www.eldiario.es/internacional/ultima-cumbre-europea-pedro-sanchez-reunion-transcendencia-agasajar-primer-ministro-indio_1_13742476.html",
+          "position": 70,
+          "focus": "Resta importancia al evento, lo presenta como protocolario y centrado en agasajar al mandatario indio, minimizando el protagonismo de Sánchez"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El Consejo Europeo despide a Pedro Sánchez con un vídeo y una fotografía dedicada",
+          "link": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html",
+          "position": 50,
+          "focus": "Describe el gesto protocolario (vídeo y foto) sin valorar si fue cálido o distante"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Sánchez se despide de sus colegas europeos tras una etapa final marcada por reproches y su aislamiento en Bruselas",
+          "link": "https://www.elespanol.com/mundo/europa/20261216/sanchez-despide-colegas-europeos-etapa-final-marcada-aislamiento-bruselas/1003744497774_0.html",
+          "position": 90,
+          "focus": "Enfatiza el aislamiento y los reproches como colofón de su etapa europea, omite el reconocimiento oficial"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Bruselas multa a TikTok con cerca de 1.900 millones de euros por el diseño adictivo de su aplicación",
+      "section": "Economia",
+      "facts": [
+        "La Comisión Europea impuso una multa a TikTok",
+        "El Pais y eldiario.es cifran la multa en 1.900 millones de euros",
+        "El Espanol cifra la multa en 1.910 millones de euros",
+        "La sanción se relaciona con el diseño adictivo de la aplicación",
+        "El Pais cita la comparación con una tragaperras",
+        "El Espanol cita que supone 'un grave riesgo para los usuarios'"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
+          "link": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
+          "position": 50,
+          "focus": "Destaca la metáfora de la tragaperras para ilustrar el diseño adictivo; cifra en 1.900 millones"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Bruselas impone una multa récord de 1.900 millones a TikTok por el \"impacto perjudicial de su diseño adictivo\"",
+          "link": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html",
+          "position": 50,
+          "focus": "Enfatiza el carácter récord de la multa y el 'impacto perjudicial' del diseño; cifra en 1.900 millones"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Bruselas impone a TikTok una multa récord de 1.910M por su diseño adictivo: \"Es un grave riesgo para los usuarios\"",
+          "link": "https://www.elespanol.com/invertia/observatorios/digital/20261217/bruselas-impone-tiktok-multa-record-diseno-adictivo-grave-riesgo-usuarios/1003744497995_0.html",
+          "position": 50,
+          "focus": "Resalta el riesgo para los usuarios citado por Bruselas; cifra en 1.910 millones"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "FundéuRAE elige 'vivienda' como palabra del año 2026",
+      "section": "Cultura",
+      "facts": [
+        "La FundéuRAE ha elegido 'vivienda' como palabra del año 2026",
+        "Entre las palabras candidatas descartadas figuraban 'aura', 'migrante' y 'guerra híbrida'"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Vivienda, palabra del año para la FundéuRAE",
+          "link": "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
+          "position": 50,
+          "focus": "Anuncia el hecho de forma directa, sin mencionar el año explícitamente en el titular"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Vivienda, palabra del año 2026 para la FundéuRAE",
+          "link": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
+          "position": 50,
+          "focus": "Igual que El País pero incluye explícitamente el año 2026"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Ni aura, ni migrante, ni guerra híbrida: Vivienda es la palabra del año 2026 para la FundéuRAE",
+          "link": "https://www.abc.es/cultura/aura-migrante-guerra-hibrida-vivienda-palabra-ano-20261217111603-nt.html",
+          "position": 50,
+          "focus": "Añade contexto sobre otras candidatas descartadas (aura, migrante, guerra híbrida) antes de confirmar el ganador"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "'Vivienda', palabra del año 2026 según la FundéuRAE",
+          "link": "https://www.elespanol.com/el-cultural/letras/20261217/vivienda-palabra-ano-fundeurae/1003744497985_0.html",
+          "position": 50,
+          "focus": "Formato escueto, destaca la palabra entre comillas y atribuye la elección a la FundéuRAE"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Una maleta sospechosa en los juzgados de Martorell obliga a intervenir durante el caso Andic",
+      "section": "Sociedad",
+      "facts": [
+        "Se encontró una maleta sospechosa frente a los juzgados donde se juzga el 'caso Andic'",
+        "Los Mossos d'Esquadra investigaron el hallazgo",
+        "Según El País, la maleta estaba abandonada y vacía",
+        "Según ABC, se desplegó a los artificieros",
+        "Según La Vanguardia, las declaraciones del caso tuvieron que cambiarse de juzgado"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los Mossos investigan el hallazgo de una maleta abandonada y vacía frente a los juzgados del ‘caso Andic’",
+          "link": "https://elpais.com/espana/catalunya/2026-12-17/los-mossos-investigan-el-hallazgo-de-una-maleta-abandonada-frente-a-los-juzgados-del-caso-andic.html",
+          "position": 50,
+          "focus": "Se centra en el resultado final del hallazgo (maleta vacía) y la investigación policial"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Una maleta sospechosa en los juzgados del caso Andic en Martorell obliga a desplegar a los artificieros",
+          "link": "https://www.abc.es/espana/cataluna/despliegue-policial-maleta-sospechosa-juzgados-andic-martorell-20261217100957-nt.html",
+          "position": 50,
+          "focus": "Destaca la respuesta operativa inmediata (despliegue de artificieros)"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Una maleta sospechosa obliga a cambiar de juzgado las declaraciones del caso Andic",
+          "link": "https://www.lavanguardia.com/sucesos/20261217/11710727/maleta-sospechosa-obliga-suspender-declaraciones-juzgado-caso-andic.html",
+          "position": 50,
+          "focus": "Resalta la consecuencia práctica sobre el desarrollo judicial (cambio de juzgado)"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Tres sucesos distintos: investigación sobre llegada de migrantes a Ceuta, incidente de seguridad en juzgado de Martorell y liberación de una secuestrada en Valencia",
+      "section": "Sociedad",
+      "facts": [
+        "La Guardia Civil declaró ante la jueza que la llegada de migrantes a Ceuta creció de manera exponencial cinco días antes del salto masivo",
+        "Se encontró una maleta sospechosa en los juzgados de Martorell relacionados con el caso Andic",
+        "Se desplegó a artificieros en los juzgados de Martorell",
+        "Una joven de 21 años fue liberada en Valencia",
+        "La joven había sido secuestrada y víctima de agresiones sexuales en un chalet"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Guardia Civil admite a la jueza que la llegada de migrantes a Ceuta había crecido de “manera exponencial” ya cinco días antes del salto masivo",
+          "link": "https://elpais.com/espana/2026-12-17/la-guardia-civil-admite-a-la-jueza-que-la-llegada-de-migrantes-a-ceuta-habia-crecido-de-manera-exponencial-ya-cinco-dias-antes-del-salto-masivo.html",
+          "position": 50,
+          "focus": "Centra el foco en la investigación judicial sobre la crisis migratoria en Ceuta y el testimonio de la Guardia Civil"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Una maleta sospechosa en los juzgados del caso Andic en Martorell obliga a desplegar a los artificieros",
+          "link": "https://www.abc.es/espana/cataluna/despliegue-policial-maleta-sospechosa-juzgados-andic-martorell-20261217100957-nt.html",
+          "position": 50,
+          "focus": "Describe un incidente de seguridad (maleta sospechosa) en el contexto del caso judicial Andic"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Liberan en Valencia a una joven de 21 años secuestrada y víctima de agresiones sexuales en un chalet",
+          "link": "https://www.20minutos.es/comunidad-valenciana/valencia/liberan-valencia-joven-21-anos-secuestrada-victima-agresiones-sexuales-chalet-montroi_7074602_0.html",
+          "position": 50,
+          "focus": "Informa sobre la liberación de una víctima de secuestro y agresión sexual en Valencia"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
