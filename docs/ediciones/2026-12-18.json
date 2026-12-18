@@ -1,0 +1,453 @@
+{
+  "fecha": "2026-12-18T10:46:41.569689+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Puigdemont renuncia a su acta de diputado en el Parlament",
+      "section": "Politica",
+      "facts": [
+        "Carles Puigdemont renuncia a su acta de diputado en el Parlament",
+        "Puigdemont había ocupado el escaño tras 9 años (20minutos)",
+        "Puigdemont declaró 'necesito más calle que escaño' (El País) / 'me hace más falta la calle' (20minutos) / 'en esta etapa me conviene más calle que escaño' (La Vanguardia)",
+        "Puigdemont declaró 'hoy damos por cerrado el ciclo de la represión' (eldiario.es)",
+        "ABC señala que la renuncia busca 'centrarse en reconstruir la alternativa' independentista"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "decision personal/estrategica",
+        "polo_b": "cierre de un ciclo de represion politica",
+        "resumen": "Los medios eligen distintas citas de Puigdemont: unos enfatizan su estrategia personal de volver 'a la calle', otros su relato de la represión del Estado o su proyecto político independentista."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Carles Puigdemont renuncia a su acta de diputado: “Necesito más calle que escaño”",
+          "link": "https://elpais.com/espana/catalunya/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html",
+          "position": 45,
+          "focus": "Destaca la cita personal de Puigdemont sobre priorizar la calle; omite el relato de represión o el objetivo político concreto"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Puigdemont deja su acta de diputado y abandona el Parlament",
+          "link": "https://www.elmundo.es/cataluna/2026/12/18/6b24edcce85ece5e618b4590.html",
+          "position": 50,
+          "focus": "Describe el hecho de forma escueta, sin incluir citas ni motivaciones explícitas"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Puigdemont renuncia al escaño de diputado en el Parlament para centrarse en «reconstruir la alternativa» independentista",
+          "link": "https://www.abc.es/espana/cataluna/puigdemont-renuncia-escano-diputado-parlament-20261218091851-nt.html",
+          "position": 42,
+          "focus": "Enfatiza el objetivo estratégico de reconstruir la alternativa independentista, un foco más político-organizativo"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Puigdemont deja su escaño en el Parlament: \"Hoy damos por cerrado el ciclo de la represión\"",
+          "link": "https://www.eldiario.es/catalunya/puigdemont-deja-escano-parlament-hoy-damos-cerrado-ciclo-represion_1_13745573.html",
+          "position": 65,
+          "focus": "Resalta la cita sobre el cierre del 'ciclo de la represión', enmarcando la renuncia como un hito en el conflicto con el Estado"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Puigdemont renuncia al acta en el Parlament: “En esta etapa me conviene más calle que escaño”",
+          "link": "https://www.lavanguardia.com/politica/20261218/11711696/puigdemont-renuncia-escano-parlament.html",
+          "position": 45,
+          "focus": "Misma cita personal sobre la calle que El País, foco en la decisión individual de Puigdemont"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Puigdemont renuncia a su escaño tras sentarse en él después de 9 años: \"Me hace más falta la calle\"",
+          "link": "https://www.20minutos.es/cataluna/sesion-control-govern-directo-puigdemont-llega-parlament-para-asistir-por-primera-vez-desde-2017-un-pleno_7074785_6.html",
+          "position": 45,
+          "focus": "Combina el dato temporal (9 años) con la cita sobre la calle, foco biográfico-personal"
+        }
+      ],
+      "rango": 23,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "La Fiscalía Europea investiga a dirigentes de Vox por fondos del Parlamento Europeo y la UDEF registra la sede del partido",
+      "section": "Politica",
+      "facts": [
+        "José María Sánchez es diputado nacional de Vox y recibe pagos del Parlamento Europeo",
+        "La Fiscalía Europea pedirá al Congreso autorización para investigar a Sánchez por su contratación con fondos de la UE",
+        "La UDEF realizó diligencias de unas diez horas en la sede de Vox",
+        "Durante el registro se incautaron correos y contratos",
+        "La investigación también afecta a Jorge Buxadé, diputado de Vox señalado como posible ministrable",
+        "Según El Español, la investigación a Buxadé complica a Feijóo un eventual Gobierno con Vox"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en responsabilidad individual y ocultamiento (Sánchez)",
+        "polo_b": "foco en consecuencias políticas para Vox y el PP (Buxadé/Feijóo)",
+        "resumen": "Los medios eligen protagonistas distintos del mismo caso: unos acusan directamente a un diputado de ocultar ingresos, otros narran la diligencia policial de forma neutra, y otros priorizan el impacto político que la investigación tiene sobre un posible pacto PP-Vox"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+          "link": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+          "position": 10,
+          "focus": "El País acusa directamente a Sánchez de ocultar al Congreso que cobra del Parlamento Europeo, con juicio implícito de falta de transparencia; omite el contexto político más amplio"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
+          "link": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+          "position": 30,
+          "focus": "El Mundo informa del paso procesal (petición de autorización a la Fiscalía Europea) de forma más institucional, aunque mantiene el foco en Sánchez como investigado"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox",
+          "link": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html",
+          "position": 50,
+          "focus": "eldiario.es describe de forma descriptiva la diligencia policial (incautación de correos y contratos) sin señalar responsabilidades ni consecuencias políticas"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El estigma de la investigación de la Fiscalía Europea a Buxadé, claro ministrable, complica a Feijóo el Gobierno con Vox",
+          "link": "https://www.elespanol.com/espana/politica/20261218/estigma-investigacion-fiscalia-europea-buxade-claro-ministrable-complica-feijoo-gobierno-vox/1003744499496_0.html",
+          "position": 90,
+          "focus": "El Español desplaza el foco de los hechos judiciales al impacto político, centrándose en cómo afecta a Feijóo y a un posible Gobierno con Vox, usando a Buxadé como eje"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La UDEF abandona la sede de Vox tras diez horas de diligencias por la investigación sobre Jorge Buxadé",
+          "link": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
+          "position": 50,
+          "focus": "20minutos narra de forma neutral y cronológica el final del registro de la UDEF, sin valorar responsabilidades ni consecuencias políticas"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Tres informaciones distintas sobre controversias en la cúpula policial y el Ministerio del Interior",
+      "section": "Politica",
+      "facts": [
+        "Una ley franquista impide retirar las condecoraciones a tres mandos de la Policía condenados por el caso Kitchen",
+        "La mano derecha de Marlaska ha sido declarada imputada en relación con el caso Ceuta",
+        "Esta declaración se produce días antes de la salida de Marlaska de Interior",
+        "Existe malestar en la cúpula policial por el nombramiento forzoso de la escolta de Puente"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Una ley franquista impide retirar las condecoraciones a los tres mandos de la Policía condenados por Kitchen",
+          "link": "https://elpais.com/espana/2026-12-18/una-ley-franquista-impide-retirar-las-condecoraciones-a-los-tres-mandos-de-la-policia-condenados-por-kitchen.html",
+          "position": 50,
+          "focus": "Se centra en el obstáculo legal para sancionar a los mandos condenados por el caso Kitchen, sin relación directa con los otros dos hechos."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Ceuta: La declaración de la mano derecha de Marlaska como imputada pone al ministro en el punto de mira a días de su salida de Interior",
+          "link": "https://www.elmundo.es/espana/2026/12/18/6b15a9a2e4d4d876498b4584.html",
+          "position": 50,
+          "focus": "Destaca la imputación de la colaboradora de Marlaska en el caso Ceuta y su posible impacto político en el ministro."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Malestar en la cúpula policial por el nombramiento forzoso de la escolta de Puente",
+          "link": "https://www.abc.es/espana/policia-frena-uso-indebido-agentes-escoltar-oscar-20261218012043-nt.html",
+          "position": 50,
+          "focus": "Informa sobre el descontento interno por una decisión de nombramiento de escolta ajena al caso Kitchen o Ceuta."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El PP negocia con Vox mientras crecen las tensiones políticas en torno al Gobierno de Sánchez",
+      "section": "Politica",
+      "facts": [
+        "El País plantea la posibilidad de que Vox tenga ministros en un futuro Gobierno de Alberto Núñez Feijóo",
+        "El Mundo informa que el PP no romperá con el Gobierno aunque se indulte a García Ortiz, citando la necesidad de información para el Consejo Europeo",
+        "La Vanguardia señala que la 'remigración' es un tema central en las conversaciones entre PP y Vox"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "normalización del pacto PP-Vox",
+        "polo_b": "alarma por el contenido ideológico radical del pacto",
+        "resumen": "Los medios difieren en si presentan la relación PP-Vox como una negociación política ordinaria o como un acercamiento a posiciones extremas que merece ser señalado"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "¿Quiénes podrían ser los ministros de Vox en el Gobierno de Alberto Núñez Feijóo?",
+          "link": "https://elpais.com/videos/2026-12-18/quienes-podrian-ser-los-ministros-de-vox-en-el-gobierno-de-alberto-nunez-feijoo.html",
+          "position": 35,
+          "focus": "Especula sobre un futuro gobierno de coalición con nombres concretos, tratando el pacto como escenario político plausible sin enfatizar su contenido ideológico"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
+          "link": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
+          "position": 50,
+          "focus": "Se centra en otro asunto (relación PP-Gobierno por el caso García Ortiz y el Consejo Europeo), sin abordar directamente el eje PP-Vox"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La “remigración” acapara el foco en las conversaciones entre el PP y Vox",
+          "link": "https://www.lavanguardia.com/politica/20261218/11711398/remigracion-acapara-foco-conversaciones-pp-vox.html",
+          "position": 65,
+          "focus": "Destaca el término 'remigración' -entre comillas- como eje de las negociaciones, poniendo el foco en el contenido más controvertido del acercamiento PP-Vox"
+        }
+      ],
+      "rango": 30,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La Audiencia Nacional investiga irregularidades en la concesión de nacionalidad española a través de la 'ley de nietos' en México",
+      "section": "Politica",
+      "facts": [
+        "La Audiencia Nacional ha abierto una causa penal relacionada con la aplicación de la 'ley de nietos' en México",
+        "El juez Pedraz investiga posibles delitos de prevaricación administrativa y falsedad en la concesión de nacionalidades",
+        "Un grupo de nacionalizados por esta vía afirma que recurrirá a la vía penal ante el temor a una derogación de sus nacionalidades"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en los nacionalizados y su defensa de derechos",
+        "polo_b": "foco en la investigación penal por irregularidades",
+        "resumen": "Mientras El País centra la historia en la reacción y determinación de los nacionalizados ante el temor a perder su nacionalidad, el resto de medios ponen el acento en la apertura de la causa judicial por presuntas irregularidades."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "“Recurriremos a la vía penal”: la determinación de los nacionalizados por la ‘ley de nietos’ ante el temor de la derogación",
+          "link": "https://elpais.com/espana/2026-12-18/recurriremos-a-la-via-penal-la-determinacion-de-los-nacionalizados-por-la-ley-de-nietos-ante-el-temor-de-la-derogacion.html",
+          "position": 10,
+          "focus": "Destaca la voz y la determinación de los nacionalizados que temen perder su nacionalidad; omite detalles sobre los posibles delitos investigados."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
+          "link": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
+          "position": 80,
+          "focus": "Pone el foco en la apertura de la causa judicial y las irregularidades detectadas, sin mencionar a los afectados ni su reacción."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+          "link": "https://www.abc.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-20261218101609-nt.html",
+          "position": 75,
+          "focus": "Describe de forma genérica la investigación de la Audiencia Nacional sobre posibles irregularidades, sin detalle de los afectados."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El juez Pedraz investiga si hubo prevaricación administrativa y falsedad en la concesión de nacionalidad española en México por la 'ley de nietos'",
+          "link": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
+          "position": 85,
+          "focus": "Detalla los posibles delitos (prevaricación y falsedad) investigados por el juez Pedraz, centrando el relato en el proceso judicial."
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Mercadona subirá los sueldos de su plantilla un 6,5% más la inflación acumulada",
+      "section": "Economia",
+      "facts": [
+        "Mercadona subirá los sueldos un 6,5%",
+        "Se añadirá la actualización del IPC de cierre de año",
+        "El Pais indica que la inversión total es de 1.300 millones de euros",
+        "El Pais menciona que también se pagarán primas a la plantilla",
+        "Juan Roig es mencionado como responsable de la decisión"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Mercadona destina 1.300 millones para subir un 6,5% el sueldo, actualizar el IPC y pagar primas a su plantilla",
+          "link": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+          "position": 50,
+          "focus": "Detalla la cifra total invertida (1.300 millones) y menciona primas adicionales, dando una visión más completa del coste económico"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Juan Roig subirá los sueldos en Mercadona un 6,5% más el IPC",
+          "link": "https://www.abc.es/espana/comunidad-valenciana/juan-roig-subira-sueldos-mercadona-ipc-20261218105810-nt.html",
+          "position": 50,
+          "focus": "Centra el titular en la figura de Juan Roig como decisor, personalizando el anuncio"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+          "link": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html",
+          "position": 50,
+          "focus": "Explica el mecanismo de cálculo (suma del IPC de cierre de año) sin mencionar cifras totales ni primas"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Informes documentan una ola de ciberataques y sabotajes que afecta a instituciones y empresas en Europa",
+      "section": "Sociedad",
+      "facts": [
+        "El Pais: un informe señala más de un centenar de ataques de sabotaje en Europa atribuidos a Rusia desde el inicio de la guerra",
+        "El Mundo: la oleada de ciberataques alcanza al Ministerio de Interior, empresas y la Administración",
+        "La Vanguardia: la ola de ciberataques afecta a Hacienda, Booking y Milanuncios"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "atribuye explícitamente la responsabilidad a Rusia",
+        "polo_b": "no atribuye responsable, centra el foco en las víctimas e impacto",
+        "resumen": "Los medios difieren en si señalan a Rusia como autor de los ataques o si simplemente describen a quién afectan sin atribuir responsabilidad"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Rusia extiende sus sabotajes en Europa con más de un centenar de ataques desde que comenzó la guerra, según un informe",
+          "link": "https://elpais.com/internacional/2026-12-18/rusia-extiende-sus-sabotajes-en-europa-con-mas-de-un-centenar-de-ataques-desde-que-comenzo-la-guerra-segun-un-informe.html",
+          "position": 10,
+          "focus": "Destaca la atribución a Rusia y la escala global del sabotaje según un informe; omite detalles de víctimas concretas en España"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La oleada de ciberataques alcanza también a Interior  y pone en jaque la seguridad de empresas y Administración",
+          "link": "https://www.elmundo.es/economia/2026/12/17/6b242c54fc6c832a218b45d0.html",
+          "position": 85,
+          "focus": "Destaca las víctimas concretas (Interior, empresas, Administración) y el riesgo para la seguridad; no menciona atribución de responsabilidad"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La ola de ciberataques golpea a Hacienda, Booking y Milanuncios: a quién afecta y qué buscan",
+          "link": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
+          "position": 85,
+          "focus": "Destaca las víctimas concretas (Hacienda, Booking, Milanuncios) y los motivos del ataque; no menciona atribución de responsabilidad"
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Óscar Freire implicado en incidente con su exmujer y un amigo de ella",
+      "section": "Sociedad",
+      "facts": [
+        "Según El Mundo, hubo un corte 'muy cercano a la yugular' en el amigo de la exmujer de Freire, causado con un azulejo.",
+        "Según El Español, Freire apuñaló a su exmujer y al amigo con un jarrón, y el amigo recibió 50 puntos en la yugular y ella 15.",
+        "Según 20minutos, Freire está rodeado de varias polémicas, incluida una 'presunta agresión' a su exmujer y una 'extraña desaparición'."
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Atribución directa de autoría del ataque a Freire",
+        "polo_b": "Versión matizada o no atribuida directamente (foco en la caída o en lo 'presunto')",
+        "resumen": "Los medios difieren en si presentan a Freire como autor confirmado del ataque o como protagonista de una situación aún no atribuida con certeza."
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "La caída de Óscar Freire: cámaras \"a las que aún tenía acceso\" y un corte con \"un azulejo muy cercano a la yugular\" del amigo de su ex",
+          "link": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b244479e9cf4a511f8b458f.html",
+          "position": 75,
+          "focus": "Enfatiza la 'caída' de Freire y detalles del corte, sin atribuirle explícitamente la autoría del hecho."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Freire apuñaló a su exmujer y al amigo que estaba con ella con un jarrón: \"A él le han dado 50 puntos en la yugular, y a ella 15\"",
+          "link": "https://www.elespanol.com/reportajes/20261218/freire-apunalo-exmujer-amigo-jarron-dado-puntos-yugular/1003744499101_0.html",
+          "position": 15,
+          "focus": "Atribuye directamente a Freire el apuñalamiento de ambos, con cifras concretas de puntos de sutura."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Oscar Freire, rodeado de polémicas: su extraña desaparición, la presunta agresión a su exmujer...",
+          "link": "https://www.20minutos.es/deportes/oscar-freire-leyenda-ciclismo-rodeado-polemicas-su-extrana-desaparicion-presunta-agresion-su-exmujer_7074680_0.html",
+          "position": 60,
+          "focus": "Contextualiza el hecho como una de varias polémicas, usando el término 'presunta' para matizar la acusación."
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC",
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Ucrania ataca de nuevo el puente de Crimea mientras Japón anuncia un plan de rearme",
+      "section": "Internacional",
+      "facts": [
+        "Ucrania volvió a atacar el puente de Crimea, según eldiario.es y La Vanguardia",
+        "eldiario.es precisa que el puente conecta Rusia con Crimea",
+        "Japón prepara su mayor rearme, según ABC",
+        "ABC indica que el plan incluye fábricas de armas estatales y la posibilidad de submarinos nucleares"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "ABC",
+          "headline": "Japón prepara su mayor rearme con fábricas de armas estatales y abre la posibilidad a submarinos nucleares",
+          "link": "https://www.abc.es/internacional/japon-prepara-mayor-rearme-fabricas-armas-estatales-20261218094059-nt.html",
+          "position": 50,
+          "focus": "Informa sobre el plan de rearme japonés (fábricas estatales, submarinos nucleares), un hecho distinto al ataque al puente de Crimea"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Ucrania vuelve a atacar el puente que conecta Rusia con Crimea",
+          "link": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html",
+          "position": 50,
+          "focus": "Reporta el ataque ucraniano al puente, especificando que conecta Rusia con Crimea"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Ucrania vuelve a atacar el puente de Crimea",
+          "link": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+          "position": 50,
+          "focus": "Reporta el mismo ataque al puente de Crimea sin detallar la conexión con Rusia"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Mundo",
+        "El Pais"
+      ]
+    }
+  ]
+}
