@@ -1,0 +1,263 @@
+{
+  "fecha": "2026-12-19T10:15:56.000811+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Luigi Mangione es condenado a 35 años de prisión en el caso federal por el asesinato del CEO de UnitedHealthcare, Brian Thompson",
+      "section": "Sociedad",
+      "facts": [
+        "Luigi Mangione fue condenado a 35 años de prisión",
+        "La condena corresponde a los cargos federales",
+        "El caso está relacionado con el asesinato del consejero delegado de UnitedHealthcare",
+        "La víctima fue identificada como Brian Thompson"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+          "link": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+          "position": 50,
+          "focus": "Centra en la condena y el cargo de la víctima (CEO de UnitedHealthcare), sin mencionar su nombre"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
+          "link": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
+          "position": 50,
+          "focus": "Especifica que la condena es por cargos federales y menciona el cargo de la víctima"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
+          "link": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+          "position": 50,
+          "focus": "Detalla que es el caso federal e incluye el nombre completo de la víctima, Brian Thompson"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
+          "link": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
+          "position": 50,
+          "focus": "Describe a la víctima de forma genérica como 'un ejecutivo', sin especificar nombre ni empresa"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Condenado Luigi Mangione a 35 años de cárcel por el asesinato de Brian Thompson, CEO de UnitedHealthcare",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html",
+          "position": 50,
+          "focus": "Incluye tanto el nombre de la víctima como su cargo y empresa"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Trump se refiere a posibles movimientos de EEUU respecto a Corea del Norte y Cuba",
+      "section": "Internacional",
+      "facts": [
+        "Trump afirmó que prevé reunirse con el líder norcoreano 'el año que viene en algún momento' (El País)",
+        "CNN informó que Estados Unidos se prepara para una posible operación militar en Cuba (El Mundo, ABC)",
+        "Trump aseguró que algo 'muy dramático' ocurrirá en relación con Cuba antes de dos años (eldiario.es)",
+        "Trump declaró que 'algo muy trascendental' sucederá en relación con el Gobierno cubano en menos de dos años (El Español)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Trump diplomático/conciliador",
+        "polo_b": "Trump amenazante/belicista",
+        "resumen": "Los medios eligen destacar partes distintas de las declaraciones de Trump: su apertura a una cumbre con Corea del Norte frente a sus advertencias y la posible operación militar contra Cuba"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
+          "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
+          "position": 10,
+          "focus": "Destaca la vía diplomática de Trump hacia Corea del Norte, omitiendo cualquier mención a Cuba"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
+          "link": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+          "position": 85,
+          "focus": "Centra el titular en la preparación militar de EEUU contra Cuba, citando a CNN como fuente"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
+          "link": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+          "position": 85,
+          "focus": "Igual que El Mundo, enfatiza la posible operación militar en Cuba según CNN"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump insiste en sus amenazas a Cuba y asegura que algo \"muy dramático\" ocurrirá antes de dos años",
+          "link": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
+          "position": 90,
+          "focus": "Resalta el tono amenazante de Trump hacia Cuba usando la palabra 'dramático'"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo muy trascendental sucederá en menos de dos años\"",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html",
+          "position": 75,
+          "focus": "Recoge la misma advertencia de Trump pero con el término 'trascendental', algo menos alarmista"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "La Fiscalía Europea investiga a un cargo de la Oficina Técnica de Vox por el uso de fondos públicos",
+      "section": "Politica",
+      "facts": [
+        "La Fiscalía Europea investiga a un diputado electo que fue exjefe de la Oficina Técnica de Vox",
+        "La investigación se relaciona con el uso de fondos de la UE",
+        "Según ABC, la investigación mantendrá el foco sobre Vox durante al menos tres meses",
+        "eldiario.es vincula el caso con otros elementos: fondos de Irán, traspasos a la fundación Disenso, cuentas opacas y el nombre de Buxadé"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "caso institucional puntual",
+        "polo_b": "patrón sistémico de corrupción",
+        "resumen": "El Pais, El Mundo y ABC circunscriben la noticia a la investigación concreta de un cargo por fondos europeos, mientras eldiario.es la enmarca como parte de una red más amplia de financiación opaca del partido"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
+          "link": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+          "position": 35,
+          "focus": "Describe el hecho institucional (investigación de la Fiscalía Europea a un diputado concreto) sin ampliar a otros casos o patrones"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+          "link": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+          "position": 35,
+          "focus": "Centra el foco en el cargo investigado y el uso de fondos de la UE, manteniendo el encuadre institucional sin vincularlo a otras tramas"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+          "link": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+          "position": 30,
+          "focus": "Pone el acento en la duración y el impacto político de la investigación para Vox, sin sugerir un patrón más amplio de irregularidades"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público",
+          "link": "https://www.eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html",
+          "position": 90,
+          "focus": "Construye un relato acumulativo que conecta la investigación actual con otros episodios (Irán, Disenso, cuentas opacas, Buxadé) para sugerir una relación sistémica y sospechosa de Vox con el dinero público"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Dos jóvenes mueren y tres menores resultan heridas en un accidente de tráfico en Mallorca",
+      "section": "Sociedad",
+      "facts": [
+        "Mueren dos jóvenes en un accidente de tráfico en Mallorca",
+        "El vehículo implicado era un Porsche que impactó contra un árbol (ABC)",
+        "Tres menores resultaron heridas en el accidente (La Vanguardia, 20minutos)",
+        "Los jóvenes fallecidos tenían 19 y 18 años (20minutos)"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "ABC",
+          "headline": "Mueren dos jóvenes en Mallorca tras empotrar su Porsche contra un árbol",
+          "link": "https://www.abc.es/espana/baleares/mueren-dos-jovenes-mallorca-tras-empotrarse-porsche-20261219093656-nt.html",
+          "position": 50,
+          "focus": "Centra el titular en el vehículo (Porsche) y la causa del impacto; no menciona a las menores heridas"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Mueren dos jóvenes y tres menores resultan heridas en un accidente de tráfico en Mallorca",
+          "link": "https://www.lavanguardia.com/sucesos/20261219/11712697/mueren-dos-jovenes-tres-menores-resultan-heridas-accidente-trafico-mallorca.html",
+          "position": 50,
+          "focus": "Incluye tanto a los fallecidos como a las menores heridas, sin detalles del vehículo ni edades"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Mueren dos jóvenes de 19 y 18 años y tres menores resultan heridas en un accidente en Mallorca",
+          "link": "https://www.20minutos.es/baleares/mueren-jovenes-anos-menores-resultan-heridas-accidente-trafico-mallorca_7075601_0.html",
+          "position": 50,
+          "focus": "Añade las edades de los fallecidos junto con la mención de las menores heridas"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "El Mundo",
+        "El Pais",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Cobertura informativa sobre el sorteo de la Lotería de Navidad",
+      "section": "Sociedad",
+      "facts": [
+        "Se celebra el sorteo de la Lotería de Navidad",
+        "Existen dudas habituales entre el público sobre premios, jubilación, historial de números y destino del dinero recaudado"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
+          "position": 50,
+          "focus": "Aborda la pregunta práctica de si ganar el Gordo permite jubilarse, con enfoque en implicaciones económicas personales"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Llega el sorteo de la lotería de Navidad: guía básica para no perderse nada",
+          "link": "https://www.abc.es/loteria-de-navidad/hora-empieza-sorteo-gordo-loteria-navidad-donde-ver-gratis-television-online-hoy-20261219050000-nt.html",
+          "position": 50,
+          "focus": "Ofrece una guía general para seguir el sorteo, sin profundizar en un aspecto concreto"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "¿Ha tocado alguna vez tu décimo? Descubre qué suerte ha tenido tu número antes de que cante el Gordo",
+          "link": "https://www.elespanol.com/espana/20261219/tocado-alguna-vez-decimo-descubre-suerte-numero-cante-gordo/1003744499799_0.html",
+          "position": 50,
+          "focus": "Invita a consultar el historial de premios de un número concreto, enfoque en la curiosidad del lector sobre su décimo"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "¿Sabes a dónde va el dinero que te gastas en la Lotería de Navidad? Te lo contamos en un minuto",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sabes-donde-va-dinero-que-te-gastas-loteria-navidad-te-contamos-un-minuto_7075614_0.html",
+          "position": 50,
+          "focus": "Explica el destino del dinero recaudado por la lotería, enfoque en la gestión y reparto de fondos"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
