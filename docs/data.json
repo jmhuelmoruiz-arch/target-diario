@@ -1,261 +1,396 @@
 {
-  "fecha": "2026-12-19T10:15:56.000811+00:00",
+  "fecha": "2026-12-21T12:15:06.780071+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "Luigi Mangione es condenado a 35 años de prisión en el caso federal por el asesinato del CEO de UnitedHealthcare, Brian Thompson",
-      "section": "Sociedad",
+      "neutral_headline": "El Gobierno concede un indulto parcial al ex fiscal general Álvaro García Ortiz alegando la preservación del prestigio de la Fiscalía",
+      "section": "Politica",
       "facts": [
-        "Luigi Mangione fue condenado a 35 años de prisión",
-        "La condena corresponde a los cargos federales",
-        "El caso está relacionado con el asesinato del consejero delegado de UnitedHealthcare",
-        "La víctima fue identificada como Brian Thompson"
+        "El Gobierno ha concedido un indulto parcial al ex fiscal general del Estado Álvaro García Ortiz",
+        "El indulto reduce su inhabilitación a un mes, según El Pais",
+        "El Gobierno justifica la medida alegando que la actuación de García Ortiz tuvo como finalidad preservar el prestigio o buen nombre de la Fiscalía",
+        "El PP ha calificado el indulto de 'vergonzoso', segun La Vanguardia",
+        "El Espanol senala que el indulto se concede invocando 'danio reputacional' y, segun ese medio, falseando los hechos probados por el Supremo"
       ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "indulto como medida justificada (version oficial sin cuestionar)",
+        "polo_b": "indulto como medida ilegitima o cuestionable",
+        "resumen": "Los medios se dividen entre reproducir sin matices la justificacion oficial del indulto y dar espacio o enfasis a las criticas o cuestionamientos sobre su legitimidad"
+      },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
-          "link": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
-          "position": 50,
-          "focus": "Centra en la condena y el cargo de la víctima (CEO de UnitedHealthcare), sin mencionar su nombre"
+          "headline": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+          "link": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+          "position": 35,
+          "focus": "Destaca la cita oficial 'justicia y equidad' y el dato concreto de la reduccion de la inhabilitacion a un mes; no incluye reacciones criticas"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
-          "link": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
-          "position": 50,
-          "focus": "Especifica que la condena es por cargos federales y menciona el cargo de la víctima"
+          "headline": "Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
+          "link": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html",
+          "position": 40,
+          "focus": "Reproduce textualmente el argumento del Gobierno sobre preservar el buen nombre de la Fiscalia, sin contextualizar criticas"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
-          "link": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
-          "position": 50,
-          "focus": "Detalla que es el caso federal e incluye el nombre completo de la víctima, Brian Thompson"
+          "headline": "El Gobierno indulta al ex fiscal general y afirma que actuó para “preservar el prestigio” de la Fiscalía",
+          "link": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
+          "position": 40,
+          "focus": "Centra el titular en la justificacion oficial de 'preservar el prestigio', en linea con la version gubernamental"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
-          "link": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
-          "position": 50,
-          "focus": "Describe a la víctima de forma genérica como 'un ejecutivo', sin especificar nombre ni empresa"
+          "headline": "El PP califica de “vergonzoso” el indulto al ex fiscal general del Estado Álvaro García Ortiz",
+          "link": "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html",
+          "position": 65,
+          "focus": "Pone el foco en la reaccion critica del PP, usando el termino 'vergonzoso' como eje central de la pieza"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Condenado Luigi Mangione a 35 años de cárcel por el asesinato de Brian Thompson, CEO de UnitedHealthcare",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html",
-          "position": 50,
-          "focus": "Incluye tanto el nombre de la víctima como su cargo y empresa"
+          "headline": "Sánchez indulta a García Ortiz por el \"daño reputacional\" que sufrió y falseando los hechos probados por el Supremo",
+          "link": "https://www.elespanol.com/espana/tribunales/20261221/sanchez-indulta-garcia-ortiz-dano-reputacional-sufrio-falseando-hechos-probados-supremo/1003744501614_0.html",
+          "position": 85,
+          "focus": "Ademas de citar el argumento oficial del 'danio reputacional', afirma explicitamente que el Gobierno estaria falseando los hechos probados por el Supremo, introduciendo un juicio propio sobre la legitimidad de la medida"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
+          "link": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+          "position": 40,
+          "focus": "Recoge literalmente la justificacion del Gobierno sobre preservar el prestigio del Ministerio Fiscal, sin anadir valoracion"
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
+      "rango": 50,
+      "discrepancia": "media",
       "silenciosos": [
-        "20minutos",
         "ABC"
       ]
     },
     {
-      "neutral_headline": "Trump se refiere a posibles movimientos de EEUU respecto a Corea del Norte y Cuba",
-      "section": "Internacional",
-      "facts": [
-        "Trump afirmó que prevé reunirse con el líder norcoreano 'el año que viene en algún momento' (El País)",
-        "CNN informó que Estados Unidos se prepara para una posible operación militar en Cuba (El Mundo, ABC)",
-        "Trump aseguró que algo 'muy dramático' ocurrirá en relación con Cuba antes de dos años (eldiario.es)",
-        "Trump declaró que 'algo muy trascendental' sucederá en relación con el Gobierno cubano en menos de dos años (El Español)"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "Trump diplomático/conciliador",
-        "polo_b": "Trump amenazante/belicista",
-        "resumen": "Los medios eligen destacar partes distintas de las declaraciones de Trump: su apertura a una cumbre con Corea del Norte frente a sus advertencias y la posible operación militar contra Cuba"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
-          "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
-          "position": 10,
-          "focus": "Destaca la vía diplomática de Trump hacia Corea del Norte, omitiendo cualquier mención a Cuba"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
-          "link": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
-          "position": 85,
-          "focus": "Centra el titular en la preparación militar de EEUU contra Cuba, citando a CNN como fuente"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
-          "link": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-          "position": 85,
-          "focus": "Igual que El Mundo, enfatiza la posible operación militar en Cuba según CNN"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Trump insiste en sus amenazas a Cuba y asegura que algo \"muy dramático\" ocurrirá antes de dos años",
-          "link": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
-          "position": 90,
-          "focus": "Resalta el tono amenazante de Trump hacia Cuba usando la palabra 'dramático'"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Trump vuelve a señalar al Gobierno cubano y apunta a que \"algo muy trascendental sucederá en menos de dos años\"",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html",
-          "position": 75,
-          "focus": "Recoge la misma advertencia de Trump pero con el término 'trascendental', algo menos alarmista"
-        }
-      ],
-      "rango": 80,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "20minutos",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "La Fiscalía Europea investiga a un cargo de la Oficina Técnica de Vox por el uso de fondos públicos",
+      "neutral_headline": "El Gobierno concede el indulto parcial al maquinista del accidente de Angrois",
       "section": "Politica",
       "facts": [
-        "La Fiscalía Europea investiga a un diputado electo que fue exjefe de la Oficina Técnica de Vox",
-        "La investigación se relaciona con el uso de fondos de la UE",
-        "Según ABC, la investigación mantendrá el foco sobre Vox durante al menos tres meses",
-        "eldiario.es vincula el caso con otros elementos: fondos de Irán, traspasos a la fundación Disenso, cuentas opacas y el nombre de Buxadé"
+        "El Consejo de Ministros aprobó un indulto parcial para el maquinista del tren Alvia accidentado en Angrois (Santiago de Compostela)",
+        "El accidente, según El País, causó la muerte de 79 personas",
+        "Según 20minutos, el indulto permitirá al maquinista evitar entrar en prisión",
+        "Según El Español, el Gobierno justificó la medida por razones de 'justicia y equidad'",
+        "Según eldiario.es, víctimas del accidente señalaron que el problema de fondo es la seguridad ferroviaria, no si el maquinista entra en prisión"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "caso institucional puntual",
-        "polo_b": "patrón sistémico de corrupción",
-        "resumen": "El Pais, El Mundo y ABC circunscriben la noticia a la investigación concreta de un cargo por fondos europeos, mientras eldiario.es la enmarca como parte de una red más amplia de financiación opaca del partido"
+        "polo_a": "foco en la decision administrativa del Gobierno",
+        "polo_b": "foco en las victimas y la critica a la seguridad ferroviaria",
+        "resumen": "La mayoria de medios narra el indulto como acto de gobierno, mientras eldiario.es da voz a las victimas para cuestionar el enfoque de la noticia"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
-          "link": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
-          "position": 35,
-          "focus": "Describe el hecho institucional (investigación de la Fiscalía Europea a un diputado concreto) sin ampliar a otros casos o patrones"
+          "headline": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
+          "link": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+          "position": 20,
+          "focus": "Informa el hecho central (indulto) y recuerda la magnitud del accidente (79 muertos), sin incluir reacciones"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
-          "link": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-          "position": 35,
-          "focus": "Centra el foco en el cargo investigado y el uso de fondos de la UE, manteniendo el encuadre institucional sin vincularlo a otras tramas"
+          "headline": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
+          "link": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
+          "position": 20,
+          "focus": "Anuncia la decision inminente del Gobierno, enfoque puramente informativo sobre el acto administrativo"
         },
         {
           "outlet": "ABC",
-          "headline": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
-          "link": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
-          "position": 30,
-          "focus": "Pone el acento en la duración y el impacto político de la investigación para Vox, sin sugerir un patrón más amplio de irregularidades"
+          "headline": "El Gobierno indulta parcialmente al maquinista del Alvia del accidente de Angrois",
+          "link": "https://www.abc.es/espana/gobierno-indulta-parcialmente-maquinista-alvia-accidente-ferroviario-20261221102136-nt.html",
+          "position": 20,
+          "focus": "Describe el hecho de forma escueta, centrado en la accion del Gobierno"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público",
-          "link": "https://www.eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html",
+          "headline": "Víctimas de Angrois, tras el indulto al maquinista: \"El problema no es si entra en prisión, sino la seguridad ferroviaria\"",
+          "link": "https://www.eldiario.es/galicia/victimas-angrois-indulto-maquinista-problema-no-si-entra-prision-seguridad-ferroviaria_1_13750611.html",
           "position": 90,
-          "focus": "Construye un relato acumulativo que conecta la investigación actual con otros episodios (Irán, Disenso, cuentas opacas, Buxadé) para sugerir una relación sistémica y sospechosa de Vox con el dinero público"
-        }
-      ],
-      "rango": 60,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "20minutos",
-        "El Espanol",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Dos jóvenes mueren y tres menores resultan heridas en un accidente de tráfico en Mallorca",
-      "section": "Sociedad",
-      "facts": [
-        "Mueren dos jóvenes en un accidente de tráfico en Mallorca",
-        "El vehículo implicado era un Porsche que impactó contra un árbol (ABC)",
-        "Tres menores resultaron heridas en el accidente (La Vanguardia, 20minutos)",
-        "Los jóvenes fallecidos tenían 19 y 18 años (20minutos)"
-      ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "ABC",
-          "headline": "Mueren dos jóvenes en Mallorca tras empotrar su Porsche contra un árbol",
-          "link": "https://www.abc.es/espana/baleares/mueren-dos-jovenes-mallorca-tras-empotrarse-porsche-20261219093656-nt.html",
-          "position": 50,
-          "focus": "Centra el titular en el vehículo (Porsche) y la causa del impacto; no menciona a las menores heridas"
+          "focus": "Da voz a las victimas y traslada el debate hacia la seguridad ferroviaria, cuestionando que el indulto sea lo relevante"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Mueren dos jóvenes y tres menores resultan heridas en un accidente de tráfico en Mallorca",
-          "link": "https://www.lavanguardia.com/sucesos/20261219/11712697/mueren-dos-jovenes-tres-menores-resultan-heridas-accidente-trafico-mallorca.html",
-          "position": 50,
-          "focus": "Incluye tanto a los fallecidos como a las menores heridas, sin detalles del vehículo ni edades"
+          "headline": "El Gobierno concede el indulto parcial al maquinista del Alvia de Angrois",
+          "link": "https://www.lavanguardia.com/vida/20261221/11713766/gobierno-concede-indulto-parcial-maquinista-alvia-angrois.html",
+          "position": 20,
+          "focus": "Reporta el hecho de manera neutra, igual que la mayoria de medios generalistas"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Tragedia de Angrois: El Gobierno indulta al maquinista del Alvia por razones de \"justicia y equidad\"",
+          "link": "https://www.elespanol.com/quincemil/santiago/20261221/tragedia-angrois-gobierno-indulta-maquinista-alvia-razones-justicia-equidad/1003744501853_0.html",
+          "position": 15,
+          "focus": "Incluye la justificacion oficial del Gobierno ('justicia y equidad'), reforzando la perspectiva institucional"
         },
         {
           "outlet": "20minutos",
-          "headline": "Mueren dos jóvenes de 19 y 18 años y tres menores resultan heridas en un accidente en Mallorca",
-          "link": "https://www.20minutos.es/baleares/mueren-jovenes-anos-menores-resultan-heridas-accidente-trafico-mallorca_7075601_0.html",
-          "position": 50,
-          "focus": "Añade las edades de los fallecidos junto con la mención de las menores heridas"
+          "headline": "El Gobierno indulta también al maquinista del Alvia del accidente en Angrois, que evitará entrar en prisión",
+          "link": "https://www.20minutos.es/nacional/gobierno-indulta-maquinista-alvia-angrois-que-evitara-entrar-prision_7076025_0.html",
+          "position": 30,
+          "focus": "Anade la consecuencia practica (evitar prision), un dato factual que enfatiza el alivio para el maquinista"
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "El Espanol",
-        "El Mundo",
-        "El Pais",
-        "eldiario.es"
-      ]
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": []
     },
     {
-      "neutral_headline": "Cobertura informativa sobre el sorteo de la Lotería de Navidad",
+      "neutral_headline": "Un juez dicta sentencia por la difusión del bulo del 'Bar España'",
       "section": "Sociedad",
       "facts": [
-        "Se celebra el sorteo de la Lotería de Navidad",
-        "Existen dudas habituales entre el público sobre premios, jubilación, historial de números y destino del dinero recaudado"
+        "Un juez ha dictado sentencia contra los acusados de difundir el bulo conocido como 'Bar España'",
+        "El Mundo, ABC y eldiario.es señalan penas de hasta 14 años de cárcel/prisión",
+        "eldiario.es precisa que son seis los acusados condenados",
+        "El Mundo indica que el bulo vinculaba a políticos con abusos a menores",
+        "El Espanol señala penas de 9 y 14 años para dos de los principales difusores",
+        "ABC recoge la frase 'Nunca existió' referida al bulo",
+        "El Pais publica, en la misma jornada, una pieza distinta sobre medio millar de indultos concedidos, sin relación aparente con la sentencia del 'Bar España'"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
-          "link": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
+          "headline": "Un juez, un banquero, un cantaor: medio millar de indultos concedidos en tiempo de descuento",
+          "link": "https://elpais.com/espana/2026-12-21/un-juez-un-banquero-un-cantaor-medio-millar-de-indultos-concedidos-en-tiempo-de-descuento.html",
           "position": 50,
-          "focus": "Aborda la pregunta práctica de si ganar el Gordo permite jubilarse, con enfoque en implicaciones económicas personales"
+          "focus": "Trata un hecho distinto (indultos concedidos), sin relación temática con la sentencia del bulo 'Bar España' que cubren los demás medios"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El juez condena a penas de hasta 14 años de cárcel a los acusados del bulo del 'Bar España' que vinculó a políticos con abusos a menores",
+          "link": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b290de4e9cf4afd4d8b4595.html",
+          "position": 50,
+          "focus": "Destaca la pena máxima de 14 años y el contenido del bulo (vinculación con abusos a menores), sin precisar el número de condenados"
         },
         {
           "outlet": "ABC",
-          "headline": "Llega el sorteo de la lotería de Navidad: guía básica para no perderse nada",
-          "link": "https://www.abc.es/loteria-de-navidad/hora-empieza-sorteo-gordo-loteria-navidad-donde-ver-gratis-television-online-hoy-20261219050000-nt.html",
+          "headline": "Sentencia histórica de hasta 14 años de cárcel por el bulo del Bar España: «Nunca existió»",
+          "link": "https://www.abc.es/espana/comunidad-valenciana/sentencia-historica-anos-carcel-bulo-bar-espana-20261221120026-nt.html",
           "position": 50,
-          "focus": "Ofrece una guía general para seguir el sorteo, sin profundizar en un aspecto concreto"
+          "focus": "Enfatiza el carácter 'histórico' de la sentencia y cita que el bar 'nunca existió', centrándose en la pena máxima"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El juez condena a penas de hasta 14 años de prisión a los seis acusados que difundieron el bulo del 'Bar España'",
+          "link": "https://www.eldiario.es/comunitat-valenciana/juez-condena-penas-8-meses-14-anos-prision-seis-acusados-difundieron-bulo-bar-espana_1_13750568.html",
+          "position": 50,
+          "focus": "Precisa que son seis los acusados condenados, con penas de hasta 14 años, sin detallar el contenido del bulo"
         },
         {
           "outlet": "El Espanol",
-          "headline": "¿Ha tocado alguna vez tu décimo? Descubre qué suerte ha tenido tu número antes de que cante el Gordo",
-          "link": "https://www.elespanol.com/espana/20261219/tocado-alguna-vez-decimo-descubre-suerte-numero-cante-gordo/1003744499799_0.html",
+          "headline": "Un juez condena a 9 y 14 años de cárcel a dos de los principales difusores del bulo del Bar España",
+          "link": "https://www.elespanol.com/valencia/20261221/juez-condena-penas-anos-carcel-difusores-bulo-bar-espana-sentencia-pionera/1003744502022_0.html",
           "position": 50,
-          "focus": "Invita a consultar el historial de premios de un número concreto, enfoque en la curiosidad del lector sobre su décimo"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "¿Sabes a dónde va el dinero que te gastas en la Lotería de Navidad? Te lo contamos en un minuto",
-          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sabes-donde-va-dinero-que-te-gastas-loteria-navidad-te-contamos-un-minuto_7075614_0.html",
-          "position": 50,
-          "focus": "Explica el destino del dinero recaudado por la lotería, enfoque en la gestión y reparto de fondos"
+          "focus": "Detalla las penas concretas (9 y 14 años) para dos de los principales difusores, distinguiendo su responsabilidad del resto de acusados"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
+        "20minutos",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Piezas sobre dos hechos judiciales distintos: el recurso de amparo del ex fiscal general ante el TC, y las deficiencias detectadas por la Audiencia Provincial en la instrucción de Peinado sobre Begoña Gómez",
+      "section": "Politica",
+      "facts": [
+        "El Tribunal Constitucional descarta resolver con rapidez el recurso de amparo del ex fiscal general del Estado (El Pais)",
+        "La Audiencia Provincial señala deficiencias en los datos/sumario enviados por el juez Peinado al tribunal que juzgará a Begoña Gómez (ABC, eldiario.es)",
+        "La Audiencia Provincial pide corregir esas deficiencias (eldiario.es)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Constitucional descarta una resolución rápida del recurso de amparo del ex fiscal general del Estado",
+          "link": "https://elpais.com/espana/2026-12-21/el-constitucional-descarta-una-resolucion-rapida-del-recurso-de-amparo-del-ex-fiscal-general-del-estado.html",
+          "position": 50,
+          "focus": "Informa sobre el calendario del Constitucional respecto al amparo del ex fiscal general, sin relación directa con el caso Peinado-Gómez"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Audiencia Provincial ve «deficiencias» en los datos que el juez Peinado envió al Tribunal que juzgará a Begoña Gómez",
+          "link": "https://www.abc.es/espana/audiencia-provincial-deficiencias-datos-juez-peinado-envio-20261221123948-nt.html",
+          "position": 50,
+          "focus": "Destaca que la Audiencia detectó deficiencias en los datos enviados por Peinado, centrado en el aspecto procesal"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Audiencia Provincial ve “deficiencias” en el sumario del juez Peinado sobre Begoña Gómez y pide corregirlas",
+          "link": "https://www.eldiario.es/politica/audiencia-provincial-ve-deficiencias-sumario-juez-peinado-begona-gomez-pide-corregirlas_1_13750590.html",
+          "position": 50,
+          "focus": "Igual que ABC, añade que la Audiencia pide corregir las deficiencias, con énfasis casi idéntico"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
         "El Mundo",
-        "La Vanguardia",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "La Policía española publica la nueva lista de los 10 fugitivos más buscados, encabezada por 'El Ruso', acusado de matar a un policía",
+      "section": "Sociedad",
+      "facts": [
+        "'El Ruso' encabeza la nueva lista de los 10 fugitivos más buscados en España",
+        "'El Ruso' está acusado de matar a un policía",
+        "Según El Español, la víctima fue un subinspector de Asturias",
+        "Según 20minutos, el agente murió al explotar una bomba",
+        "Según El Mundo, la lista incluye también violadores y narcotraficantes",
+        "Según La Vanguardia, en la lista figura solo una mujer",
+        "Según El Mundo, la Policía pide colaboración ciudadana para localizar a los fugitivos"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "‘El Ruso’, asesino de un policía, encabeza la nueva lista de los 10 fugitivos más buscados",
+          "link": "https://elpais.com/espana/2026-12-21/los-10-fugitivos-mas-buscados-en-espana-de-un-acusado-de-asesinar-a-un-agente-en-oviedo-a-una-mujer-responsable-de-un-delito-de-trata.html",
+          "position": 50,
+          "focus": "Centra el titular en 'El Ruso' como asesino de un policía y su liderazgo en la lista; omite detalles sobre el resto de fugitivos"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Policía pide ayuda para atrapar a los 10 fugitivos más buscados: violadores, narcos y El Ruso",
+          "link": "https://www.elmundo.es/espana/2026/12/21/6b28db63e85eced6558b457b.html",
+          "position": 50,
+          "focus": "Pone el acento en la petición de ayuda policial y en la diversidad de perfiles (violadores, narcos) además de 'El Ruso'"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "'El Ruso' encabeza los 10 fugitivos más buscados en España con solo una mujer en la lista",
+          "link": "https://www.lavanguardia.com/vida/20261221/11713844/ruso-encabeza-10-fugitivos-mas-buscados-espana-mujer-lista.html",
+          "position": 50,
+          "focus": "Destaca el liderazgo de 'El Ruso' y añade el dato de que solo hay una mujer en la lista"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Policía sitúa a 'El Ruso', el asesino del subinspector de Asturias, entre los diez fugitivos más peligrosos de España",
+          "link": "https://www.elespanol.com/espana/20261221/policia-situa-ruso-asesino-subinspector-asturias-fugitivos-peligrosos-espana/1003744501980_0.html",
+          "position": 50,
+          "focus": "Precisa la identidad de la víctima (subinspector de Asturias) y la posición de 'El Ruso' entre los más peligrosos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El Ruso lidera la lista de los diez fugitivos más buscados en España tras matar a un agente con una bomba",
+          "link": "https://www.20minutos.es/nacional/ruso-lidera-lista-los-diez-fugitivos-mas-buscados-por-policia-espana-tras-matar-un-agente-con-una-mochila-bomba_7076039_0.html",
+          "position": 50,
+          "focus": "Resalta el método del asesinato (bomba) como elemento central junto al liderazgo de 'El Ruso' en la lista"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La OMS reporta tres casos de MERS en China, uno de ellos mortal",
+      "section": "Sociedad",
+      "facts": [
+        "Se han detectado tres casos de coronavirus MERS en China",
+        "Uno de los casos ha resultado en fallecimiento",
+        "La OMS vigila la situación",
+        "El virus MERS no se registraba en China desde hace once años"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La OMS vigila la aparición en China de tres casos de coronavirus MERS, uno de ellos fallecido",
+          "link": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
+          "position": 50,
+          "focus": "Centra el titular en la vigilancia institucional de la OMS y el balance de casos/fallecidos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El virus MERS reaparece en China once años después con tres casos y una muerte",
+          "link": "https://www.eldiario.es/sociedad/virus-mers-reaparece-china-once-anos-despues-tres-casos-muerte_1_13750197.html",
+          "position": 50,
+          "focus": "Enfatiza la reaparición temporal del virus tras once años, aportando contexto histórico"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Por qué el MERS preocupa más por su letalidad que por su contagio: claves de este tipo de coronavirus",
+          "link": "https://www.20minutos.es/salud/por-que-mers-preocupa-mas-letalidad-que-contagio-claves-tipo-coronavirus-vigila-oms_7076092_0.html",
+          "position": 50,
+          "focus": "Ofrece un enfoque explicativo sobre las características del virus (letalidad vs contagio) sin aportar cifras nuevas del brote"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Carmen Maura recibirá el Goya de Honor 2027",
+      "section": "Cultura",
+      "facts": [
+        "Carmen Maura recibirá el Goya de Honor 2027",
+        "El Mundo añade que 2027 es también el año en que la actriz opta a su quinto premio de la Academia",
+        "El País informa, en una pieza distinta, de la muerte de Juan Molina Sebastián, periodista en prácticas del diario, a los 27 años en un accidente de montaña"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Muere Juan Molina Sebastián, periodista en prácticas de EL PAÍS, a los 27 años en un accidente de montaña",
+          "link": "https://elpais.com/comunicacion/2026-12-20/muere-juan-molina-sebastian-periodista-en-practicas-de-el-pais-a-los-27-anos-en-un-accidente-de-montana.html",
+          "position": 50,
+          "focus": "Pieza sobre un hecho distinto (fallecimiento de un periodista en prácticas), no comparable con la noticia de Carmen Maura; no hay divergencia editorial posible al tratarse de sucesos distintos."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Carmen Maura recibirá el Goya de Honor 2027 en el año en el que opta a su quinto premio de la Academia",
+          "link": "https://www.elmundo.es/cultura/cine/2026/12/21/6b29093cfdddffe8338b458f.html",
+          "position": 50,
+          "focus": "Anuncia el Goya de Honor y añade el dato de que coincide con su posible quinto Goya competitivo, sin alterar el encuadre básico."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Carmen Maura recibirá el Goya de Honor 2027",
+          "link": "https://www.abc.es/play/cine/carmen-maura-recibira-goya-honor-2027-20261221122855-nt.html",
+          "position": 50,
+          "focus": "Anuncio escueto del Goya de Honor 2027, sin detalles adicionales."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Carmen Maura recibirá el Goya de Honor 2027",
+          "link": "https://www.lavanguardia.com/cultura/20261221/11713918/carmen-maura-recibira-goya-honor-2027.html",
+          "position": 50,
+          "focus": "Anuncio escueto del Goya de Honor 2027, sin detalles adicionales."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Carmen Maura recibirá el Goya de Honor 2027",
+          "link": "https://www.elespanol.com/el-cultural/cine/20261221/carmen-maura-recibira-goya-honor/1003744502100_0.html",
+          "position": 50,
+          "focus": "Anuncio escueto del Goya de Honor 2027, sin detalles adicionales."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
         "eldiario.es"
       ]
     }
