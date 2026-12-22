@@ -1,233 +1,100 @@
 {
-  "fecha": "2026-12-21T12:15:06.780071+00:00",
+  "fecha": "2026-12-22T12:00:02.838311+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "El Gobierno concede un indulto parcial al ex fiscal general Álvaro García Ortiz alegando la preservación del prestigio de la Fiscalía",
-      "section": "Politica",
-      "facts": [
-        "El Gobierno ha concedido un indulto parcial al ex fiscal general del Estado Álvaro García Ortiz",
-        "El indulto reduce su inhabilitación a un mes, según El Pais",
-        "El Gobierno justifica la medida alegando que la actuación de García Ortiz tuvo como finalidad preservar el prestigio o buen nombre de la Fiscalía",
-        "El PP ha calificado el indulto de 'vergonzoso', segun La Vanguardia",
-        "El Espanol senala que el indulto se concede invocando 'danio reputacional' y, segun ese medio, falseando los hechos probados por el Supremo"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "indulto como medida justificada (version oficial sin cuestionar)",
-        "polo_b": "indulto como medida ilegitima o cuestionable",
-        "resumen": "Los medios se dividen entre reproducir sin matices la justificacion oficial del indulto y dar espacio o enfasis a las criticas o cuestionamientos sobre su legitimidad"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-          "link": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-          "position": 35,
-          "focus": "Destaca la cita oficial 'justicia y equidad' y el dato concreto de la reduccion de la inhabilitacion a un mes; no incluye reacciones criticas"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
-          "link": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html",
-          "position": 40,
-          "focus": "Reproduce textualmente el argumento del Gobierno sobre preservar el buen nombre de la Fiscalia, sin contextualizar criticas"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "El Gobierno indulta al ex fiscal general y afirma que actuó para “preservar el prestigio” de la Fiscalía",
-          "link": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
-          "position": 40,
-          "focus": "Centra el titular en la justificacion oficial de 'preservar el prestigio', en linea con la version gubernamental"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "El PP califica de “vergonzoso” el indulto al ex fiscal general del Estado Álvaro García Ortiz",
-          "link": "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html",
-          "position": 65,
-          "focus": "Pone el foco en la reaccion critica del PP, usando el termino 'vergonzoso' como eje central de la pieza"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Sánchez indulta a García Ortiz por el \"daño reputacional\" que sufrió y falseando los hechos probados por el Supremo",
-          "link": "https://www.elespanol.com/espana/tribunales/20261221/sanchez-indulta-garcia-ortiz-dano-reputacional-sufrio-falseando-hechos-probados-supremo/1003744501614_0.html",
-          "position": 85,
-          "focus": "Ademas de citar el argumento oficial del 'danio reputacional', afirma explicitamente que el Gobierno estaria falseando los hechos probados por el Supremo, introduciendo un juicio propio sobre la legitimidad de la medida"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
-          "link": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-          "position": 40,
-          "focus": "Recoge literalmente la justificacion del Gobierno sobre preservar el prestigio del Ministerio Fiscal, sin anadir valoracion"
-        }
-      ],
-      "rango": 50,
-      "discrepancia": "media",
-      "silenciosos": [
-        "ABC"
-      ]
-    },
-    {
-      "neutral_headline": "El Gobierno concede el indulto parcial al maquinista del accidente de Angrois",
-      "section": "Politica",
-      "facts": [
-        "El Consejo de Ministros aprobó un indulto parcial para el maquinista del tren Alvia accidentado en Angrois (Santiago de Compostela)",
-        "El accidente, según El País, causó la muerte de 79 personas",
-        "Según 20minutos, el indulto permitirá al maquinista evitar entrar en prisión",
-        "Según El Español, el Gobierno justificó la medida por razones de 'justicia y equidad'",
-        "Según eldiario.es, víctimas del accidente señalaron que el problema de fondo es la seguridad ferroviaria, no si el maquinista entra en prisión"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "foco en la decision administrativa del Gobierno",
-        "polo_b": "foco en las victimas y la critica a la seguridad ferroviaria",
-        "resumen": "La mayoria de medios narra el indulto como acto de gobierno, mientras eldiario.es da voz a las victimas para cuestionar el enfoque de la noticia"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-          "link": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-          "position": 20,
-          "focus": "Informa el hecho central (indulto) y recuerda la magnitud del accidente (79 muertos), sin incluir reacciones"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
-          "link": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
-          "position": 20,
-          "focus": "Anuncia la decision inminente del Gobierno, enfoque puramente informativo sobre el acto administrativo"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "El Gobierno indulta parcialmente al maquinista del Alvia del accidente de Angrois",
-          "link": "https://www.abc.es/espana/gobierno-indulta-parcialmente-maquinista-alvia-accidente-ferroviario-20261221102136-nt.html",
-          "position": 20,
-          "focus": "Describe el hecho de forma escueta, centrado en la accion del Gobierno"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Víctimas de Angrois, tras el indulto al maquinista: \"El problema no es si entra en prisión, sino la seguridad ferroviaria\"",
-          "link": "https://www.eldiario.es/galicia/victimas-angrois-indulto-maquinista-problema-no-si-entra-prision-seguridad-ferroviaria_1_13750611.html",
-          "position": 90,
-          "focus": "Da voz a las victimas y traslada el debate hacia la seguridad ferroviaria, cuestionando que el indulto sea lo relevante"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "El Gobierno concede el indulto parcial al maquinista del Alvia de Angrois",
-          "link": "https://www.lavanguardia.com/vida/20261221/11713766/gobierno-concede-indulto-parcial-maquinista-alvia-angrois.html",
-          "position": 20,
-          "focus": "Reporta el hecho de manera neutra, igual que la mayoria de medios generalistas"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Tragedia de Angrois: El Gobierno indulta al maquinista del Alvia por razones de \"justicia y equidad\"",
-          "link": "https://www.elespanol.com/quincemil/santiago/20261221/tragedia-angrois-gobierno-indulta-maquinista-alvia-razones-justicia-equidad/1003744501853_0.html",
-          "position": 15,
-          "focus": "Incluye la justificacion oficial del Gobierno ('justicia y equidad'), reforzando la perspectiva institucional"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "El Gobierno indulta también al maquinista del Alvia del accidente en Angrois, que evitará entrar en prisión",
-          "link": "https://www.20minutos.es/nacional/gobierno-indulta-maquinista-alvia-angrois-que-evitara-entrar-prision_7076025_0.html",
-          "position": 30,
-          "focus": "Anade la consecuencia practica (evitar prision), un dato factual que enfatiza el alivio para el maquinista"
-        }
-      ],
-      "rango": 75,
-      "discrepancia": "alta",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Un juez dicta sentencia por la difusión del bulo del 'Bar España'",
+      "neutral_headline": "Resultado del Sorteo de Lotería de Navidad 2026: el número 11.076 es agraciado con el Gordo",
       "section": "Sociedad",
       "facts": [
-        "Un juez ha dictado sentencia contra los acusados de difundir el bulo conocido como 'Bar España'",
-        "El Mundo, ABC y eldiario.es señalan penas de hasta 14 años de cárcel/prisión",
-        "eldiario.es precisa que son seis los acusados condenados",
-        "El Mundo indica que el bulo vinculaba a políticos con abusos a menores",
-        "El Espanol señala penas de 9 y 14 años para dos de los principales difusores",
-        "ABC recoge la frase 'Nunca existió' referida al bulo",
-        "El Pais publica, en la misma jornada, una pieza distinta sobre medio millar de indultos concedidos, sin relación aparente con la sentencia del 'Bar España'"
+        "El número 11.076 ha resultado agraciado con el Gordo de la Lotería de Navidad 2026",
+        "El número 65.539 ha resultado agraciado con el tercer premio del sorteo",
+        "La cobertura se realiza en directo mientras se desarrolla el sorteo"
       ],
-      "tipo_divergencia": "ninguna",
+      "tipo_divergencia": "cronologica",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Un juez, un banquero, un cantaor: medio millar de indultos concedidos en tiempo de descuento",
-          "link": "https://elpais.com/espana/2026-12-21/un-juez-un-banquero-un-cantaor-medio-millar-de-indultos-concedidos-en-tiempo-de-descuento.html",
+          "headline": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
           "position": 50,
-          "focus": "Trata un hecho distinto (indultos concedidos), sin relación temática con la sentencia del bulo 'Bar España' que cubren los demás medios"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El juez condena a penas de hasta 14 años de cárcel a los acusados del bulo del 'Bar España' que vinculó a políticos con abusos a menores",
-          "link": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b290de4e9cf4afd4d8b4595.html",
-          "position": 50,
-          "focus": "Destaca la pena máxima de 14 años y el contenido del bulo (vinculación con abusos a menores), sin precisar el número de condenados"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Sentencia histórica de hasta 14 años de cárcel por el bulo del Bar España: «Nunca existió»",
-          "link": "https://www.abc.es/espana/comunidad-valenciana/sentencia-historica-anos-carcel-bulo-bar-espana-20261221120026-nt.html",
-          "position": 50,
-          "focus": "Enfatiza el carácter 'histórico' de la sentencia y cita que el bar 'nunca existió', centrándose en la pena máxima"
+          "focus": "Cobertura en directo centrada en el Gordo (11.076), sin mencionar otros premios en el titular"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "El juez condena a penas de hasta 14 años de prisión a los seis acusados que difundieron el bulo del 'Bar España'",
-          "link": "https://www.eldiario.es/comunitat-valenciana/juez-condena-penas-8-meses-14-anos-prision-seis-acusados-difundieron-bulo-bar-espana_1_13750568.html",
+          "headline": "Lotería de Navidad 2026 en directo: el 11.076, primer premio del Sorteo de El Gordo",
+          "link": "https://www.eldiario.es/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo_133_13740467.html",
           "position": 50,
-          "focus": "Precisa que son seis los acusados condenados, con penas de hasta 14 años, sin detallar el contenido del bulo"
+          "focus": "Cobertura en directo centrada en el Gordo (11.076), identificado como primer premio"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "11076, el Gordo de la Lotería de Navidad 2026",
+          "link": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html",
+          "position": 50,
+          "focus": "Anuncio directo del Gordo (11.076) sin más detalles en el titular"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Un juez condena a 9 y 14 años de cárcel a dos de los principales difusores del bulo del Bar España",
-          "link": "https://www.elespanol.com/valencia/20261221/juez-condena-penas-anos-carcel-difusores-bulo-bar-espana-sentencia-pionera/1003744502022_0.html",
+          "headline": "Comprobar Lotería de Navidad 2026 | Sorteo Extraordinario de la Lotería Nacional, el Gordo hoy en directo: 65.539, ¡Tercer premio!",
+          "link": "https://www.elespanol.com/loterias/20261222/loteria-navidad-2026-comprobar-resultados-directo-ultima-hora-sorteo-gordo-numeros-premiados-loteria-nacional-hoy/1003744503155_10.html",
           "position": 50,
-          "focus": "Detalla las penas concretas (9 y 14 años) para dos de los principales difusores, distinguiendo su responsabilidad del resto de acusados"
+          "focus": "Cobertura en directo que en el momento de publicación destaca el tercer premio (65.539), posiblemente antes de conocerse el Gordo o con foco distinto"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "11076, el Gordo de Navidad",
+          "link": "https://www.20minutos.es/nacional/loteria-navidad-directo-sorteo-gordo-comprobar-decimo-pedrea-ultimas-noticias_7071816_6.html",
+          "position": 50,
+          "focus": "Anuncio breve del Gordo (11.076) sin mencionar otros premios"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
-        "20minutos",
-        "La Vanguardia"
+        "ABC",
+        "El Mundo"
       ]
     },
     {
-      "neutral_headline": "Piezas sobre dos hechos judiciales distintos: el recurso de amparo del ex fiscal general ante el TC, y las deficiencias detectadas por la Audiencia Provincial en la instrucción de Peinado sobre Begoña Gómez",
-      "section": "Politica",
+      "neutral_headline": "El número 41078 obtiene el segundo premio de la Lotería de Navidad 2026",
+      "section": "Sociedad",
       "facts": [
-        "El Tribunal Constitucional descarta resolver con rapidez el recurso de amparo del ex fiscal general del Estado (El Pais)",
-        "La Audiencia Provincial señala deficiencias en los datos/sumario enviados por el juez Peinado al tribunal que juzgará a Begoña Gómez (ABC, eldiario.es)",
-        "La Audiencia Provincial pide corregir esas deficiencias (eldiario.es)"
+        "El número agraciado con el segundo premio es el 41078",
+        "Gran parte de ese número se vendió en Caudete (Albacete) y Tejina (Santa Cruz de Tenerife)",
+        "Según ABC, cada décimo agraciado deja 125.000 euros",
+        "Según La Vanguardia, el premio quedó repartido entre varias localidades"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El Constitucional descarta una resolución rápida del recurso de amparo del ex fiscal general del Estado",
-          "link": "https://elpais.com/espana/2026-12-21/el-constitucional-descarta-una-resolucion-rapida-del-recurso-de-amparo-del-ex-fiscal-general-del-estado.html",
+          "headline": "41078: Segundo premio de la Lotería de Navidad 2026",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/segundo-premio-de-la-loteria-de-navidad.html",
           "position": 50,
-          "focus": "Informa sobre el calendario del Constitucional respecto al amparo del ex fiscal general, sin relación directa con el caso Peinado-Gómez"
+          "focus": "Informa escuetamente del número agraciado sin más detalles"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Segundo premio de la Lotería de Navidad 2026: 41.078, vendido casi todo en Caudete (Albacete) y Tejina (Santa Cruz de Tenerife)",
+          "link": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227e82e9cf4ace558b45a3.html",
+          "position": 50,
+          "focus": "Añade los lugares de venta principales del número premiado"
         },
         {
           "outlet": "ABC",
-          "headline": "La Audiencia Provincial ve «deficiencias» en los datos que el juez Peinado envió al Tribunal que juzgará a Begoña Gómez",
-          "link": "https://www.abc.es/espana/audiencia-provincial-deficiencias-datos-juez-peinado-envio-20261221123948-nt.html",
+          "headline": "El 41078, el segundo premio: deja 125.000 euros por décimo afortunado",
+          "link": "https://www.abc.es/loteria-de-navidad/segundo-premio-loteria-navidad-2026-20261222112929-nt.html",
           "position": 50,
-          "focus": "Destaca que la Audiencia detectó deficiencias en los datos enviados por Peinado, centrado en el aspecto procesal"
+          "focus": "Detalla la cuantía económica que corresponde a cada décimo"
         },
         {
-          "outlet": "eldiario.es",
-          "headline": "La Audiencia Provincial ve “deficiencias” en el sumario del juez Peinado sobre Begoña Gómez y pide corregirlas",
-          "link": "https://www.eldiario.es/politica/audiencia-provincial-ve-deficiencias-sumario-juez-peinado-begona-gomez-pide-corregirlas_1_13750590.html",
+          "outlet": "La Vanguardia",
+          "headline": "El segundo premio de la Lotería de Navidad queda muy repartido, con el pellizco más grande en Albacete y Tenerife",
+          "link": "https://www.lavanguardia.com/loterias/20261222/11710862/41078-segundo-premio-loteria-navidad-2026.html",
           "position": 50,
-          "focus": "Igual que ABC, añade que la Audiencia pide corregir las deficiencias, con énfasis casi idéntico"
+          "focus": "Resalta que el premio quedó repartido entre distintas localidades, mencionando Albacete y Tenerife como las más beneficiadas"
         }
       ],
       "rango": 0,
@@ -235,162 +102,355 @@
       "silenciosos": [
         "20minutos",
         "El Espanol",
-        "El Mundo",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "La Policía española publica la nueva lista de los 10 fugitivos más buscados, encabezada por 'El Ruso', acusado de matar a un policía",
-      "section": "Sociedad",
-      "facts": [
-        "'El Ruso' encabeza la nueva lista de los 10 fugitivos más buscados en España",
-        "'El Ruso' está acusado de matar a un policía",
-        "Según El Español, la víctima fue un subinspector de Asturias",
-        "Según 20minutos, el agente murió al explotar una bomba",
-        "Según El Mundo, la lista incluye también violadores y narcotraficantes",
-        "Según La Vanguardia, en la lista figura solo una mujer",
-        "Según El Mundo, la Policía pide colaboración ciudadana para localizar a los fugitivos"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "‘El Ruso’, asesino de un policía, encabeza la nueva lista de los 10 fugitivos más buscados",
-          "link": "https://elpais.com/espana/2026-12-21/los-10-fugitivos-mas-buscados-en-espana-de-un-acusado-de-asesinar-a-un-agente-en-oviedo-a-una-mujer-responsable-de-un-delito-de-trata.html",
-          "position": 50,
-          "focus": "Centra el titular en 'El Ruso' como asesino de un policía y su liderazgo en la lista; omite detalles sobre el resto de fugitivos"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "La Policía pide ayuda para atrapar a los 10 fugitivos más buscados: violadores, narcos y El Ruso",
-          "link": "https://www.elmundo.es/espana/2026/12/21/6b28db63e85eced6558b457b.html",
-          "position": 50,
-          "focus": "Pone el acento en la petición de ayuda policial y en la diversidad de perfiles (violadores, narcos) además de 'El Ruso'"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "'El Ruso' encabeza los 10 fugitivos más buscados en España con solo una mujer en la lista",
-          "link": "https://www.lavanguardia.com/vida/20261221/11713844/ruso-encabeza-10-fugitivos-mas-buscados-espana-mujer-lista.html",
-          "position": 50,
-          "focus": "Destaca el liderazgo de 'El Ruso' y añade el dato de que solo hay una mujer en la lista"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La Policía sitúa a 'El Ruso', el asesino del subinspector de Asturias, entre los diez fugitivos más peligrosos de España",
-          "link": "https://www.elespanol.com/espana/20261221/policia-situa-ruso-asesino-subinspector-asturias-fugitivos-peligrosos-espana/1003744501980_0.html",
-          "position": 50,
-          "focus": "Precisa la identidad de la víctima (subinspector de Asturias) y la posición de 'El Ruso' entre los más peligrosos"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "El Ruso lidera la lista de los diez fugitivos más buscados en España tras matar a un agente con una bomba",
-          "link": "https://www.20minutos.es/nacional/ruso-lidera-lista-los-diez-fugitivos-mas-buscados-por-policia-espana-tras-matar-un-agente-con-una-mochila-bomba_7076039_0.html",
-          "position": 50,
-          "focus": "Resalta el método del asesinato (bomba) como elemento central junto al liderazgo de 'El Ruso' en la lista"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "La OMS reporta tres casos de MERS en China, uno de ellos mortal",
+      "neutral_headline": "Los cuartos premios del Sorteo de Navidad 2026 son el 83256 y el 63042",
       "section": "Sociedad",
       "facts": [
-        "Se han detectado tres casos de coronavirus MERS en China",
-        "Uno de los casos ha resultado en fallecimiento",
-        "La OMS vigila la situación",
-        "El virus MERS no se registraba en China desde hace once años"
+        "Los cuartos premios del Sorteo de Navidad 2026 son el 83256 y el 63042",
+        "Los premios se repartieron por distintos puntos de España"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "La OMS vigila la aparición en China de tres casos de coronavirus MERS, uno de ellos fallecido",
-          "link": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
+          "headline": "Los cuartos premios del Sorteo de Navidad 2026: 83256 y 63042",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/los-cuartos-premios-del-sorteo-de-navidad.html",
           "position": 50,
-          "focus": "Centra el titular en la vigilancia institucional de la OMS y el balance de casos/fallecidos"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "El virus MERS reaparece en China once años después con tres casos y una muerte",
-          "link": "https://www.eldiario.es/sociedad/virus-mers-reaparece-china-once-anos-despues-tres-casos-muerte_1_13750197.html",
-          "position": 50,
-          "focus": "Enfatiza la reaparición temporal del virus tras once años, aportando contexto histórico"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Por qué el MERS preocupa más por su letalidad que por su contagio: claves de este tipo de coronavirus",
-          "link": "https://www.20minutos.es/salud/por-que-mers-preocupa-mas-letalidad-que-contagio-claves-tipo-coronavirus-vigila-oms_7076092_0.html",
-          "position": 50,
-          "focus": "Ofrece un enfoque explicativo sobre las características del virus (letalidad vs contagio) sin aportar cifras nuevas del brote"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
-        "El Espanol",
-        "El Mundo",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "Carmen Maura recibirá el Goya de Honor 2027",
-      "section": "Cultura",
-      "facts": [
-        "Carmen Maura recibirá el Goya de Honor 2027",
-        "El Mundo añade que 2027 es también el año en que la actriz opta a su quinto premio de la Academia",
-        "El País informa, en una pieza distinta, de la muerte de Juan Molina Sebastián, periodista en prácticas del diario, a los 27 años en un accidente de montaña"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Muere Juan Molina Sebastián, periodista en prácticas de EL PAÍS, a los 27 años en un accidente de montaña",
-          "link": "https://elpais.com/comunicacion/2026-12-20/muere-juan-molina-sebastian-periodista-en-practicas-de-el-pais-a-los-27-anos-en-un-accidente-de-montana.html",
-          "position": 50,
-          "focus": "Pieza sobre un hecho distinto (fallecimiento de un periodista en prácticas), no comparable con la noticia de Carmen Maura; no hay divergencia editorial posible al tratarse de sucesos distintos."
+          "focus": "Informa los dos numeros de los cuartos premios sin detalles adicionales"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Carmen Maura recibirá el Goya de Honor 2027 en el año en el que opta a su quinto premio de la Academia",
-          "link": "https://www.elmundo.es/cultura/cine/2026/12/21/6b29093cfdddffe8338b458f.html",
+          "headline": "Cuartos premios de la Lotería de Navidad 2026: 63.042 y 83.256 reparten millones por toda España",
+          "link": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b228ca2e85eceec538b457b.html",
           "position": 50,
-          "focus": "Anuncia el Goya de Honor y añade el dato de que coincide con su posible quinto Goya competitivo, sin alterar el encuadre básico."
+          "focus": "Informa los numeros y menciona el reparto de millones por toda España"
         },
         {
           "outlet": "ABC",
-          "headline": "Carmen Maura recibirá el Goya de Honor 2027",
-          "link": "https://www.abc.es/play/cine/carmen-maura-recibira-goya-honor-2027-20261221122855-nt.html",
+          "headline": "El 83256 y el 63042, los cuartos premios, muy repartidos por todo el país",
+          "link": "https://www.abc.es/loteria-de-navidad/todos-cuartos-premios-loteria-navidad-2026-20261222115836-nt.html",
           "position": 50,
-          "focus": "Anuncio escueto del Goya de Honor 2027, sin detalles adicionales."
+          "focus": "Informa los numeros y destaca que estan muy repartidos por el pais"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Carmen Maura recibirá el Goya de Honor 2027",
-          "link": "https://www.lavanguardia.com/cultura/20261221/11713918/carmen-maura-recibira-goya-honor-2027.html",
+          "headline": "83256 y 63042, los cuartos premios de la Lotería de Navidad 2026",
+          "link": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html",
           "position": 50,
-          "focus": "Anuncio escueto del Goya de Honor 2027, sin detalles adicionales."
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Carmen Maura recibirá el Goya de Honor 2027",
-          "link": "https://www.elespanol.com/el-cultural/cine/20261221/carmen-maura-recibira-goya-honor/1003744502100_0.html",
-          "position": 50,
-          "focus": "Anuncio escueto del Goya de Honor 2027, sin detalles adicionales."
+          "focus": "Informa los dos numeros de los cuartos premios sin detalles adicionales"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
         "20minutos",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El Supremo confirma la condena a Luis Rubiales por agresión sexual tras el beso no consentido a Jenni Hermoso",
+      "section": "Deportes",
+      "facts": [
+        "El Tribunal Supremo confirmó/ratificó la condena a Luis Rubiales",
+        "La condena es por un delito de agresión sexual",
+        "El hecho juzgado es un beso no consentido a Jenni Hermoso",
+        "El beso se produjo tras la final del Mundial femenino"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+          "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+          "position": 50,
+          "focus": "Destaca la confirmación de la condena y el término 'beso no consentido'; no usa explícitamente 'agresión sexual' en el titular aunque es la base del fallo."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenny Hermoso en la final del Mundial",
+          "link": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html",
+          "position": 50,
+          "focus": "Usa 'ratifica' y menciona explícitamente 'agresión sexual' junto con el contexto de la final del Mundial."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Supremo ratifica la condena por agresión sexual a Luis Rubiales por el beso a Jenni Hermoso",
+          "link": "https://www.abc.es/deportes/supremo-ratifica-condena-luis-rubiales-beso-jenni-20261222123430-nt.html",
+          "position": 50,
+          "focus": "Centra el titular en la ratificación de la condena por agresión sexual, con foco en Rubiales como sujeto principal."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Supremo confirma que el beso que Rubiales impuso a Jenni Hermoso fue una agresión sexual",
+          "link": "https://www.eldiario.es/politica/supremo-confirma-beso-rubiales-impuso-jenni-hermoso-agresion-sexual_1_13735920.html",
+          "position": 50,
+          "focus": "Enfatiza que el Supremo confirma la calificación legal del beso como agresión sexual, resaltando el carácter impuesto del acto."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Supremo confirma la condena a Rubiales por el beso en la boca no consentido a Jenni Hermoso: fue agresión sexual",
+          "link": "https://www.elespanol.com/espana/tribunales/20261222/supremo-confirma-condena-rubiales-beso-boca-no-consentido-jenni-hermoso-agresion-sexual/1003744503327_0.html",
+          "position": 50,
+          "focus": "Detalla que el beso fue en la boca y no consentido, reforzando la calificación de agresión sexual."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual por el beso a Jenni Hermoso",
+          "link": "https://www.20minutos.es/deportes/futbol/supremo-ratifica-condena-luis-rubiales-por-agresion-sexual-por-beso-jenni-hermoso_7076688_0.html",
+          "position": 50,
+          "focus": "Combina 'ratifica' con la calificación de agresión sexual, foco similar a los demás medios sin matices adicionales."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Sánchez concede un indulto al exfiscal general García Ortiz, que genera reacciones en el Supremo",
+      "section": "Politica",
+      "facts": [
+        "Se ha concedido un indulto a García Ortiz",
+        "El hecho ocurre en un contexto de traspaso de poderes",
+        "Hay reacciones de indignación en el Supremo, con declaraciones como \"es una aberración\"",
+        "El indulto es calificado por La Vanguardia como simbólico"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "crítica/rechazo institucional al indulto",
+        "polo_b": "lectura como gesto político estratégico de Sánchez",
+        "resumen": "los medios difieren en si enfatizan el rechazo judicial al indulto o lo presentan como una jugada política de Sánchez"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
+          "link": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+          "position": 50,
+          "focus": "describe el efecto del indulto como fuente de tensión política, sin tomar partido explícito sobre su legitimidad"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+          "link": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
+          "position": 15,
+          "focus": "centra el titular en la reacción crítica del Supremo, citando textualmente la calificación de 'aberración', lo que adopta el polo de rechazo institucional"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
+          "link": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html",
+          "position": 60,
+          "focus": "pone el foco en Sánchez como protagonista y en el indulto como mensaje político simbólico, minimizando la reacción judicial"
+        }
+      ],
+      "rango": 45,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "PNV y Junts anuncian que votarán a favor de prorrogar el impuesto a la banca",
+      "section": "Politica",
+      "facts": [
+        "PNV y Junts votarán a favor de prorrogar el impuesto a la banca",
+        "eldiario.es especifica que la prórroga sería durante 2027",
+        "El Mundo menciona que también se prorroga el alivio fiscal a los autónomos",
+        "El Mundo señala un plazo vinculado al 29-N",
+        "El Español describe el Gobierno como 'en funciones'"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "voto puntual sobre una medida fiscal",
+        "polo_b": "respaldo político al Gobierno en funciones",
+        "resumen": "Mientras unos medios describen el hecho como un voto técnico sobre el impuesto a la banca, otros lo enmarcan como un respaldo político más amplio al Gobierno."
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
+          "link": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
+          "position": 35,
+          "focus": "Destaca que PNV y Junts 'salvan' tanto el impuesto como el alivio a los autónomos, enfatizando el riesgo previo de las medidas; omite el contexto de gobierno en funciones."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "PNV y Junts confirman que votarán a favor de prorrogar el impuesto a la banca durante 2027",
+          "link": "https://www.eldiario.es/economia/pnv-junts-confirman-votaran-favor-prorrogar-impuesto-banca-durante-2027_1_13751754.html",
+          "position": 50,
+          "focus": "Se limita a confirmar el voto y precisa que la prórroga sería para 2027, sin añadir lectura política adicional."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca",
+          "link": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html",
+          "position": 50,
+          "focus": "Informa de manera escueta sobre el sentido del voto, sin enmarcarlo en un contexto político más amplio."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El PNV y Junts apoyan al Gobierno en funciones y votan a favor de prorrogar el impuesto a la banca",
+          "link": "https://www.elespanol.com/invertia/empresas/banca/20261222/pnv-mantiene-apoyo-gobierno-votara-favor-prorrogar-impuesto-banca/1003744503229_0.html",
+          "position": 65,
+          "focus": "Enmarca el voto como parte de un apoyo más general de PNV y Junts al Gobierno en funciones, ampliando el alcance político del hecho."
+        }
+      ],
+      "rango": 30,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "Condenan a 24 años de prisión al autor del asesinato de Dana Leonte",
+      "section": "Sociedad",
+      "facts": [
+        "El Pais y El Mundo: la condena es de 24 años de prision",
+        "El Pais y El Mundo: el condenado es identificado como Sergio Ruiz, novio de Dana Leonte",
+        "El Pais y El Mundo: se le condena por asesinar a Dana Leonte y ocultar su cuerpo",
+        "El Espanol: identifica al autor como Oscar Freire",
+        "El Espanol: describe que estrangulo a su expareja y apunalo a un amigo",
+        "El Espanol: senala que la agresion ocurrio tras grabarlos en actitud intima",
+        "El Espanol: caracteriza el episodio como '15 minutos de ira'"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "relato judicial centrado en la condena",
+        "polo_b": "relato narrativo centrado en el crimen y sus detalles",
+        "resumen": "Unos medios enfatizan el fallo judicial y la pena impuesta, mientras otro reconstruye de forma detallada y emocional el crimen mismo"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
+          "link": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
+          "position": 5,
+          "focus": "Destaca la sentencia y la pena de prision, con enfoque judicial; omite detalles del crimen"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+          "link": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+          "position": 5,
+          "focus": "Igual que El Pais, centra el titular en la condena judicial, sin entrar en detalles del hecho"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Los 15 minutos de ira de Óscar Freire: estranguló a su expareja y apuñaló a su amigo después de grabarlos en \"actitud íntima\"",
+          "link": "https://www.elespanol.com/reportajes/20261222/minutos-ira-oscar-freire-estrangulo-expareja-apunalo-amigo-despues-grabarlos-actitud-intima/1003744502340_0.html",
+          "position": 95,
+          "focus": "Se centra en la narrativa del crimen, con detalles morbosos y emocionales (estrangulamiento, apunalamiento, grabacion intima), omitiendo la condena"
+        }
+      ],
+      "rango": 90,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Sorteo de la Lotería de Navidad 2026: imágenes, premios y seguimiento en directo",
+      "section": "Sociedad",
+      "facts": [
+        "Se celebra el sorteo de la Lotería de Navidad 2026",
+        "El sorteo se emite desde el Teatro Real",
+        "Se han repartido grandes premios, incluido el Gordo, en distintas localizaciones"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El sorteo de la Lotería de Navidad 2026, en imágenes",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/el-sorteo-de-la-loteria-de-navidad-en-imagenes.html",
+          "position": 50,
+          "focus": "Cobertura gráfica del sorteo mediante imágenes del evento"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El mapa de los premios: ¿dónde ha tocado la Lotería?",
+          "link": "https://www.abc.es/loteria-de-navidad/mapa-premios-loteria-navidad-2026-tocado-grandes-20261222093758-nt.html",
+          "position": 50,
+          "focus": "Localización geográfica de los premios repartidos"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Mapa de la Lotería de Navidad 2026: dónde ha caído el Gordo y el resto de grandes premios del sorteo",
+          "link": "https://www.elespanol.com/loterias/20261222/mapa-loteria-navidad-cae-gordo-resto-grandes-premios-sorteo/1003744499567_0.html",
+          "position": 50,
+          "focus": "Mapa de dónde ha caído el Gordo y otros grandes premios"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Sigue en directo la señal del sorteo desde el Teatro Real",
+          "link": "https://www.20minutos.es/loterias/loteria-navidad/directo-desde-teatro-real-te-mostramos-todos-los-entresijos-loteria-navidad-cola-los-disfrazados-los-preparativos_7076243_0.html",
+          "position": 50,
+          "focus": "Seguimiento en directo de la señal del sorteo desde el Teatro Real"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Distintas historias relacionadas con la Lotería de Navidad",
+      "section": "Sociedad",
+      "facts": [
+        "El Pais recopila datos sobre que hacen los premiados del Gordo",
+        "ABC relata una pedida de mano ocurrida durante la celebracion del sorteo",
+        "El Espanol describe la situacion en Villamanin un ano despues de que le tocara el Gordo, señalando que no se vendio ninguna papeleta alli"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
+          "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html",
+          "position": 50,
+          "focus": "Se centra en patrones generales de comportamiento de los ganadores del Gordo segun datos, sin referirse a un suceso concreto del dia"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Una pedida de mano eclipsa la Lotería: «Sabía que me quería casar con ella»",
+          "link": "https://www.abc.es/loteria-de-navidad/sorteo-une-pedida-mano-disfraces-protagoniza-sorteo-20261222122632-nt.html",
+          "position": 50,
+          "focus": "Destaca una anecdota personal (una pedida de mano) ocurrida en el contexto del sorteo, dejando en segundo plano el resultado del Gordo"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La herida abierta de Villamanín un año después del Gordo: sospechas, rencores vecinales y ni una sola papeleta vendida",
+          "link": "https://www.elespanol.com/reportajes/20261222/herida-abierta-villamanin-ano-despues-gordo-sospechas-rencores-vecinales-sola-papeleta-vendida/1003744502932_0.html",
+          "position": 50,
+          "focus": "Se enfoca en las consecuencias sociales en Villamanin un ano despues de que le tocara el Gordo, señalando que no hubo papeletas vendidas alli, un hecho distinto al sorteo actual"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "La Vanguardia",
         "eldiario.es"
       ]
     }

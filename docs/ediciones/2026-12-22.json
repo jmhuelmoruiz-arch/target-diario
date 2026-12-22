@@ -1,0 +1,458 @@
+{
+  "fecha": "2026-12-22T12:00:02.838311+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Resultado del Sorteo de Lotería de Navidad 2026: el número 11.076 es agraciado con el Gordo",
+      "section": "Sociedad",
+      "facts": [
+        "El número 11.076 ha resultado agraciado con el Gordo de la Lotería de Navidad 2026",
+        "El número 65.539 ha resultado agraciado con el tercer premio del sorteo",
+        "La cobertura se realiza en directo mientras se desarrolla el sorteo"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+          "position": 50,
+          "focus": "Cobertura en directo centrada en el Gordo (11.076), sin mencionar otros premios en el titular"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Lotería de Navidad 2026 en directo: el 11.076, primer premio del Sorteo de El Gordo",
+          "link": "https://www.eldiario.es/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo_133_13740467.html",
+          "position": 50,
+          "focus": "Cobertura en directo centrada en el Gordo (11.076), identificado como primer premio"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "11076, el Gordo de la Lotería de Navidad 2026",
+          "link": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html",
+          "position": 50,
+          "focus": "Anuncio directo del Gordo (11.076) sin más detalles en el titular"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Comprobar Lotería de Navidad 2026 | Sorteo Extraordinario de la Lotería Nacional, el Gordo hoy en directo: 65.539, ¡Tercer premio!",
+          "link": "https://www.elespanol.com/loterias/20261222/loteria-navidad-2026-comprobar-resultados-directo-ultima-hora-sorteo-gordo-numeros-premiados-loteria-nacional-hoy/1003744503155_10.html",
+          "position": 50,
+          "focus": "Cobertura en directo que en el momento de publicación destaca el tercer premio (65.539), posiblemente antes de conocerse el Gordo o con foco distinto"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "11076, el Gordo de Navidad",
+          "link": "https://www.20minutos.es/nacional/loteria-navidad-directo-sorteo-gordo-comprobar-decimo-pedrea-ultimas-noticias_7071816_6.html",
+          "position": 50,
+          "focus": "Anuncio breve del Gordo (11.076) sin mencionar otros premios"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "El número 41078 obtiene el segundo premio de la Lotería de Navidad 2026",
+      "section": "Sociedad",
+      "facts": [
+        "El número agraciado con el segundo premio es el 41078",
+        "Gran parte de ese número se vendió en Caudete (Albacete) y Tejina (Santa Cruz de Tenerife)",
+        "Según ABC, cada décimo agraciado deja 125.000 euros",
+        "Según La Vanguardia, el premio quedó repartido entre varias localidades"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "41078: Segundo premio de la Lotería de Navidad 2026",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/segundo-premio-de-la-loteria-de-navidad.html",
+          "position": 50,
+          "focus": "Informa escuetamente del número agraciado sin más detalles"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Segundo premio de la Lotería de Navidad 2026: 41.078, vendido casi todo en Caudete (Albacete) y Tejina (Santa Cruz de Tenerife)",
+          "link": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227e82e9cf4ace558b45a3.html",
+          "position": 50,
+          "focus": "Añade los lugares de venta principales del número premiado"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El 41078, el segundo premio: deja 125.000 euros por décimo afortunado",
+          "link": "https://www.abc.es/loteria-de-navidad/segundo-premio-loteria-navidad-2026-20261222112929-nt.html",
+          "position": 50,
+          "focus": "Detalla la cuantía económica que corresponde a cada décimo"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El segundo premio de la Lotería de Navidad queda muy repartido, con el pellizco más grande en Albacete y Tenerife",
+          "link": "https://www.lavanguardia.com/loterias/20261222/11710862/41078-segundo-premio-loteria-navidad-2026.html",
+          "position": 50,
+          "focus": "Resalta que el premio quedó repartido entre distintas localidades, mencionando Albacete y Tenerife como las más beneficiadas"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Los cuartos premios del Sorteo de Navidad 2026 son el 83256 y el 63042",
+      "section": "Sociedad",
+      "facts": [
+        "Los cuartos premios del Sorteo de Navidad 2026 son el 83256 y el 63042",
+        "Los premios se repartieron por distintos puntos de España"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Los cuartos premios del Sorteo de Navidad 2026: 83256 y 63042",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/los-cuartos-premios-del-sorteo-de-navidad.html",
+          "position": 50,
+          "focus": "Informa los dos numeros de los cuartos premios sin detalles adicionales"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Cuartos premios de la Lotería de Navidad 2026: 63.042 y 83.256 reparten millones por toda España",
+          "link": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b228ca2e85eceec538b457b.html",
+          "position": 50,
+          "focus": "Informa los numeros y menciona el reparto de millones por toda España"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El 83256 y el 63042, los cuartos premios, muy repartidos por todo el país",
+          "link": "https://www.abc.es/loteria-de-navidad/todos-cuartos-premios-loteria-navidad-2026-20261222115836-nt.html",
+          "position": 50,
+          "focus": "Informa los numeros y destaca que estan muy repartidos por el pais"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "83256 y 63042, los cuartos premios de la Lotería de Navidad 2026",
+          "link": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html",
+          "position": 50,
+          "focus": "Informa los dos numeros de los cuartos premios sin detalles adicionales"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El Supremo confirma la condena a Luis Rubiales por agresión sexual tras el beso no consentido a Jenni Hermoso",
+      "section": "Deportes",
+      "facts": [
+        "El Tribunal Supremo confirmó/ratificó la condena a Luis Rubiales",
+        "La condena es por un delito de agresión sexual",
+        "El hecho juzgado es un beso no consentido a Jenni Hermoso",
+        "El beso se produjo tras la final del Mundial femenino"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+          "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+          "position": 50,
+          "focus": "Destaca la confirmación de la condena y el término 'beso no consentido'; no usa explícitamente 'agresión sexual' en el titular aunque es la base del fallo."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenny Hermoso en la final del Mundial",
+          "link": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html",
+          "position": 50,
+          "focus": "Usa 'ratifica' y menciona explícitamente 'agresión sexual' junto con el contexto de la final del Mundial."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Supremo ratifica la condena por agresión sexual a Luis Rubiales por el beso a Jenni Hermoso",
+          "link": "https://www.abc.es/deportes/supremo-ratifica-condena-luis-rubiales-beso-jenni-20261222123430-nt.html",
+          "position": 50,
+          "focus": "Centra el titular en la ratificación de la condena por agresión sexual, con foco en Rubiales como sujeto principal."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Supremo confirma que el beso que Rubiales impuso a Jenni Hermoso fue una agresión sexual",
+          "link": "https://www.eldiario.es/politica/supremo-confirma-beso-rubiales-impuso-jenni-hermoso-agresion-sexual_1_13735920.html",
+          "position": 50,
+          "focus": "Enfatiza que el Supremo confirma la calificación legal del beso como agresión sexual, resaltando el carácter impuesto del acto."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Supremo confirma la condena a Rubiales por el beso en la boca no consentido a Jenni Hermoso: fue agresión sexual",
+          "link": "https://www.elespanol.com/espana/tribunales/20261222/supremo-confirma-condena-rubiales-beso-boca-no-consentido-jenni-hermoso-agresion-sexual/1003744503327_0.html",
+          "position": 50,
+          "focus": "Detalla que el beso fue en la boca y no consentido, reforzando la calificación de agresión sexual."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual por el beso a Jenni Hermoso",
+          "link": "https://www.20minutos.es/deportes/futbol/supremo-ratifica-condena-luis-rubiales-por-agresion-sexual-por-beso-jenni-hermoso_7076688_0.html",
+          "position": 50,
+          "focus": "Combina 'ratifica' con la calificación de agresión sexual, foco similar a los demás medios sin matices adicionales."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Sánchez concede un indulto al exfiscal general García Ortiz, que genera reacciones en el Supremo",
+      "section": "Politica",
+      "facts": [
+        "Se ha concedido un indulto a García Ortiz",
+        "El hecho ocurre en un contexto de traspaso de poderes",
+        "Hay reacciones de indignación en el Supremo, con declaraciones como \"es una aberración\"",
+        "El indulto es calificado por La Vanguardia como simbólico"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "crítica/rechazo institucional al indulto",
+        "polo_b": "lectura como gesto político estratégico de Sánchez",
+        "resumen": "los medios difieren en si enfatizan el rechazo judicial al indulto o lo presentan como una jugada política de Sánchez"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
+          "link": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+          "position": 50,
+          "focus": "describe el efecto del indulto como fuente de tensión política, sin tomar partido explícito sobre su legitimidad"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+          "link": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
+          "position": 15,
+          "focus": "centra el titular en la reacción crítica del Supremo, citando textualmente la calificación de 'aberración', lo que adopta el polo de rechazo institucional"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
+          "link": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html",
+          "position": 60,
+          "focus": "pone el foco en Sánchez como protagonista y en el indulto como mensaje político simbólico, minimizando la reacción judicial"
+        }
+      ],
+      "rango": 45,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "PNV y Junts anuncian que votarán a favor de prorrogar el impuesto a la banca",
+      "section": "Politica",
+      "facts": [
+        "PNV y Junts votarán a favor de prorrogar el impuesto a la banca",
+        "eldiario.es especifica que la prórroga sería durante 2027",
+        "El Mundo menciona que también se prorroga el alivio fiscal a los autónomos",
+        "El Mundo señala un plazo vinculado al 29-N",
+        "El Español describe el Gobierno como 'en funciones'"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "voto puntual sobre una medida fiscal",
+        "polo_b": "respaldo político al Gobierno en funciones",
+        "resumen": "Mientras unos medios describen el hecho como un voto técnico sobre el impuesto a la banca, otros lo enmarcan como un respaldo político más amplio al Gobierno."
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
+          "link": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
+          "position": 35,
+          "focus": "Destaca que PNV y Junts 'salvan' tanto el impuesto como el alivio a los autónomos, enfatizando el riesgo previo de las medidas; omite el contexto de gobierno en funciones."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "PNV y Junts confirman que votarán a favor de prorrogar el impuesto a la banca durante 2027",
+          "link": "https://www.eldiario.es/economia/pnv-junts-confirman-votaran-favor-prorrogar-impuesto-banca-durante-2027_1_13751754.html",
+          "position": 50,
+          "focus": "Se limita a confirmar el voto y precisa que la prórroga sería para 2027, sin añadir lectura política adicional."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca",
+          "link": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html",
+          "position": 50,
+          "focus": "Informa de manera escueta sobre el sentido del voto, sin enmarcarlo en un contexto político más amplio."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El PNV y Junts apoyan al Gobierno en funciones y votan a favor de prorrogar el impuesto a la banca",
+          "link": "https://www.elespanol.com/invertia/empresas/banca/20261222/pnv-mantiene-apoyo-gobierno-votara-favor-prorrogar-impuesto-banca/1003744503229_0.html",
+          "position": 65,
+          "focus": "Enmarca el voto como parte de un apoyo más general de PNV y Junts al Gobierno en funciones, ampliando el alcance político del hecho."
+        }
+      ],
+      "rango": 30,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "Condenan a 24 años de prisión al autor del asesinato de Dana Leonte",
+      "section": "Sociedad",
+      "facts": [
+        "El Pais y El Mundo: la condena es de 24 años de prision",
+        "El Pais y El Mundo: el condenado es identificado como Sergio Ruiz, novio de Dana Leonte",
+        "El Pais y El Mundo: se le condena por asesinar a Dana Leonte y ocultar su cuerpo",
+        "El Espanol: identifica al autor como Oscar Freire",
+        "El Espanol: describe que estrangulo a su expareja y apunalo a un amigo",
+        "El Espanol: senala que la agresion ocurrio tras grabarlos en actitud intima",
+        "El Espanol: caracteriza el episodio como '15 minutos de ira'"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "relato judicial centrado en la condena",
+        "polo_b": "relato narrativo centrado en el crimen y sus detalles",
+        "resumen": "Unos medios enfatizan el fallo judicial y la pena impuesta, mientras otro reconstruye de forma detallada y emocional el crimen mismo"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
+          "link": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
+          "position": 5,
+          "focus": "Destaca la sentencia y la pena de prision, con enfoque judicial; omite detalles del crimen"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+          "link": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
+          "position": 5,
+          "focus": "Igual que El Pais, centra el titular en la condena judicial, sin entrar en detalles del hecho"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Los 15 minutos de ira de Óscar Freire: estranguló a su expareja y apuñaló a su amigo después de grabarlos en \"actitud íntima\"",
+          "link": "https://www.elespanol.com/reportajes/20261222/minutos-ira-oscar-freire-estrangulo-expareja-apunalo-amigo-despues-grabarlos-actitud-intima/1003744502340_0.html",
+          "position": 95,
+          "focus": "Se centra en la narrativa del crimen, con detalles morbosos y emocionales (estrangulamiento, apunalamiento, grabacion intima), omitiendo la condena"
+        }
+      ],
+      "rango": 90,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Sorteo de la Lotería de Navidad 2026: imágenes, premios y seguimiento en directo",
+      "section": "Sociedad",
+      "facts": [
+        "Se celebra el sorteo de la Lotería de Navidad 2026",
+        "El sorteo se emite desde el Teatro Real",
+        "Se han repartido grandes premios, incluido el Gordo, en distintas localizaciones"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El sorteo de la Lotería de Navidad 2026, en imágenes",
+          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/el-sorteo-de-la-loteria-de-navidad-en-imagenes.html",
+          "position": 50,
+          "focus": "Cobertura gráfica del sorteo mediante imágenes del evento"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El mapa de los premios: ¿dónde ha tocado la Lotería?",
+          "link": "https://www.abc.es/loteria-de-navidad/mapa-premios-loteria-navidad-2026-tocado-grandes-20261222093758-nt.html",
+          "position": 50,
+          "focus": "Localización geográfica de los premios repartidos"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Mapa de la Lotería de Navidad 2026: dónde ha caído el Gordo y el resto de grandes premios del sorteo",
+          "link": "https://www.elespanol.com/loterias/20261222/mapa-loteria-navidad-cae-gordo-resto-grandes-premios-sorteo/1003744499567_0.html",
+          "position": 50,
+          "focus": "Mapa de dónde ha caído el Gordo y otros grandes premios"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Sigue en directo la señal del sorteo desde el Teatro Real",
+          "link": "https://www.20minutos.es/loterias/loteria-navidad/directo-desde-teatro-real-te-mostramos-todos-los-entresijos-loteria-navidad-cola-los-disfrazados-los-preparativos_7076243_0.html",
+          "position": 50,
+          "focus": "Seguimiento en directo de la señal del sorteo desde el Teatro Real"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Distintas historias relacionadas con la Lotería de Navidad",
+      "section": "Sociedad",
+      "facts": [
+        "El Pais recopila datos sobre que hacen los premiados del Gordo",
+        "ABC relata una pedida de mano ocurrida durante la celebracion del sorteo",
+        "El Espanol describe la situacion en Villamanin un ano despues de que le tocara el Gordo, señalando que no se vendio ninguna papeleta alli"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
+          "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html",
+          "position": 50,
+          "focus": "Se centra en patrones generales de comportamiento de los ganadores del Gordo segun datos, sin referirse a un suceso concreto del dia"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Una pedida de mano eclipsa la Lotería: «Sabía que me quería casar con ella»",
+          "link": "https://www.abc.es/loteria-de-navidad/sorteo-une-pedida-mano-disfraces-protagoniza-sorteo-20261222122632-nt.html",
+          "position": 50,
+          "focus": "Destaca una anecdota personal (una pedida de mano) ocurrida en el contexto del sorteo, dejando en segundo plano el resultado del Gordo"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La herida abierta de Villamanín un año después del Gordo: sospechas, rencores vecinales y ni una sola papeleta vendida",
+          "link": "https://www.elespanol.com/reportajes/20261222/herida-abierta-villamanin-ano-despues-gordo-sospechas-rencores-vecinales-sola-papeleta-vendida/1003744502932_0.html",
+          "position": 50,
+          "focus": "Se enfoca en las consecuencias sociales en Villamanin un ano despues de que le tocara el Gordo, señalando que no hubo papeletas vendidas alli, un hecho distinto al sorteo actual"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
