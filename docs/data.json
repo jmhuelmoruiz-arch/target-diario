@@ -1,52 +1,54 @@
 {
-  "fecha": "2026-12-22T12:00:02.838311+00:00",
+  "fecha": "2026-12-23T11:46:15.898410+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "Resultado del Sorteo de Lotería de Navidad 2026: el número 11.076 es agraciado con el Gordo",
-      "section": "Sociedad",
+      "neutral_headline": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso con los votos de PP y Vox",
+      "section": "Politica",
       "facts": [
-        "El número 11.076 ha resultado agraciado con el Gordo de la Lotería de Navidad 2026",
-        "El número 65.539 ha resultado agraciado con el tercer premio del sorteo",
-        "La cobertura se realiza en directo mientras se desarrolla el sorteo"
+        "Cayetana Álvarez de Toledo fue elegida presidenta del Congreso de los Diputados",
+        "Obtuvo el apoyo de los votos de PP y Vox",
+        "Se celebró la sesión constitutiva de las Cortes Generales (Congreso y Senado)",
+        "El PSOE y los nacionalistas acatarán la Constitución en las lenguas cooficiales",
+        "Micaela Millán y Francina Armengol serán vicepresidentas primera y segunda del Congreso"
       ],
-      "tipo_divergencia": "cronologica",
+      "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
-          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+          "headline": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
+          "link": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
           "position": 50,
-          "focus": "Cobertura en directo centrada en el Gordo (11.076), sin mencionar otros premios en el titular"
+          "focus": "Cobertura en directo de la jornada política, centrada en el resultado de la votación"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Lotería de Navidad 2026 en directo: el 11.076, primer premio del Sorteo de El Gordo",
-          "link": "https://www.eldiario.es/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo_133_13740467.html",
+          "headline": "El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
+          "link": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html",
           "position": 50,
-          "focus": "Cobertura en directo centrada en el Gordo (11.076), identificado como primer premio"
+          "focus": "Anuncio directo del resultado de la elección con el detalle de los votos de PP y Vox"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "11076, el Gordo de la Lotería de Navidad 2026",
-          "link": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html",
+          "headline": "Sigue la sesión constitutiva de las Cortes Generales: el Congreso y el Senado inauguran la legislatura",
+          "link": "https://www.lavanguardia.com/politica/20261223/11715406/constitucion-cortes-generales-presidencia-congreso-ultima-hora-hoy-en-directo.html",
           "position": 50,
-          "focus": "Anuncio directo del Gordo (11.076) sin más detalles en el titular"
+          "focus": "Cobertura en directo de la sesión constitutiva completa de ambas cámaras"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Comprobar Lotería de Navidad 2026 | Sorteo Extraordinario de la Lotería Nacional, el Gordo hoy en directo: 65.539, ¡Tercer premio!",
-          "link": "https://www.elespanol.com/loterias/20261222/loteria-navidad-2026-comprobar-resultados-directo-ultima-hora-sorteo-gordo-numeros-premiados-loteria-nacional-hoy/1003744503155_10.html",
+          "headline": "Última hora política, en directo | El PSOE y los nacionalistas acatarán la Constitución en las lenguas cooficiales en un Congreso con Álvarez de Toledo como nueva presidenta",
+          "link": "https://www.elespanol.com/espana/politica/20261223/ultima-hora-politica-directo-constitucion-congreso-senado-da-inicio-xvi-legislatura-materializa-primer-acuerdo-pp-vox/1003744504855_10.html",
           "position": 50,
-          "focus": "Cobertura en directo que en el momento de publicación destaca el tercer premio (65.539), posiblemente antes de conocerse el Gordo o con foco distinto"
+          "focus": "Destaca el acatamiento de la Constitución en lenguas cooficiales junto a la elección de la nueva presidenta"
         },
         {
           "outlet": "20minutos",
-          "headline": "11076, el Gordo de Navidad",
-          "link": "https://www.20minutos.es/nacional/loteria-navidad-directo-sorteo-gordo-comprobar-decimo-pedrea-ultimas-noticias_7071816_6.html",
+          "headline": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
+          "link": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
           "position": 50,
-          "focus": "Anuncio breve del Gordo (11.076) sin mencionar otros premios"
+          "focus": "Pone el foco en la composición de la mesa, destacando a las vicepresidentas"
         }
       ],
       "rango": 0,
@@ -57,401 +59,343 @@
       ]
     },
     {
-      "neutral_headline": "El número 41078 obtiene el segundo premio de la Lotería de Navidad 2026",
-      "section": "Sociedad",
+      "neutral_headline": "Muere el actor y director Clint Eastwood a los 96 años",
+      "section": "Cultura",
       "facts": [
-        "El número agraciado con el segundo premio es el 41078",
-        "Gran parte de ese número se vendió en Caudete (Albacete) y Tejina (Santa Cruz de Tenerife)",
-        "Según ABC, cada décimo agraciado deja 125.000 euros",
-        "Según La Vanguardia, el premio quedó repartido entre varias localidades"
+        "Clint Eastwood ha muerto a los 96 años",
+        "Fue una figura destacada del cine de Hollywood",
+        "20minutos señala que ganó cuatro premios Oscar"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "41078: Segundo premio de la Lotería de Navidad 2026",
-          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/segundo-premio-de-la-loteria-de-navidad.html",
+          "headline": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+          "link": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
           "position": 50,
-          "focus": "Informa escuetamente del número agraciado sin más detalles"
+          "focus": "Destaca su imagen de 'tipo duro' y héroe cinematográfico; no aporta datos adicionales sobre causa o circunstancias"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Segundo premio de la Lotería de Navidad 2026: 41.078, vendido casi todo en Caudete (Albacete) y Tejina (Santa Cruz de Tenerife)",
-          "link": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227e82e9cf4ace558b45a3.html",
+          "headline": "Muere a los 96 años Clint Eastwood, el último gran clásico del cine americano",
+          "link": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
           "position": 50,
-          "focus": "Añade los lugares de venta principales del número premiado"
+          "focus": "Lo presenta como 'último gran clásico' del cine americano, enfatizando su lugar en la historia del cine"
         },
         {
           "outlet": "ABC",
-          "headline": "El 41078, el segundo premio: deja 125.000 euros por décimo afortunado",
-          "link": "https://www.abc.es/loteria-de-navidad/segundo-premio-loteria-navidad-2026-20261222112929-nt.html",
+          "headline": "Hollywood le despide con tristeza: «Era pura magia en todos los sentidos»",
+          "link": "https://www.abc.es/play/cine/hollywood-despide-clint-eastwood-era-pura-magia-20261223093651-nt.html",
           "position": 50,
-          "focus": "Detalla la cuantía económica que corresponde a cada décimo"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "El segundo premio de la Lotería de Navidad queda muy repartido, con el pellizco más grande en Albacete y Tenerife",
-          "link": "https://www.lavanguardia.com/loterias/20261222/11710862/41078-segundo-premio-loteria-navidad-2026.html",
-          "position": 50,
-          "focus": "Resalta que el premio quedó repartido entre distintas localidades, mencionando Albacete y Tenerife como las más beneficiadas"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "El Espanol",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Los cuartos premios del Sorteo de Navidad 2026 son el 83256 y el 63042",
-      "section": "Sociedad",
-      "facts": [
-        "Los cuartos premios del Sorteo de Navidad 2026 son el 83256 y el 63042",
-        "Los premios se repartieron por distintos puntos de España"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Los cuartos premios del Sorteo de Navidad 2026: 83256 y 63042",
-          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/los-cuartos-premios-del-sorteo-de-navidad.html",
-          "position": 50,
-          "focus": "Informa los dos numeros de los cuartos premios sin detalles adicionales"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Cuartos premios de la Lotería de Navidad 2026: 63.042 y 83.256 reparten millones por toda España",
-          "link": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b228ca2e85eceec538b457b.html",
-          "position": 50,
-          "focus": "Informa los numeros y menciona el reparto de millones por toda España"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "El 83256 y el 63042, los cuartos premios, muy repartidos por todo el país",
-          "link": "https://www.abc.es/loteria-de-navidad/todos-cuartos-premios-loteria-navidad-2026-20261222115836-nt.html",
-          "position": 50,
-          "focus": "Informa los numeros y destaca que estan muy repartidos por el pais"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "83256 y 63042, los cuartos premios de la Lotería de Navidad 2026",
-          "link": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html",
-          "position": 50,
-          "focus": "Informa los dos numeros de los cuartos premios sin detalles adicionales"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "El Espanol",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "El Supremo confirma la condena a Luis Rubiales por agresión sexual tras el beso no consentido a Jenni Hermoso",
-      "section": "Deportes",
-      "facts": [
-        "El Tribunal Supremo confirmó/ratificó la condena a Luis Rubiales",
-        "La condena es por un delito de agresión sexual",
-        "El hecho juzgado es un beso no consentido a Jenni Hermoso",
-        "El beso se produjo tras la final del Mundial femenino"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
-          "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-          "position": 50,
-          "focus": "Destaca la confirmación de la condena y el término 'beso no consentido'; no usa explícitamente 'agresión sexual' en el titular aunque es la base del fallo."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenny Hermoso en la final del Mundial",
-          "link": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html",
-          "position": 50,
-          "focus": "Usa 'ratifica' y menciona explícitamente 'agresión sexual' junto con el contexto de la final del Mundial."
-        },
-        {
-          "outlet": "ABC",
-          "headline": "El Supremo ratifica la condena por agresión sexual a Luis Rubiales por el beso a Jenni Hermoso",
-          "link": "https://www.abc.es/deportes/supremo-ratifica-condena-luis-rubiales-beso-jenni-20261222123430-nt.html",
-          "position": 50,
-          "focus": "Centra el titular en la ratificación de la condena por agresión sexual, con foco en Rubiales como sujeto principal."
+          "focus": "Recoge la reacción de Hollywood con una cita emotiva, centrado en el duelo del gremio"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "El Supremo confirma que el beso que Rubiales impuso a Jenni Hermoso fue una agresión sexual",
-          "link": "https://www.eldiario.es/politica/supremo-confirma-beso-rubiales-impuso-jenni-hermoso-agresion-sexual_1_13735920.html",
+          "headline": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+          "link": "https://www.eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html",
           "position": 50,
-          "focus": "Enfatiza que el Supremo confirma la calificación legal del beso como agresión sexual, resaltando el carácter impuesto del acto."
+          "focus": "Anuncio sobrio centrado en su estatus de leyenda del cine, sin detalles adicionales"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+          "link": "https://www.lavanguardia.com/cultura/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html",
+          "position": 50,
+          "focus": "Idéntico enfoque que eldiario.es, anuncio directo de su condición de leyenda"
         },
         {
           "outlet": "El Espanol",
-          "headline": "El Supremo confirma la condena a Rubiales por el beso en la boca no consentido a Jenni Hermoso: fue agresión sexual",
-          "link": "https://www.elespanol.com/espana/tribunales/20261222/supremo-confirma-condena-rubiales-beso-boca-no-consentido-jenni-hermoso-agresion-sexual/1003744503327_0.html",
+          "headline": "Muere Clint Eastwood a los 96 años: el 'maverick' de Hollywood que conectó lo clásico con la modernidad",
+          "link": "https://www.elespanol.com/el-cultural/20261223/muere-clint-eastwood-leyenda-cine-anos/1003744504840_0.html",
           "position": 50,
-          "focus": "Detalla que el beso fue en la boca y no consentido, reforzando la calificación de agresión sexual."
+          "focus": "Resalta su capacidad de conectar cine clásico y moderno, usando el término 'maverick'"
         },
         {
           "outlet": "20minutos",
-          "headline": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual por el beso a Jenni Hermoso",
-          "link": "https://www.20minutos.es/deportes/futbol/supremo-ratifica-condena-luis-rubiales-por-agresion-sexual-por-beso-jenni-hermoso_7076688_0.html",
+          "headline": "Muere Clint Eastwood, leyenda del cine de Hollywood y ganador de cuatro Oscar",
+          "link": "https://www.20minutos.es/cinemania/noticias/muere-clint-eastwood-los-96-anos-leyenda-cine-hollywood-ganador-cuatro-oscar_7076958_0.html",
           "position": 50,
-          "focus": "Combina 'ratifica' con la calificación de agresión sexual, foco similar a los demás medios sin matices adicionales."
+          "focus": "Añade el dato concreto de los cuatro Oscar ganados, aportando un detalle verificable que otros omiten"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "La Fiscalía Europea pide al Supremo intervenir en la investigación sobre presunto fraude de fondos del Parlamento Europeo vinculado a Vox",
+      "section": "Politica",
+      "facts": [
+        "La Fiscalía Europea se ha dirigido al Tribunal Supremo",
+        "La investigación se relaciona con un presunto fraude en la contratación de asesores con fondos de la Eurocámara",
+        "Un diputado de Vox está implicado en el caso",
+        "20minutos identifica al diputado como Carreto",
+        "eldiario.es vincula la pieza al caso denominado Buxadé",
+        "El Español afirma que es la primera vez que la Fiscalía Europea se dirige al Supremo en este tipo de procedimiento"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en el diputado individual",
+        "polo_b": "foco en Vox como partido",
+        "resumen": "Los medios difieren en si personalizan la investigación en un diputado concreto o la presentan como un caso que afecta a Vox como organización"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude en la contratación de asesores",
+          "link": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html",
+          "position": 25,
+          "focus": "Destaca al diputado 'salpicado' como protagonista, sin nombrarlo ni mencionar el partido como investigado directamente"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Vox por presunto fraude",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2b9b81e85ececc678b459f.html",
+          "position": 75,
+          "focus": "Centra el encuadre en Vox como partido investigado, sin individualizar en ningún diputado"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Vox por presunto fraude",
+          "link": "https://www.abc.es/espana/fiscalia-europea-pide-supremo-juez-supervise-investigacion-20261223105922-nt.html",
+          "position": 75,
+          "focus": "Igual que El Mundo: Vox como sujeto de la investigación, sin mencionar al diputado"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Fiscalía Europea pide que un juez al Supremo que supervise la investigación contra un diputado de Vox en el caso Buxadé",
+          "link": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
+          "position": 20,
+          "focus": "Nombra el caso (Buxadé) y menciona explícitamente a 'un diputado' de Vox como objeto de la supervisión judicial"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Fiscalía Europea se dirige por primera vez al Supremo para que asuma el caso del fraude de Vox de fondos de la Eurocámara",
+          "link": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-europea-dirige-primera-vez-supremo-asuma-caso-fraude-vox-fondos-eurocamara/1003744504494_0.html",
+          "position": 75,
+          "focus": "Enfatiza el carácter inédito del movimiento procesal y presenta el caso como de 'Vox', sin nombrar al diputado"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La Fiscalía Europea reclama al TS investigar al diputado de Vox Carreto por el fraude de fondos de la Eurocámara",
+          "link": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html",
+          "position": 15,
+          "focus": "Identifica directamente al diputado (Carreto) como el investigado, personalizando el caso"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
       "silenciosos": [
         "La Vanguardia"
       ]
     },
     {
-      "neutral_headline": "Sánchez concede un indulto al exfiscal general García Ortiz, que genera reacciones en el Supremo",
+      "neutral_headline": "La Audiencia Nacional absuelve a Ignacio González en el caso del campo de golf del Canal de Isabel II",
       "section": "Politica",
       "facts": [
-        "Se ha concedido un indulto a García Ortiz",
-        "El hecho ocurre en un contexto de traspaso de poderes",
-        "Hay reacciones de indignación en el Supremo, con declaraciones como \"es una aberración\"",
-        "El indulto es calificado por La Vanguardia como simbólico"
+        "La Audiencia Nacional absuelve a Ignacio González",
+        "El caso se refiere a la adjudicación del campo de golf del Canal de Isabel II",
+        "El caso forma parte del 'caso Lezo'",
+        "El Pais senala que el tribunal constata irregularidades pese a la absolucion",
+        "Eldiario.es describe el caso como relativo a 'mordidas' en la adjudicacion"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "crítica/rechazo institucional al indulto",
-        "polo_b": "lectura como gesto político estratégico de Sánchez",
-        "resumen": "los medios difieren en si enfatizan el rechazo judicial al indulto o lo presentan como una jugada política de Sánchez"
+        "polo_a": "absolucion sin matices",
+        "polo_b": "absolucion pero con senalamiento de corrupcion",
+        "resumen": "Los medios difieren en si subrayan solo el fallo absolutorio o tambien las irregularidades/corrupcion detectadas en el proceso"
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
-          "link": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
-          "position": 50,
-          "focus": "describe el efecto del indulto como fuente de tensión política, sin tomar partido explícito sobre su legitimidad"
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por los campos de golf del ‘caso Lezo’ pese a constatar irregularidades",
+          "link": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html",
+          "position": 60,
+          "focus": "Destaca la absolucion pero anade que el tribunal constato irregularidades, matizando el alcance del fallo"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
-          "link": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
-          "position": 15,
-          "focus": "centra el titular en la reacción crítica del Supremo, citando textualmente la calificación de 'aberración', lo que adopta el polo de rechazo institucional"
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
+          "position": 25,
+          "focus": "Informa de la absolucion de forma neutra, centrada en el hecho judicial sin anadir matices sobre corrupcion"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
-          "link": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html",
-          "position": 60,
-          "focus": "pone el foco en Sánchez como protagonista y en el indulto como mensaje político simbólico, minimizando la reacción judicial"
+          "outlet": "ABC",
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+          "link": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
+          "position": 25,
+          "focus": "Reporta la absolucion de manera directa y neutra, sin senalar irregularidades adicionales"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
+          "link": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
+          "position": 75,
+          "focus": "Usa el termino 'mordidas', que connota corrupcion y soborno, enmarcando el caso de forma mas acusatoria pese a la absolucion"
         }
       ],
-      "rango": 45,
+      "rango": 50,
       "discrepancia": "media",
       "silenciosos": [
         "20minutos",
-        "ABC",
         "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Un helicóptero de control de aludes se estrella en el Port de la Bonaigua con tres personas a bordo",
+      "section": "Sociedad",
+      "facts": [
+        "El accidente ocurrió en el Port de la Bonaigua (Lleida/Val d'Aran).",
+        "El helicóptero realizaba labores de control de aludes.",
+        "A bordo viajaban tres personas.",
+        "El Pais, El Mundo, ABC y La Vanguardia informan de la muerte de las tres personas a bordo.",
+        "eldiario.es informa del accidente con tres personas a bordo sin confirmar sus fallecimientos."
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Mueren tres personas al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua (Lleida)",
+          "link": "https://elpais.com/espana/catalunya/2026-12-23/un-helicoptero-de-control-de-aludes-se-estrella-en-el-port-de-la-bonaigua-lleida.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes y la ubicación en Lleida"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Mueren los tres tripulantes de un helicóptero de control de aludes estrellado en el Port de la Bonaigua (Lleida)",
+          "link": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes, especifica que eran los tripulantes"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Mueren los tres ocupantes del helicóptero que se ha estrellado en el Port de la Bonaigua (Lérida)",
+          "link": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes, usa grafía 'Lérida'"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Se estrella un helicóptero de control de aludes con tres personas a bordo en el Port de la Bonaigua (Lleida)",
+          "link": "https://www.eldiario.es/catalunya/estrella-helicoptero-control-aludes-tres-personas-port-bonaigua-lleida_1_13755471.html",
+          "position": 50,
+          "focus": "Reporta el accidente con tres personas a bordo, sin confirmar fallecimientos, posible publicación anterior a la confirmación"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Mueren tres personas tras estrellarse un helicóptero de control de aludes en la Val d'Aran",
+          "link": "https://www.lavanguardia.com/local/lleida/20261223/11715501/estrella-helicoptero-control-aludes-val-d-aran.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes, ubica el suceso en la Val d'Aran en lugar de Lleida"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "RTVE confirma que España no participará en Eurovisión 2027",
+      "section": "Cultura",
+      "facts": [
+        "RTVE ratifica su retirada de Eurovisión 2027",
+        "ABC vincula la decisión a la participación de Israel en el festival",
+        "20minutos confirma que España no asistirá a la edición de 2027"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "decisión institucional neutra",
+        "polo_b": "conflicto explícito por Israel",
+        "resumen": "ABC enmarca la retirada como un rechazo motivado por Israel y usa un verbo coloquial con carga valorativa, mientras El País y 20minutos describen el hecho de forma institucional y sin atribuir causa."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "RTVE ratifica su retirada de Eurovisión 2027",
+          "link": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html",
+          "position": 20,
+          "focus": "Presenta la retirada como confirmación oficial de RTVE, sin mencionar la causa política; tono institucional."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "RTVE vuelve a plantar a Eurovisión por la participación de Israel y no irá al festival",
+          "link": "https://www.abc.es/play/television/eurovision/rtve-vuelve-plantar-eurovision-participacion-israel-ira-20261223111806-nt.html",
+          "position": 75,
+          "focus": "Explicita la causa (participación de Israel) y usa el verbo informal 'plantar', lo que implica un juicio sobre la decisión de RTVE."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "España no irá a Eurovisión en 2027",
+          "link": "https://www.20minutos.es/television/espana-no-ira-eurovision-2027_7077072_0.html",
+          "position": 15,
+          "focus": "Resume el hecho de forma genérica centrada en España, sin mencionar a RTVE como actor ni la causa política."
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "El Espanol",
+        "El Mundo",
+        "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "PNV y Junts anuncian que votarán a favor de prorrogar el impuesto a la banca",
-      "section": "Politica",
+      "neutral_headline": "El PIB español creció un 0,7% en el tercer trimestre, impulsado por consumo y exportaciones",
+      "section": "Economia",
       "facts": [
-        "PNV y Junts votarán a favor de prorrogar el impuesto a la banca",
-        "eldiario.es especifica que la prórroga sería durante 2027",
-        "El Mundo menciona que también se prorroga el alivio fiscal a los autónomos",
-        "El Mundo señala un plazo vinculado al 29-N",
-        "El Español describe el Gobierno como 'en funciones'"
+        "El PIB de España creció un 0,7% en el tercer trimestre",
+        "El crecimiento estuvo impulsado por el consumo y las exportaciones",
+        "El dato del INE superó en una décima las previsiones (El País, eldiario.es)"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "voto puntual sobre una medida fiscal",
-        "polo_b": "respaldo político al Gobierno en funciones",
-        "resumen": "Mientras unos medios describen el hecho como un voto técnico sobre el impuesto a la banca, otros lo enmarcan como un respaldo político más amplio al Gobierno."
+        "polo_a": "enfasis en el crecimiento positivo",
+        "polo_b": "enfasis en senales de desaceleracion",
+        "resumen": "La mayoria de medios destaca el buen dato de crecimiento, mientras El Espanol matiza con la aparicion de sintomas de ralentizacion"
       },
       "frames": [
         {
-          "outlet": "El Mundo",
-          "headline": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
-          "link": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
+          "outlet": "El Pais",
+          "headline": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+          "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
           "position": 35,
-          "focus": "Destaca que PNV y Junts 'salvan' tanto el impuesto como el alivio a los autónomos, enfatizando el riesgo previo de las medidas; omite el contexto de gobierno en funciones."
+          "focus": "Destaca que el crecimiento supero las previsiones; no menciona matices negativos"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El PIB crece un 0,7% en el tercer trimestre, apoyado en el consumo y las exportaciones",
+          "link": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html",
+          "position": 40,
+          "focus": "Centra el foco en los motores del crecimiento (consumo y exportaciones) sin matices de alerta"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "PNV y Junts confirman que votarán a favor de prorrogar el impuesto a la banca durante 2027",
-          "link": "https://www.eldiario.es/economia/pnv-junts-confirman-votaran-favor-prorrogar-impuesto-banca-durante-2027_1_13751754.html",
-          "position": 50,
-          "focus": "Se limita a confirmar el voto y precisa que la prórroga sería para 2027, sin añadir lectura política adicional."
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca",
-          "link": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html",
-          "position": 50,
-          "focus": "Informa de manera escueta sobre el sentido del voto, sin enmarcarlo en un contexto político más amplio."
+          "headline": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
+          "link": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+          "position": 35,
+          "focus": "Enfatiza que el crecimiento fue mayor de lo esperado gracias al consumo y exportaciones, sin senales de alarma"
         },
         {
           "outlet": "El Espanol",
-          "headline": "El PNV y Junts apoyan al Gobierno en funciones y votan a favor de prorrogar el impuesto a la banca",
-          "link": "https://www.elespanol.com/invertia/empresas/banca/20261222/pnv-mantiene-apoyo-gobierno-votara-favor-prorrogar-impuesto-banca/1003744503229_0.html",
+          "headline": "El INE confirma que el PIB creció un 0,7% en el tercer trimestre pese a los primeros síntomas de desaceleración",
+          "link": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
           "position": 65,
-          "focus": "Enmarca el voto como parte de un apoyo más general de PNV y Junts al Gobierno en funciones, ampliando el alcance político del hecho."
+          "focus": "Aunque confirma el crecimiento, introduce la idea de desaceleracion incipiente, matizando el dato positivo"
         }
       ],
       "rango": 30,
       "discrepancia": "media",
       "silenciosos": [
         "20minutos",
-        "ABC",
-        "El Pais"
-      ]
-    },
-    {
-      "neutral_headline": "Condenan a 24 años de prisión al autor del asesinato de Dana Leonte",
-      "section": "Sociedad",
-      "facts": [
-        "El Pais y El Mundo: la condena es de 24 años de prision",
-        "El Pais y El Mundo: el condenado es identificado como Sergio Ruiz, novio de Dana Leonte",
-        "El Pais y El Mundo: se le condena por asesinar a Dana Leonte y ocultar su cuerpo",
-        "El Espanol: identifica al autor como Oscar Freire",
-        "El Espanol: describe que estrangulo a su expareja y apunalo a un amigo",
-        "El Espanol: senala que la agresion ocurrio tras grabarlos en actitud intima",
-        "El Espanol: caracteriza el episodio como '15 minutos de ira'"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "relato judicial centrado en la condena",
-        "polo_b": "relato narrativo centrado en el crimen y sus detalles",
-        "resumen": "Unos medios enfatizan el fallo judicial y la pena impuesta, mientras otro reconstruye de forma detallada y emocional el crimen mismo"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Condenado a 24 años de prisión Sergio Ruiz, el novio de Dana Leonte, por asesinarla y ocultar su cuerpo",
-          "link": "https://elpais.com/sociedad/2026-12-22/condenado-a-24-anos-de-prision-sergio-ruiz-el-novio-de-dana-leonte-por-asesinarla-y-ocultar-su-cuerpo.html",
-          "position": 5,
-          "focus": "Destaca la sentencia y la pena de prision, con enfoque judicial; omite detalles del crimen"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
-          "link": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html",
-          "position": 5,
-          "focus": "Igual que El Pais, centra el titular en la condena judicial, sin entrar en detalles del hecho"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Los 15 minutos de ira de Óscar Freire: estranguló a su expareja y apuñaló a su amigo después de grabarlos en \"actitud íntima\"",
-          "link": "https://www.elespanol.com/reportajes/20261222/minutos-ira-oscar-freire-estrangulo-expareja-apunalo-amigo-despues-grabarlos-actitud-intima/1003744502340_0.html",
-          "position": 95,
-          "focus": "Se centra en la narrativa del crimen, con detalles morbosos y emocionales (estrangulamiento, apunalamiento, grabacion intima), omitiendo la condena"
-        }
-      ],
-      "rango": 90,
-      "discrepancia": "alta",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Sorteo de la Lotería de Navidad 2026: imágenes, premios y seguimiento en directo",
-      "section": "Sociedad",
-      "facts": [
-        "Se celebra el sorteo de la Lotería de Navidad 2026",
-        "El sorteo se emite desde el Teatro Real",
-        "Se han repartido grandes premios, incluido el Gordo, en distintas localizaciones"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "El sorteo de la Lotería de Navidad 2026, en imágenes",
-          "link": "https://elpais.com/loteria-de-navidad/2026-12-22/el-sorteo-de-la-loteria-de-navidad-en-imagenes.html",
-          "position": 50,
-          "focus": "Cobertura gráfica del sorteo mediante imágenes del evento"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "El mapa de los premios: ¿dónde ha tocado la Lotería?",
-          "link": "https://www.abc.es/loteria-de-navidad/mapa-premios-loteria-navidad-2026-tocado-grandes-20261222093758-nt.html",
-          "position": 50,
-          "focus": "Localización geográfica de los premios repartidos"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Mapa de la Lotería de Navidad 2026: dónde ha caído el Gordo y el resto de grandes premios del sorteo",
-          "link": "https://www.elespanol.com/loterias/20261222/mapa-loteria-navidad-cae-gordo-resto-grandes-premios-sorteo/1003744499567_0.html",
-          "position": 50,
-          "focus": "Mapa de dónde ha caído el Gordo y otros grandes premios"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Sigue en directo la señal del sorteo desde el Teatro Real",
-          "link": "https://www.20minutos.es/loterias/loteria-navidad/directo-desde-teatro-real-te-mostramos-todos-los-entresijos-loteria-navidad-cola-los-disfrazados-los-preparativos_7076243_0.html",
-          "position": 50,
-          "focus": "Seguimiento en directo de la señal del sorteo desde el Teatro Real"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
         "El Mundo",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Distintas historias relacionadas con la Lotería de Navidad",
-      "section": "Sociedad",
-      "facts": [
-        "El Pais recopila datos sobre que hacen los premiados del Gordo",
-        "ABC relata una pedida de mano ocurrida durante la celebracion del sorteo",
-        "El Espanol describe la situacion en Villamanin un ano despues de que le tocara el Gordo, señalando que no se vendio ninguna papeleta alli"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
-          "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html",
-          "position": 50,
-          "focus": "Se centra en patrones generales de comportamiento de los ganadores del Gordo segun datos, sin referirse a un suceso concreto del dia"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Una pedida de mano eclipsa la Lotería: «Sabía que me quería casar con ella»",
-          "link": "https://www.abc.es/loteria-de-navidad/sorteo-une-pedida-mano-disfraces-protagoniza-sorteo-20261222122632-nt.html",
-          "position": 50,
-          "focus": "Destaca una anecdota personal (una pedida de mano) ocurrida en el contexto del sorteo, dejando en segundo plano el resultado del Gordo"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "La herida abierta de Villamanín un año después del Gordo: sospechas, rencores vecinales y ni una sola papeleta vendida",
-          "link": "https://www.elespanol.com/reportajes/20261222/herida-abierta-villamanin-ano-despues-gordo-sospechas-rencores-vecinales-sola-papeleta-vendida/1003744502932_0.html",
-          "position": 50,
-          "focus": "Se enfoca en las consecuencias sociales en Villamanin un ano despues de que le tocara el Gordo, señalando que no hubo papeletas vendidas alli, un hecho distinto al sorteo actual"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "El Mundo",
-        "La Vanguardia",
-        "eldiario.es"
+        "La Vanguardia"
       ]
     }
   ]

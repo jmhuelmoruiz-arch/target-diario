@@ -1,0 +1,402 @@
+{
+  "fecha": "2026-12-23T11:46:15.898410+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso con los votos de PP y Vox",
+      "section": "Politica",
+      "facts": [
+        "Cayetana Álvarez de Toledo fue elegida presidenta del Congreso de los Diputados",
+        "Obtuvo el apoyo de los votos de PP y Vox",
+        "Se celebró la sesión constitutiva de las Cortes Generales (Congreso y Senado)",
+        "El PSOE y los nacionalistas acatarán la Constitución en las lenguas cooficiales",
+        "Micaela Millán y Francina Armengol serán vicepresidentas primera y segunda del Congreso"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox",
+          "link": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+          "position": 50,
+          "focus": "Cobertura en directo de la jornada política, centrada en el resultado de la votación"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
+          "link": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html",
+          "position": 50,
+          "focus": "Anuncio directo del resultado de la elección con el detalle de los votos de PP y Vox"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Sigue la sesión constitutiva de las Cortes Generales: el Congreso y el Senado inauguran la legislatura",
+          "link": "https://www.lavanguardia.com/politica/20261223/11715406/constitucion-cortes-generales-presidencia-congreso-ultima-hora-hoy-en-directo.html",
+          "position": 50,
+          "focus": "Cobertura en directo de la sesión constitutiva completa de ambas cámaras"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Última hora política, en directo | El PSOE y los nacionalistas acatarán la Constitución en las lenguas cooficiales en un Congreso con Álvarez de Toledo como nueva presidenta",
+          "link": "https://www.elespanol.com/espana/politica/20261223/ultima-hora-politica-directo-constitucion-congreso-senado-da-inicio-xvi-legislatura-materializa-primer-acuerdo-pp-vox/1003744504855_10.html",
+          "position": 50,
+          "focus": "Destaca el acatamiento de la Constitución en lenguas cooficiales junto a la elección de la nueva presidenta"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Álvarez de Toledo, presidenta de un Congreso que tendrá mujeres como vicepresidentas primera y segunda: Millán y Armengol",
+          "link": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
+          "position": 50,
+          "focus": "Pone el foco en la composición de la mesa, destacando a las vicepresidentas"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Muere el actor y director Clint Eastwood a los 96 años",
+      "section": "Cultura",
+      "facts": [
+        "Clint Eastwood ha muerto a los 96 años",
+        "Fue una figura destacada del cine de Hollywood",
+        "20minutos señala que ganó cuatro premios Oscar"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+          "link": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+          "position": 50,
+          "focus": "Destaca su imagen de 'tipo duro' y héroe cinematográfico; no aporta datos adicionales sobre causa o circunstancias"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Muere a los 96 años Clint Eastwood, el último gran clásico del cine americano",
+          "link": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
+          "position": 50,
+          "focus": "Lo presenta como 'último gran clásico' del cine americano, enfatizando su lugar en la historia del cine"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Hollywood le despide con tristeza: «Era pura magia en todos los sentidos»",
+          "link": "https://www.abc.es/play/cine/hollywood-despide-clint-eastwood-era-pura-magia-20261223093651-nt.html",
+          "position": 50,
+          "focus": "Recoge la reacción de Hollywood con una cita emotiva, centrado en el duelo del gremio"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+          "link": "https://www.eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html",
+          "position": 50,
+          "focus": "Anuncio sobrio centrado en su estatus de leyenda del cine, sin detalles adicionales"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+          "link": "https://www.lavanguardia.com/cultura/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html",
+          "position": 50,
+          "focus": "Idéntico enfoque que eldiario.es, anuncio directo de su condición de leyenda"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Muere Clint Eastwood a los 96 años: el 'maverick' de Hollywood que conectó lo clásico con la modernidad",
+          "link": "https://www.elespanol.com/el-cultural/20261223/muere-clint-eastwood-leyenda-cine-anos/1003744504840_0.html",
+          "position": 50,
+          "focus": "Resalta su capacidad de conectar cine clásico y moderno, usando el término 'maverick'"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Muere Clint Eastwood, leyenda del cine de Hollywood y ganador de cuatro Oscar",
+          "link": "https://www.20minutos.es/cinemania/noticias/muere-clint-eastwood-los-96-anos-leyenda-cine-hollywood-ganador-cuatro-oscar_7076958_0.html",
+          "position": 50,
+          "focus": "Añade el dato concreto de los cuatro Oscar ganados, aportando un detalle verificable que otros omiten"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "La Fiscalía Europea pide al Supremo intervenir en la investigación sobre presunto fraude de fondos del Parlamento Europeo vinculado a Vox",
+      "section": "Politica",
+      "facts": [
+        "La Fiscalía Europea se ha dirigido al Tribunal Supremo",
+        "La investigación se relaciona con un presunto fraude en la contratación de asesores con fondos de la Eurocámara",
+        "Un diputado de Vox está implicado en el caso",
+        "20minutos identifica al diputado como Carreto",
+        "eldiario.es vincula la pieza al caso denominado Buxadé",
+        "El Español afirma que es la primera vez que la Fiscalía Europea se dirige al Supremo en este tipo de procedimiento"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en el diputado individual",
+        "polo_b": "foco en Vox como partido",
+        "resumen": "Los medios difieren en si personalizan la investigación en un diputado concreto o la presentan como un caso que afecta a Vox como organización"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude en la contratación de asesores",
+          "link": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html",
+          "position": 25,
+          "focus": "Destaca al diputado 'salpicado' como protagonista, sin nombrarlo ni mencionar el partido como investigado directamente"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Vox por presunto fraude",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2b9b81e85ececc678b459f.html",
+          "position": 75,
+          "focus": "Centra el encuadre en Vox como partido investigado, sin individualizar en ningún diputado"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Vox por presunto fraude",
+          "link": "https://www.abc.es/espana/fiscalia-europea-pide-supremo-juez-supervise-investigacion-20261223105922-nt.html",
+          "position": 75,
+          "focus": "Igual que El Mundo: Vox como sujeto de la investigación, sin mencionar al diputado"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Fiscalía Europea pide que un juez al Supremo que supervise la investigación contra un diputado de Vox en el caso Buxadé",
+          "link": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
+          "position": 20,
+          "focus": "Nombra el caso (Buxadé) y menciona explícitamente a 'un diputado' de Vox como objeto de la supervisión judicial"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La Fiscalía Europea se dirige por primera vez al Supremo para que asuma el caso del fraude de Vox de fondos de la Eurocámara",
+          "link": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-europea-dirige-primera-vez-supremo-asuma-caso-fraude-vox-fondos-eurocamara/1003744504494_0.html",
+          "position": 75,
+          "focus": "Enfatiza el carácter inédito del movimiento procesal y presenta el caso como de 'Vox', sin nombrar al diputado"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La Fiscalía Europea reclama al TS investigar al diputado de Vox Carreto por el fraude de fondos de la Eurocámara",
+          "link": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html",
+          "position": 15,
+          "focus": "Identifica directamente al diputado (Carreto) como el investigado, personalizando el caso"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "La Audiencia Nacional absuelve a Ignacio González en el caso del campo de golf del Canal de Isabel II",
+      "section": "Politica",
+      "facts": [
+        "La Audiencia Nacional absuelve a Ignacio González",
+        "El caso se refiere a la adjudicación del campo de golf del Canal de Isabel II",
+        "El caso forma parte del 'caso Lezo'",
+        "El Pais senala que el tribunal constata irregularidades pese a la absolucion",
+        "Eldiario.es describe el caso como relativo a 'mordidas' en la adjudicacion"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "absolucion sin matices",
+        "polo_b": "absolucion pero con senalamiento de corrupcion",
+        "resumen": "Los medios difieren en si subrayan solo el fallo absolutorio o tambien las irregularidades/corrupcion detectadas en el proceso"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por los campos de golf del ‘caso Lezo’ pese a constatar irregularidades",
+          "link": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html",
+          "position": 60,
+          "focus": "Destaca la absolucion pero anade que el tribunal constato irregularidades, matizando el alcance del fallo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
+          "position": 25,
+          "focus": "Informa de la absolucion de forma neutra, centrada en el hecho judicial sin anadir matices sobre corrupcion"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+          "link": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
+          "position": 25,
+          "focus": "Reporta la absolucion de manera directa y neutra, sin senalar irregularidades adicionales"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
+          "link": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
+          "position": 75,
+          "focus": "Usa el termino 'mordidas', que connota corrupcion y soborno, enmarcando el caso de forma mas acusatoria pese a la absolucion"
+        }
+      ],
+      "rango": 50,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Un helicóptero de control de aludes se estrella en el Port de la Bonaigua con tres personas a bordo",
+      "section": "Sociedad",
+      "facts": [
+        "El accidente ocurrió en el Port de la Bonaigua (Lleida/Val d'Aran).",
+        "El helicóptero realizaba labores de control de aludes.",
+        "A bordo viajaban tres personas.",
+        "El Pais, El Mundo, ABC y La Vanguardia informan de la muerte de las tres personas a bordo.",
+        "eldiario.es informa del accidente con tres personas a bordo sin confirmar sus fallecimientos."
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Mueren tres personas al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua (Lleida)",
+          "link": "https://elpais.com/espana/catalunya/2026-12-23/un-helicoptero-de-control-de-aludes-se-estrella-en-el-port-de-la-bonaigua-lleida.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes y la ubicación en Lleida"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Mueren los tres tripulantes de un helicóptero de control de aludes estrellado en el Port de la Bonaigua (Lleida)",
+          "link": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes, especifica que eran los tripulantes"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Mueren los tres ocupantes del helicóptero que se ha estrellado en el Port de la Bonaigua (Lérida)",
+          "link": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes, usa grafía 'Lérida'"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Se estrella un helicóptero de control de aludes con tres personas a bordo en el Port de la Bonaigua (Lleida)",
+          "link": "https://www.eldiario.es/catalunya/estrella-helicoptero-control-aludes-tres-personas-port-bonaigua-lleida_1_13755471.html",
+          "position": 50,
+          "focus": "Reporta el accidente con tres personas a bordo, sin confirmar fallecimientos, posible publicación anterior a la confirmación"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Mueren tres personas tras estrellarse un helicóptero de control de aludes en la Val d'Aran",
+          "link": "https://www.lavanguardia.com/local/lleida/20261223/11715501/estrella-helicoptero-control-aludes-val-d-aran.html",
+          "position": 50,
+          "focus": "Confirma las tres muertes, ubica el suceso en la Val d'Aran en lugar de Lleida"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "RTVE confirma que España no participará en Eurovisión 2027",
+      "section": "Cultura",
+      "facts": [
+        "RTVE ratifica su retirada de Eurovisión 2027",
+        "ABC vincula la decisión a la participación de Israel en el festival",
+        "20minutos confirma que España no asistirá a la edición de 2027"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "decisión institucional neutra",
+        "polo_b": "conflicto explícito por Israel",
+        "resumen": "ABC enmarca la retirada como un rechazo motivado por Israel y usa un verbo coloquial con carga valorativa, mientras El País y 20minutos describen el hecho de forma institucional y sin atribuir causa."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "RTVE ratifica su retirada de Eurovisión 2027",
+          "link": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html",
+          "position": 20,
+          "focus": "Presenta la retirada como confirmación oficial de RTVE, sin mencionar la causa política; tono institucional."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "RTVE vuelve a plantar a Eurovisión por la participación de Israel y no irá al festival",
+          "link": "https://www.abc.es/play/television/eurovision/rtve-vuelve-plantar-eurovision-participacion-israel-ira-20261223111806-nt.html",
+          "position": 75,
+          "focus": "Explicita la causa (participación de Israel) y usa el verbo informal 'plantar', lo que implica un juicio sobre la decisión de RTVE."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "España no irá a Eurovisión en 2027",
+          "link": "https://www.20minutos.es/television/espana-no-ira-eurovision-2027_7077072_0.html",
+          "position": 15,
+          "focus": "Resume el hecho de forma genérica centrada en España, sin mencionar a RTVE como actor ni la causa política."
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "El Espanol",
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El PIB español creció un 0,7% en el tercer trimestre, impulsado por consumo y exportaciones",
+      "section": "Economia",
+      "facts": [
+        "El PIB de España creció un 0,7% en el tercer trimestre",
+        "El crecimiento estuvo impulsado por el consumo y las exportaciones",
+        "El dato del INE superó en una décima las previsiones (El País, eldiario.es)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "enfasis en el crecimiento positivo",
+        "polo_b": "enfasis en senales de desaceleracion",
+        "resumen": "La mayoria de medios destaca el buen dato de crecimiento, mientras El Espanol matiza con la aparicion de sintomas de ralentizacion"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+          "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+          "position": 35,
+          "focus": "Destaca que el crecimiento supero las previsiones; no menciona matices negativos"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El PIB crece un 0,7% en el tercer trimestre, apoyado en el consumo y las exportaciones",
+          "link": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html",
+          "position": 40,
+          "focus": "Centra el foco en los motores del crecimiento (consumo y exportaciones) sin matices de alerta"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
+          "link": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+          "position": 35,
+          "focus": "Enfatiza que el crecimiento fue mayor de lo esperado gracias al consumo y exportaciones, sin senales de alarma"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El INE confirma que el PIB creció un 0,7% en el tercer trimestre pese a los primeros síntomas de desaceleración",
+          "link": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
+          "position": 65,
+          "focus": "Aunque confirma el crecimiento, introduce la idea de desaceleracion incipiente, matizando el dato positivo"
+        }
+      ],
+      "rango": 30,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    }
+  ]
+}
