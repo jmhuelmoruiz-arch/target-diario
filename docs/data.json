@@ -1,335 +1,117 @@
 {
-  "fecha": "2026-12-24T11:54:01.902743+00:00",
+  "fecha": "2026-12-25T11:45:09.924130+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "PP y Vox plantean cambios sobre el uso de lenguas cooficiales en el Congreso; el PSOE estudia recurrir al Tribunal Constitucional",
+      "neutral_headline": "El Rey pronuncia su mensaje de Navidad tras la nueva legislatura, con llamadas a la concordia y referencias al Estado de bienestar",
       "section": "Politica",
       "facts": [
-        "PP y Vox plantean una reforma del reglamento del Congreso que afectaría al uso de las lenguas cooficiales",
-        "El PSOE estudia o amenaza con acudir al Tribunal Constitucional si se eliminan o prohíben las lenguas cooficiales en el Congreso",
-        "ABC atribuye la iniciativa de retirar los 'pinganillos' a Cayetana Álvarez de Toledo",
-        "El Español y ABC nombran explícitamente a PP y Vox como los que eliminarían las lenguas cooficiales",
-        "20minutos recoge una declaración que defiende que 'las nacionalidades se tienen que ver reflejadas'"
+        "El Rey Felipe VI pronunció su mensaje de Navidad",
+        "El Rey instó a superar el clima de división en la nueva etapa política (El País)",
+        "El Rey afirmó: 'Normalizar el enfrentamiento y la división es fallar como sociedad' (El Mundo)",
+        "El Rey alertó sobre el 'deterioro del Estado de bienestar y algunos servicios públicos' (ABC)",
+        "El Rey pidió 'respeto y concordia' en la política (La Vanguardia)",
+        "El Rey dijo: 'Los jóvenes no os merecéis un país enfadado y dividido' (El Español)",
+        "El PP calificó el discurso de 'reconfortante' (20minutos)",
+        "Frente Amplio ironizó agradeciendo a 'Steven Spielberg por la dirección' (20minutos)"
       ],
       "tipo_divergencia": "editorial",
       "eje": {
-        "polo_a": "PSOE como protagonista reactivo",
-        "polo_b": "PP y Vox como protagonistas e iniciadores del conflicto",
-        "resumen": "Los medios difieren en si centran la noticia en la reacción defensiva del PSOE o en la iniciativa y responsabilidad de PP y Vox al abrir el conflicto"
+        "polo_a": "foco en reconciliación/división política",
+        "polo_b": "foco en crítica al Estado de bienestar",
+        "resumen": "La mayoría de medios centra la cobertura en el llamado a la concordia política, mientras ABC destaca la advertencia sobre el deterioro de los servicios públicos y 20minutos se centra en las reacciones partidistas al discurso."
       },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
-          "link": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
-          "position": 85,
-          "focus": "Destaca a PP y Vox como actores que 'abren un frente', enmarcando el hecho como un conflicto iniciado por ellos; omite la perspectiva del PSOE como reacción"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-          "link": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
-          "position": 15,
-          "focus": "Centra el titular en el PSOE y su posible recurso al TC, usando voz pasiva ('si se prohíben') que diluye quién sería el responsable directo"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
-          "link": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
-          "position": 30,
-          "focus": "Mantiene al PSOE como sujeto pero añade un responsable concreto, Álvarez de Toledo, personalizando la causa del conflicto"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
-          "link": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html",
-          "position": 88,
-          "focus": "Enfatiza la iniciativa de PP y Vox ('ponen en la diana'), presentándolos como protagonistas activos de una reforma amplia"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "El PSOE estudia recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
-          "link": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html",
-          "position": 15,
-          "focus": "Repite el esquema de PSOE como sujeto reactivo, con voz pasiva que no nombra a los responsables directos"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
-          "link": "https://www.elespanol.com/espana/politica/20261224/psoe-amenaza-recurrir-tribunal-constitucional-pp-vox-eliminan-lenguas-cooficiales-congreso/1003744506665_0.html",
-          "position": 30,
-          "focus": "Mantiene a PSOE como protagonista pero nombra explícitamente a PP y Vox como actores de la eliminación, dando más peso a su responsabilidad"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
-          "link": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
+          "headline": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+          "link": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
           "position": 20,
-          "focus": "Centra el titular en el PSOE y su posible recurso, con una cita que refuerza la defensa de las lenguas, sin señalar directamente a PP o Vox"
-        }
-      ],
-      "rango": 73,
-      "discrepancia": "alta",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Sánchez envía su último mensaje navideño a las tropas españolas en el exterior",
-      "section": "Politica",
-      "facts": [
-        "Sánchez emitió un mensaje de despedida a las tropas españolas destacadas en el exterior",
-        "El mensaje se dio en el contexto navideño",
-        "Sánchez mencionó el abordaje de un buque de la flota fantasma rusa en su mensaje",
-        "Sánchez agradeció a las tropas su contribución al respeto internacional hacia España",
-        "Sánchez calificó la experiencia como 'un inmenso honor'"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "enfoque emotivo-institucional",
-        "polo_b": "enfoque geopolitico-concreto",
-        "resumen": "Mientras la mayoria de medios centra el titular en el tono de despedida y gratitud hacia las tropas, ABC elige destacar un contenido especifico del mensaje relacionado con la flota rusa"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
-          "link": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
-          "position": 35,
-          "focus": "Destaca la cita sobre el respeto internacional a España, enfatizando el legado diplomatico del mensaje"
+          "focus": "Destaca el llamado a superar la división en la nueva etapa política; omite la referencia al Estado de bienestar"
         },
         {
           "outlet": "El Mundo",
-          "headline": "Sánchez se despide de las tropas españolas en el exterior: \"Ha sido un inmenso honor\"",
-          "link": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html",
-          "position": 45,
-          "focus": "Resalta la emotividad del 'inmenso honor', centrado en el tono personal de la despedida"
+          "headline": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+          "link": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
+          "position": 15,
+          "focus": "Enfatiza la cita textual sobre normalizar el enfrentamiento como fallo social; centra todo el encuadre en la reconciliación"
         },
         {
           "outlet": "ABC",
-          "headline": "Sánchez elogia el abordaje de un buque de la flota fantasma rusa en su último mensaje a las tropas en el exterior",
-          "link": "https://www.abc.es/espana/sanchez-elogia-abordaje-buque-flota-fantasma-rusa-20261224102702-nt.html",
+          "headline": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+          "link": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
           "position": 85,
-          "focus": "Elige como noticia principal el elogio al abordaje del buque ruso, un contenido geopolitico concreto dentro del mensaje"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Sánchez se despide de las tropas españolas en el exterior en su último mensaje navideño: \"Ha sido un inmenso honor\"",
-          "link": "https://www.20minutos.es/nacional/sanchez-se-despide-las-tropas-espanolas-exterior-su-ultimo-mensaje-navideno-ha-sido-un-inmenso-honor_7077472_0.html",
-          "position": 45,
-          "focus": "Igual que El Mundo, pone el foco en el caracter navideño y emotivo del ultimo mensaje"
-        }
-      ],
-      "rango": 50,
-      "discrepancia": "media",
-      "silenciosos": [
-        "El Espanol",
-        "La Vanguardia",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Un ciberataque a un proveedor de Endesa compromete datos personales y telefónicos de clientes",
-      "section": "Economia",
-      "facts": [
-        "Endesa ha comunicado un ciberataque sufrido por uno de sus proveedores",
-        "El incidente ha comprometido datos personales y números de teléfono de clientes de Endesa",
-        "El hecho se enmarca en una serie de ciberataques a empresas registrados este diciembre (según El Pais)"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "el proveedor como origen y responsable del fallo",
-        "polo_b": "Endesa como actor que detecta, denuncia y alerta del ataque",
-        "resumen": "los medios varian en si colocan al proveedor como sujeto del incidente o a Endesa como la empresa que comunica y gestiona la brecha"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Endesa se suma a la lista de empresas ciberatacadas este diciembre",
-          "link": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
-          "position": 40,
-          "focus": "Encuadra a Endesa dentro de una ola de ciberataques a empresas, sin detallar el papel del proveedor"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Endesa denuncia un ciberataque a un proveedor que compromete datos personales y números de teléfonos de sus clientes",
-          "link": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2cfd2f21efa038468b45a8.html",
-          "position": 60,
-          "focus": "Destaca que es Endesa quien denuncia el ataque, situandola como actor activo, aunque identifica al proveedor como origen"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
-          "link": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
-          "position": 60,
-          "focus": "Similar a El Mundo: Endesa denuncia, pero se precisa que el ataque fue a 'uno de sus proveedores'"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Un proveedor de Endesa sufre un incidente de seguridad que compromete datos personales de sus clientes",
-          "link": "https://www.elespanol.com/invertia/empresas/energia/20261224/endesa-sufre-incidente-seguridad-compromete-datos-personales-clientes/1003744506539_0.html",
-          "position": 15,
-          "focus": "Pone el foco en el proveedor como sujeto que sufre el incidente, minimizando el rol activo de Endesa"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Endesa alerta de un ciberataque que deja al descubierto datos de clientes",
-          "link": "https://www.20minutos.es/tecnologia/ciberseguridad/endesa-alerta-ciberataque-deja-descubierto-nombres-telefonos-dni-clientes_7077420_0.html",
-          "position": 65,
-          "focus": "Presenta a Endesa como la que alerta del ciberataque, sin mencionar al proveedor en el titular"
-        }
-      ],
-      "rango": 50,
-      "discrepancia": "media",
-      "silenciosos": [
-        "ABC",
-        "La Vanguardia"
-      ]
-    },
-    {
-      "neutral_headline": "SpaceX reconoce haber limitado el servicio Starlink en Ucrania",
-      "section": "Internacional",
-      "facts": [
-        "China amenaza a Estados Unidos con nuevas represalias pese a la prórroga de la tregua comercial (El País)",
-        "Europa pide que la tregua en el conflicto Rusia-Ucrania se mantenga hasta el 8 de enero (El Mundo)",
-        "Moscú y Kiev denuncian incumplimientos mutuos de la tregua (El Mundo)",
-        "SpaceX confirma que ralentizó el sistema Starlink en Ucrania (eldiario.es)",
-        "SpaceX admite que esa limitación debilitó las defensas aéreas ucranianas ante ataques rusos (La Vanguardia)"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "medida técnica neutra",
-        "polo_b": "decisión con consecuencias militares graves",
-        "resumen": "Los medios difieren en si la limitación de Starlink se presenta como un hecho técnico puntual o como una acción que afectó directamente la capacidad defensiva de Ucrania."
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
-          "link": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
-          "position": 50,
-          "focus": "Trata un hecho distinto (tregua comercial China-EEUU); no se relaciona con el eje Starlink, por lo que no aplica posición en esa escala."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Europa pide que la tregua siga hasta  el 8 de enero mientras Moscú y Kiev denuncian incumplimientos",
-          "link": "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
-          "position": 50,
-          "focus": "Trata un hecho distinto (tregua bélica Rusia-Ucrania); tampoco corresponde al eje Starlink."
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "SpaceX confirma que ralentizó el sistema de Internet por satélite Starlink en Ucrania",
-          "link": "https://www.eldiario.es/internacional/spacex-confirma-ralentizo-sistema-internet-satelite-starlink-ucrania_1_13757642.html",
-          "position": 25,
-          "focus": "Describe la ralentización de Starlink como un hecho confirmado por SpaceX, sin vincularlo explícitamente a consecuencias militares."
+          "focus": "Resalta exclusivamente la alerta sobre el deterioro del Estado de bienestar y servicios públicos, un ángulo distinto al resto"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
-          "link": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
-          "position": 80,
-          "focus": "Enfatiza que la limitación debilitó las defensas aéreas ucranianas, atribuyendo una consecuencia directa en el conflicto."
-        }
-      ],
-      "rango": 55,
-      "discrepancia": "media",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Espanol"
-      ]
-    },
-    {
-      "neutral_headline": "Álvarez de Toledo pronuncia un discurso en el marco de la investidura y la formación de nueva mayoría parlamentaria",
-      "section": "Politica",
-      "facts": [
-        "Álvarez de Toledo pronunció un discurso político",
-        "El discurso se enmarca en el proceso de formación de Gobierno tras las elecciones",
-        "Abascal también dio un paso al frente en el mismo contexto",
-        "Existieron críticas cruzadas entre Feijóo y Álvarez de Toledo en el pasado"
-      ],
-      "tipo_divergencia": "editorial",
-      "eje": {
-        "polo_a": "crítica/distancia hacia Álvarez de Toledo",
-        "polo_b": "elogio/respaldo a su papel político",
-        "resumen": "Los medios difieren en si presentan a Álvarez de Toledo como una figura contradictoria o como una líder consolidada y útil para el nuevo ciclo político"
-      },
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
-          "link": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
-          "position": 15,
-          "focus": "Destaca la contradicción entre las críticas pasadas de Feijóo y Álvarez de Toledo entre sí, sugiriendo hipocresía o cambio de posición; omite el contenido del discurso actual"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "De guerrera cultural a mujer de Estado",
-          "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0e14fc6c831a3f8b459f.html",
-          "position": 85,
-          "focus": "Enfatiza una transformación positiva de su figura, de activista a estadista; omite controversias o críticas previas"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Álvarez de Toledo inicia el plan del PP para «revertir» el sanchismo",
-          "link": "https://www.abc.es/espana/feijoo-ordena-revertir-ultima-legislatura-sanchez-20261224011350-nt.html",
-          "position": 70,
-          "focus": "Presenta el discurso como parte estratégica de un plan del PP contra el sanchismo, dándole un rol protagonista y funcional dentro del partido"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Cayetana Álvarez de Toledo, un anticipo de lo que viene",
-          "link": "https://www.lavanguardia.com/politica/20261223/11715991/cayetana-alvarez-toledo-anticipo-viene.html",
-          "position": 50,
-          "focus": "Plantea el discurso como señal o anticipo de tendencias futuras, con tono más analítico y ambiguo sobre su significado"
+          "headline": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
+          "link": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html",
+          "position": 20,
+          "focus": "Pone el foco en la petición de 'respeto y concordia' y el riesgo de normalizar el enfrentamiento"
         },
         {
           "outlet": "El Espanol",
-          "headline": "El discurso de Álvarez de Toledo y el paso al frente de Abascal cohesionan a la nueva mayoría ante el reto de formar Gobierno",
-          "link": "https://www.elespanol.com/espana/politica/20261224/discurso-alvarez-toledo-paso-frente-abascal-cohesionan-nueva-mayoria-reto-formar-gobierno/1003744506082_0.html",
-          "position": 60,
-          "focus": "Sitúa el discurso junto al paso al frente de Abascal como factores que cohesionan a la nueva mayoría parlamentaria, centrando el foco en el contexto de gobernabilidad más que en la figura individual"
+          "headline": "El Rey pide que no se 'normalice el enfrentamiento' tras el 29-N: 'Los jóvenes no os merecéis un país enfadado y dividido'",
+          "link": "https://www.elespanol.com/espana/20261224/rey-pide-no-normalice-enfrentamiento-jovenes-mereceis-pais-enfadado-dividido/1003744507155_0.html",
+          "position": 15,
+          "focus": "Conecta el mensaje con el contexto del 29-N y cita directamente la frase sobre los jóvenes y un país dividido"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
+          "link": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html",
+          "position": 50,
+          "focus": "No cubre el contenido del discurso sino las reacciones políticas contrapuestas (PP vs Frente Amplio), un enfoque meta-informativo distinto"
         }
       ],
       "rango": 70,
       "discrepancia": "alta",
       "silenciosos": [
-        "20minutos",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Tres piezas informativas sobre temas distintos: incendio forestal, un juicio judicial y tensiones internas en el PSOE",
-      "section": "Politica",
+      "neutral_headline": "Ikea sufre un ciberataque; el Papa pronuncia su mensaje de Navidad sobre Gaza, Ucrania y Sudán",
+      "section": "Internacional",
       "facts": [
-        "Un incendio es calificado como el peor de la historia de España y ocurrió en fechas navideñas",
-        "Se desarrolla un juicio en el que declara una persona con título de marquesa",
-        "Existe malestar dentro del PSOE por críticas dirigidas a Armengol",
-        "Hay dudas sobre la continuidad de varios exministros en el Congreso"
+        "Ikea fue víctima de un ciberataque, dentro de una ola que afecta a grandes empresas españolas",
+        "El Papa pronunció la bendición Urbi et Orbi",
+        "El Papa mencionó el sufrimiento de los niños en Gaza, Ucrania y Sudán",
+        "El Papa usó la expresión 'la oscuridad y el frío' al referirse a los niños de Ucrania y Gaza",
+        "Se celebró una misa de Navidad en la única iglesia de Gaza",
+        "El patriarca de Jerusalén declaró 'Necesitamos paz, reconstrucción y una solución'"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
-          "outlet": "El Mundo",
-          "headline": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
-          "link": "https://www.elmundo.es/papel/historias/2026/12/23/6b253c6ffdddff8a038b459e.html",
+          "outlet": "El Pais",
+          "headline": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+          "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
           "position": 50,
-          "focus": "Centra el relato en la magnitud del incendio y su impacto sobre la población afectada, sin atribuir responsabilidades políticas"
+          "focus": "Informa sobre el ciberataque a Ikea dentro de una ola que afecta a grandes empresas españolas; no guarda relación temática con el mensaje papal."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+          "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+          "position": 50,
+          "focus": "Resalta el contenido general del Urbi et Orbi, citando tres conflictos: Gaza, Ucrania y Sudán."
         },
         {
           "outlet": "eldiario.es",
-          "headline": "Una marquesa en el estrado",
-          "link": "https://www.eldiario.es/blog/sin-filtro/marquesa-estrado_132_13755548.html",
+          "headline": "El Papa felicita la Navidad clamando contra “la oscuridad y el frío” de los niños de Ucrania y Gaza",
+          "link": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html",
           "position": 50,
-          "focus": "Pone el foco en el desarrollo judicial y en la figura de un testigo con título nobiliario, sin detallar el contexto del caso"
+          "focus": "Se centra en la frase simbólica del Papa sobre 'la oscuridad y el frío', mencionando solo Ucrania y Gaza, sin incluir Sudán."
         },
         {
           "outlet": "El Espanol",
-          "headline": "Malestar en el PSOE por los dardos contra Armengol y dudas sobre la continuidad de los exministros en el Congreso",
-          "link": "https://www.elespanol.com/espana/politica/20261224/malestar-psoe-dardos-armengol-dudas-continuidad-exministros-congreso/1003744505917_0.html",
+          "headline": "La misa de Navidad en la única iglesia de Gaza del patriarca de Jerusalén: \"Necesitamos paz, reconstrucción y una solución\"",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261224/misa-navidad-unica-iglesia-gaza-patriarca-jerusalen-necesitamos-paz-reconstruccion-solucion/1003744503717_0.html",
           "position": 50,
-          "focus": "Resalta la tensión interna del PSOE y la incertidumbre sobre cargos políticos, sin profundizar en las causas del conflicto"
+          "focus": "Pone el foco en un hecho concreto, la misa en la única iglesia de Gaza, y en las declaraciones del patriarca sobre necesidades locales."
         }
       ],
       "rango": 0,
@@ -337,93 +119,101 @@
       "silenciosos": [
         "20minutos",
         "ABC",
-        "El Pais",
         "La Vanguardia"
       ]
     },
     {
-      "neutral_headline": "Reflexiones sobre la trayectoria o un hecho reciente vinculado a Clint Eastwood",
-      "section": "Cultura",
+      "neutral_headline": "Ataques en Ucrania durante la primera jornada de la tregua navideña dejan al menos dos muertos",
+      "section": "Internacional",
       "facts": [
-        "Los tres titulares mencionan a Clint Eastwood como protagonista de la pieza"
+        "Al menos dos personas murieron y diez resultaron heridas en Ucrania durante la primera jornada de la tregua navideña (El Mundo, eldiario.es, 20minutos)",
+        "2024 es, según El País, el año más sangriento en Ucrania desde 2022 pese a la tregua",
+        "20minutos informa de un ataque frustrado contra un alto cargo en Rusia durante la misma jornada"
       ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco unilateral en las víctimas ucranianas",
+        "polo_b": "foco en la reciprocidad de los ataques (ambos bandos)",
+        "resumen": "Los medios difieren en si enmarcan la ruptura de la tregua como un daño solo a Ucrania o como un fracaso compartido con ataques también contra Rusia"
+      },
       "frames": [
         {
-          "outlet": "El Mundo",
-          "headline": "La conexión española de Clint Eastwood",
-          "link": "https://www.elmundo.es/cultura/2026/12/23/6b2c106621efa0c12e8b459d.html",
-          "position": 50,
-          "focus": "Sugiere un vínculo o conexión de Eastwood con España, sin más detalle factual disponible"
+          "outlet": "El Pais",
+          "headline": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+          "link": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+          "position": 20,
+          "focus": "Amplía la mirada al balance anual de víctimas en Ucrania, reforzando la narrativa de sufrimiento continuado sin mencionar acciones rusas atacadas"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Clint Eastwood: The End",
-          "link": "https://www.lavanguardia.com/cultura/20261224/11716168/clint-eastwood-the-end.html",
-          "position": 50,
-          "focus": "Usa un título evocador ('The End') que podría aludir a un cierre o final, sin precisar el hecho"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "A la manera de Clint",
-          "link": "https://www.elespanol.com/el-cultural/cine/20261224/manera-clint/1003744506450_12.html",
-          "position": 50,
-          "focus": "Plantea una comparación o homenaje al estilo de Eastwood, sin especificar el suceso"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "ABC",
-        "El Pais",
-        "eldiario.es"
-      ]
-    },
-    {
-      "neutral_headline": "Tres informaciones distintas sobre infraestructuras urbanas en Madrid y Barcelona",
-      "section": "Sociedad",
-      "facts": [
-        "El proyecto de Madrid Río promovido por Almeida concluyó tras 800 días de obras",
-        "El nuevo túnel conecta con el túnel de Gallardón y cierra parte de la brecha de la A-5",
-        "Almeida alude a Feijoó respecto a otros planes pendientes",
-        "El parking público de Madrid sale a concurso",
-        "Según eldiario.es, ese parking factura 1,8 millones de euros al año sin pagar canon por una concesión de origen franquista",
-        "Según La Vanguardia, una sobreexcavación mal interpretada provocó el socavón de Sant Gervasi"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
           "outlet": "El Mundo",
-          "headline": "Almeida ya tiene su Madrid Río tras 800 días de obras: cicatriza parte de la brecha de la A-5 con un túnel que conecta con el de Gallardón y mira ahora a Feijoó para otros planes pendientes",
-          "link": "https://www.elmundo.es/madrid/2026/12/24/6b2c0c0d21efa007558b4581.html",
-          "position": 50,
-          "focus": "Destaca la finalización de la obra de Madrid Río bajo la gestión de Almeida y su conexión con proyectos futuros con Feijoó; no trata del parking ni del socavón."
+          "headline": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
+          "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e329021efa03f038b4582.html",
+          "position": 35,
+          "focus": "Reporta cifras concretas de muertos y heridos en Ucrania sin mencionar el lado ruso"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "A concurso el parking público de Madrid que factura 1,8 millones al año sin pagar canon gracias a una concesión franquista",
-          "link": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
-          "position": 50,
-          "focus": "Se centra en la falta de pago de canon de un parking público madrileño por una concesión franquista, un asunto de gestión municipal distinto al de Madrid Río."
+          "headline": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
+          "link": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
+          "position": 35,
+          "focus": "Misma cobertura que El Mundo, centrada exclusivamente en las víctimas ucranianas"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Una sobreexcavación mal interpretada provocó el socavón de Sant Gervasi",
-          "link": "https://www.lavanguardia.com/local/barcelona/20261223/11716038/sobreexcavacion-interpretacion-erronea-socavon-sant-gervasi-responsabilidades.html",
+          "outlet": "20minutos",
+          "headline": "Fracaso en el primer día de tregua: al menos dos muertos en Ucrania y un ataque frustrado contra un alto cargo en Rusia",
+          "link": "https://www.20minutos.es/internacional/rusia-dice-haber-frustrado-atentado-contra-alto-militar-moscu-orquestado-por-ucrania_7077679_0.html",
+          "position": 70,
+          "focus": "Incluye el ataque frustrado contra un alto cargo ruso, equilibrando la narrativa de fracaso de la tregua entre ambos bandos"
+        }
+      ],
+      "rango": 50,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Ikea sufre un incidente de ciberseguridad que expone datos de clientes",
+      "section": "Economia",
+      "facts": [
+        "Ikea sufrió un incidente/ciberataque de ciberseguridad",
+        "Se expusieron nombres y correos electrónicos de clientes de Ikea",
+        "El Pais informa, en una pieza distinta, de la cancelación de 16 series en plataformas de streaming en Nochebuena"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche",
+          "link": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html",
           "position": 50,
-          "focus": "Informa sobre la causa técnica del socavón de Sant Gervasi en Barcelona, sin relación directa con las otras dos piezas madrileñas."
+          "focus": "Pieza sobre un hecho distinto (cancelación de series en streaming), no relacionado con el ciberataque a Ikea; no aporta divergencia comparable sobre ese hecho"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Ikea sufre un ciberataque que expone los nombres y correos electrónicos de sus clientes",
+          "link": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html",
+          "position": 50,
+          "focus": "Reporta el ciberataque a Ikea y la exposición de nombres y correos de clientes, usando el término 'ciberataque'"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos de sus clientes",
+          "link": "https://www.20minutos.es/tecnologia/ikea-informa-un-incidente-ciberseguridad-que-expone-los-nombres-correos-electronicos-sus-clientes_7077692_0.html",
+          "position": 50,
+          "focus": "Reporta el mismo incidente de seguridad en Ikea con los mismos datos expuestos, usando el término más neutro 'incidente de ciberseguridad'"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
-        "20minutos",
-        "ABC",
         "El Espanol",
-        "El Pais"
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
       ]
     }
   ]

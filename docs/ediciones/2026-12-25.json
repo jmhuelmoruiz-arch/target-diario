@@ -1,0 +1,220 @@
+{
+  "fecha": "2026-12-25T11:45:09.924130+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "El Rey pronuncia su mensaje de Navidad tras la nueva legislatura, con llamadas a la concordia y referencias al Estado de bienestar",
+      "section": "Politica",
+      "facts": [
+        "El Rey Felipe VI pronunció su mensaje de Navidad",
+        "El Rey instó a superar el clima de división en la nueva etapa política (El País)",
+        "El Rey afirmó: 'Normalizar el enfrentamiento y la división es fallar como sociedad' (El Mundo)",
+        "El Rey alertó sobre el 'deterioro del Estado de bienestar y algunos servicios públicos' (ABC)",
+        "El Rey pidió 'respeto y concordia' en la política (La Vanguardia)",
+        "El Rey dijo: 'Los jóvenes no os merecéis un país enfadado y dividido' (El Español)",
+        "El PP calificó el discurso de 'reconfortante' (20minutos)",
+        "Frente Amplio ironizó agradeciendo a 'Steven Spielberg por la dirección' (20minutos)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en reconciliación/división política",
+        "polo_b": "foco en crítica al Estado de bienestar",
+        "resumen": "La mayoría de medios centra la cobertura en el llamado a la concordia política, mientras ABC destaca la advertencia sobre el deterioro de los servicios públicos y 20minutos se centra en las reacciones partidistas al discurso."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+          "link": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+          "position": 20,
+          "focus": "Destaca el llamado a superar la división en la nueva etapa política; omite la referencia al Estado de bienestar"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+          "link": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
+          "position": 15,
+          "focus": "Enfatiza la cita textual sobre normalizar el enfrentamiento como fallo social; centra todo el encuadre en la reconciliación"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+          "link": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
+          "position": 85,
+          "focus": "Resalta exclusivamente la alerta sobre el deterioro del Estado de bienestar y servicios públicos, un ángulo distinto al resto"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
+          "link": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html",
+          "position": 20,
+          "focus": "Pone el foco en la petición de 'respeto y concordia' y el riesgo de normalizar el enfrentamiento"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Rey pide que no se 'normalice el enfrentamiento' tras el 29-N: 'Los jóvenes no os merecéis un país enfadado y dividido'",
+          "link": "https://www.elespanol.com/espana/20261224/rey-pide-no-normalice-enfrentamiento-jovenes-mereceis-pais-enfadado-dividido/1003744507155_0.html",
+          "position": 15,
+          "focus": "Conecta el mensaje con el contexto del 29-N y cita directamente la frase sobre los jóvenes y un país dividido"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
+          "link": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html",
+          "position": 50,
+          "focus": "No cubre el contenido del discurso sino las reacciones políticas contrapuestas (PP vs Frente Amplio), un enfoque meta-informativo distinto"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Ikea sufre un ciberataque; el Papa pronuncia su mensaje de Navidad sobre Gaza, Ucrania y Sudán",
+      "section": "Internacional",
+      "facts": [
+        "Ikea fue víctima de un ciberataque, dentro de una ola que afecta a grandes empresas españolas",
+        "El Papa pronunció la bendición Urbi et Orbi",
+        "El Papa mencionó el sufrimiento de los niños en Gaza, Ucrania y Sudán",
+        "El Papa usó la expresión 'la oscuridad y el frío' al referirse a los niños de Ucrania y Gaza",
+        "Se celebró una misa de Navidad en la única iglesia de Gaza",
+        "El patriarca de Jerusalén declaró 'Necesitamos paz, reconstrucción y una solución'"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+          "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+          "position": 50,
+          "focus": "Informa sobre el ciberataque a Ikea dentro de una ola que afecta a grandes empresas españolas; no guarda relación temática con el mensaje papal."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+          "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+          "position": 50,
+          "focus": "Resalta el contenido general del Urbi et Orbi, citando tres conflictos: Gaza, Ucrania y Sudán."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El Papa felicita la Navidad clamando contra “la oscuridad y el frío” de los niños de Ucrania y Gaza",
+          "link": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html",
+          "position": 50,
+          "focus": "Se centra en la frase simbólica del Papa sobre 'la oscuridad y el frío', mencionando solo Ucrania y Gaza, sin incluir Sudán."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La misa de Navidad en la única iglesia de Gaza del patriarca de Jerusalén: \"Necesitamos paz, reconstrucción y una solución\"",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261224/misa-navidad-unica-iglesia-gaza-patriarca-jerusalen-necesitamos-paz-reconstruccion-solucion/1003744503717_0.html",
+          "position": 50,
+          "focus": "Pone el foco en un hecho concreto, la misa en la única iglesia de Gaza, y en las declaraciones del patriarca sobre necesidades locales."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Ataques en Ucrania durante la primera jornada de la tregua navideña dejan al menos dos muertos",
+      "section": "Internacional",
+      "facts": [
+        "Al menos dos personas murieron y diez resultaron heridas en Ucrania durante la primera jornada de la tregua navideña (El Mundo, eldiario.es, 20minutos)",
+        "2024 es, según El País, el año más sangriento en Ucrania desde 2022 pese a la tregua",
+        "20minutos informa de un ataque frustrado contra un alto cargo en Rusia durante la misma jornada"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco unilateral en las víctimas ucranianas",
+        "polo_b": "foco en la reciprocidad de los ataques (ambos bandos)",
+        "resumen": "Los medios difieren en si enmarcan la ruptura de la tregua como un daño solo a Ucrania o como un fracaso compartido con ataques también contra Rusia"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+          "link": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+          "position": 20,
+          "focus": "Amplía la mirada al balance anual de víctimas en Ucrania, reforzando la narrativa de sufrimiento continuado sin mencionar acciones rusas atacadas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
+          "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e329021efa03f038b4582.html",
+          "position": 35,
+          "focus": "Reporta cifras concretas de muertos y heridos en Ucrania sin mencionar el lado ruso"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
+          "link": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
+          "position": 35,
+          "focus": "Misma cobertura que El Mundo, centrada exclusivamente en las víctimas ucranianas"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Fracaso en el primer día de tregua: al menos dos muertos en Ucrania y un ataque frustrado contra un alto cargo en Rusia",
+          "link": "https://www.20minutos.es/internacional/rusia-dice-haber-frustrado-atentado-contra-alto-militar-moscu-orquestado-por-ucrania_7077679_0.html",
+          "position": 70,
+          "focus": "Incluye el ataque frustrado contra un alto cargo ruso, equilibrando la narrativa de fracaso de la tregua entre ambos bandos"
+        }
+      ],
+      "rango": 50,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Ikea sufre un incidente de ciberseguridad que expone datos de clientes",
+      "section": "Economia",
+      "facts": [
+        "Ikea sufrió un incidente/ciberataque de ciberseguridad",
+        "Se expusieron nombres y correos electrónicos de clientes de Ikea",
+        "El Pais informa, en una pieza distinta, de la cancelación de 16 series en plataformas de streaming en Nochebuena"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche",
+          "link": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html",
+          "position": 50,
+          "focus": "Pieza sobre un hecho distinto (cancelación de series en streaming), no relacionado con el ciberataque a Ikea; no aporta divergencia comparable sobre ese hecho"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Ikea sufre un ciberataque que expone los nombres y correos electrónicos de sus clientes",
+          "link": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html",
+          "position": 50,
+          "focus": "Reporta el ciberataque a Ikea y la exposición de nombres y correos de clientes, usando el término 'ciberataque'"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos de sus clientes",
+          "link": "https://www.20minutos.es/tecnologia/ikea-informa-un-incidente-ciberseguridad-que-expone-los-nombres-correos-electronicos-sus-clientes_7077692_0.html",
+          "position": 50,
+          "focus": "Reporta el mismo incidente de seguridad en Ikea con los mismos datos expuestos, usando el término más neutro 'incidente de ciberseguridad'"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "El Mundo",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
