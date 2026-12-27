@@ -1,0 +1,311 @@
+{
+  "fecha": "2026-12-27T11:24:40.379318+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Feijóo se pronuncia sobre el pacto con Vox, el papel de España en el PPE y la ronda de consultas del Rey",
+      "section": "Politica",
+      "facts": [
+        "Vox afirma que es imposible dar una fecha para cerrar un acuerdo con el PP (El País)",
+        "Feijóo dice a sus socios del PPE que España debe influir tanto como Alemania (El Mundo)",
+        "Feijóo pide una 'reconsideración' a los partidos que no acudan a la ronda de consultas del Rey (La Vanguardia)",
+        "Feijóo pide a los partidos separatistas que no den plantón al Rey (El Español)",
+        "Feijóo pide a los partidos que no acudirán a la ronda del Rey que rectifiquen (20minutos)",
+        "Feijóo usa la expresión 'no se puede disfrazar de rebeldía la mala educación' (El Español, 20minutos)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
+          "link": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+          "position": 50,
+          "focus": "Destaca la cautela de Vox sobre los plazos de un posible acuerdo con el PP, sin entrar en el tema de la ronda de consultas del Rey."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Feijóo avisa a sus socios del PPE de que España debe influir tanto como Alemania: \"Vamos a tirar del carro\"",
+          "link": "https://www.elmundo.es/espana/2026/12/26/6b2fda7dfdddff380e8b45b0.html",
+          "position": 50,
+          "focus": "Centra la noticia en el discurso de Feijóo ante el PPE sobre el peso de España en Europa, un asunto distinto al de la ronda real."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Feijóo pide a los partidos que plantan al Rey en la ronda de consultas una “reconsideración”",
+          "link": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+          "position": 50,
+          "focus": "Usa un tono más institucional, hablando de 'reconsideración' sin citar directamente la frase sobre la 'mala educación'."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
+          "link": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
+          "position": 50,
+          "focus": "Enfatiza la crítica directa de Feijóo a los partidos separatistas, citando textualmente su frase más dura."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
+          "link": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
+          "position": 50,
+          "focus": "Reproduce la misma cita de Feijóo que El Español, con ligera variación en la paráfrasis, centrada en pedir rectificación."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Israel mata al jefe del Estado Mayor de Hizbulá en un bombardeo cerca de Beirut; el grupo confirma la muerte y Israel ataca de nuevo",
+      "section": "Internacional",
+      "facts": [
+        "Israel realizó un bombardeo aéreo cerca de Beirut que, según Israel, acabó con la vida del jefe del Estado Mayor de Hizbulá",
+        "Hizbulá confirmó la muerte de su jefe del Estado Mayor",
+        "Tras la confirmación, Hizbulá levantó el bloqueo que mantenía sobre el aeropuerto de Beirut",
+        "Israel llevó a cabo nuevos ataques contra Líbano después de la muerte del jefe de Hizbulá",
+        "El Pais aborda, en una pieza distinta, denuncias sobre las condiciones de los presos palestinos en cárceles israelíes bajo el gobierno de Netanyahu"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+          "link": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
+          "position": 50,
+          "focus": "Pieza sobre un tema distinto (condiciones carcelarias de presos palestinos), no reporta el mismo hecho que las demás"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
+          "link": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
+          "position": 50,
+          "focus": "Se centra en la escalada posterior: nuevos ataques israelíes tras la muerte del jefe de Hizbulá, dando por hecha su eliminación"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Hizbulá confirma el asesinato de su jefe del Estado Mayor y levanta el bloqueo del aeropuerto de Beirut",
+          "link": "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html",
+          "position": 50,
+          "focus": "Destaca la confirmación de Hizbulá y la consecuencia inmediata (fin del bloqueo del aeropuerto), con la noticia ya consolidada"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
+          "link": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html",
+          "position": 50,
+          "focus": "Reporta la confirmación de Hizbulá sobre la muerte de su jefe, en un momento similar de consolidación informativa"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Israel asegura que ha matado al jefe del Estado Mayor de Hezbolá en un bombardeo aéreo cerca de Beirut",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261226/israel-asegura-matado-jefe-mayor-hezbola-bombardeo-aereo-cerca-beirut/1003744507975_0.html",
+          "position": 50,
+          "focus": "Se basa en la versión israelí, usando 'asegura' para indicar que aún no hay confirmación independiente, reflejando una etapa más temprana"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Tensión militar entre EEUU y Cuba escala con movilizaciones y advertencias cruzadas",
+      "section": "Internacional",
+      "facts": [
+        "Trump ha incrementado la presión militar sobre Cuba",
+        "Se han restringido vuelos en el espacio aéreo del Caribe",
+        "Cuba ha movilizado tropas especiales",
+        "El presidente cubano ha respondido públicamente a las amenazas militares de EEUU afirmando que no habrá rendición",
+        "Existe oposición a una intervención militar en Cuba entre sectores republicanos en EEUU"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+          "link": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+          "position": 50,
+          "focus": "Se centra en la reacción política interna en EEUU, especialmente la resistencia republicana a una intervención militar."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El presidente cubano responde a las amenazas militares de EEUU: \"No va a haber rendición, ni sorpresas\"",
+          "link": "https://www.eldiario.es/internacional/presidente-cubano-responde-amenazas-militares-eeuu-no-haber-rendicion-sorpresas_1_13760220.html",
+          "position": 50,
+          "focus": "Se centra en la respuesta del gobierno cubano ante las amenazas estadounidenses, citando directamente al presidente cubano."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Trump eleva la presión militar sobre Cuba y restringe el tráfico aéreo en el Caribe: La Habana moviliza a sus tropas especiales",
+          "link": "https://www.elespanol.com/mundo/america/20261227/trump-eleva-presion-militar-cuba-restringe-trafico-aereo-caribe-habana-moviliza-tropas-especiales/1003744507946_0.html",
+          "position": 50,
+          "focus": "Se centra en las acciones concretas de escalada militar: restricciones aéreas y movilización de tropas cubanas."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Movimientos políticos en torno a Cataluña y el independentismo: Puigdemont, Junts, izquierdas y alianzas en el Senado",
+      "section": "Politica",
+      "facts": [
+        "Puigdemont ha renovado su entorno cercano dentro de Junts (El País)",
+        "En el concierto navideño del Palau de la Música hubo gritos y esteladas en apoyo a Puigdemont (El Mundo)",
+        "Las izquierdas en Catalunya están moviéndose entre la posibilidad de un frente conjunto y la necesidad de acuerdos ante Feijóo (eldiario.es)",
+        "Albiol afirma que Catalunya tendrá una fórmula propia dentro del gobierno (La Vanguardia)",
+        "Bildu, ERC y BNG han sellado una alianza llamada 'Naciones por la Soberanía' como tercera fuerza en el Senado (El Español)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Puigdemont escoge una nueva guardia pretoriana para reprogramar a Junts",
+          "link": "https://elpais.com/espana/catalunya/2026-12-27/puigdemont-escoge-una-nueva-guardia-pretoriana-para-reprogramar-a-junts.html",
+          "position": 50,
+          "focus": "Centra el foco en los cambios internos de Junts bajo el liderazgo de Puigdemont, sin relacionarlo con otros hechos del día."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El independentismo jalea a Puigdemont entre gritos y 'estelades' en el concierto navideño del Palau de la Música",
+          "link": "https://www.elmundo.es/cataluna/2026/12/26/6b30303721efa0e1068b4580.html",
+          "position": 50,
+          "focus": "Describe un acto cultural (concierto) como escenario de apoyo simbólico a Puigdemont, con énfasis en el ambiente y los símbolos independentistas."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
+          "link": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
+          "position": 50,
+          "focus": "Analiza la estrategia de las izquierdas catalanas frente a un escenario político más amplio marcado por Feijóo."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Albiol: “La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
+          "link": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html",
+          "position": 50,
+          "focus": "Recoge una declaración de Albiol sobre el tratamiento institucional de Catalunya en un futuro gobierno."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "\"Naciones por la Soberanía\": Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
+          "link": "https://www.elespanol.com/espana/politica/20261227/naciones-soberania-eh-bildu-erc-bng-sellan-alianza-senado-tercera-fuerza-camara/1003744508048_0.html",
+          "position": 50,
+          "focus": "Informa sobre una alianza parlamentaria entre tres partidos nacionalistas/independentistas en el Senado."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Aumento de ciberataques afecta a instituciones y empresas en España",
+      "section": "Sociedad",
+      "facts": [
+        "Se ha producido una ola de ciberataques",
+        "El Gobierno cuenta con un 'escudo digital' que segun eldiario.es esta siendo desbordado",
+        "Segun La Vanguardia, los ciberataques en España se disparan por encima de la media de la UE",
+        "Un proveedor de la empresa de alarmas ADT sufrio un ciberataque que pone en riesgo datos y claves de seguridad de sus usuarios, segun El Espanol",
+        "Segun 20minutos, en la banca el dinero puede ser lo menos valioso ante un ciberataque"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "eldiario.es",
+          "headline": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
+          "link": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
+          "position": 50,
+          "focus": "Centra el foco en la insuficiencia de la respuesta gubernamental ante la ola de ataques"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Los ciberataques encienden la alerta: en España se disparan por encima de la UE",
+          "link": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
+          "position": 50,
+          "focus": "Compara la situacion de España con el resto de la UE, destacando el aumento relativo"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Un ciberataque a un proveedor de la empresa de alarmas ADT pone en riesgo los datos y claves de seguridad de sus usuarios",
+          "link": "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html",
+          "position": 50,
+          "focus": "Detalla un caso concreto: el ciberataque a un proveedor de ADT y el riesgo para los usuarios"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "En plena oleada de ciberataques, el dinero puede ser lo menos valioso de un banco",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/plena-oleada-ciberataques-dinero-puede-ser-menos-valioso-un-banco_7077549_0.html",
+          "position": 50,
+          "focus": "Pone el acento en el sector bancario y en que informacion o datos pueden ser mas valiosos que el dinero"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Mundo",
+        "El Pais"
+      ]
+    },
+    {
+      "neutral_headline": "Rusia protagoniza dos incidentes militares distintos en el norte de Europa: un misil abatido en Finlandia y un avión interceptado en el Báltico",
+      "section": "Internacional",
+      "facts": [
+        "Finlandia abatió un misil ruso que, según El Mundo, estaba a tres minutos de un polvorín que arma a Ucrania",
+        "Cazas polacos interceptaron un avión militar ruso sobre aguas internacionales del mar Báltico, según El Español y 20minutos",
+        "El Español recoge una declaración calificando la acción rusa como una nueva 'provocación'"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
+          "link": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html",
+          "position": 50,
+          "focus": "Se centra en el misil ruso derribado por Finlandia y su proximidad a un depósito de armamento para Ucrania; no menciona el incidente del avión en el Báltico"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Cazas polacos interceptan un avión militar de Rusia en aguas internacionales del Báltico: \"Los rusos vuelven a provocar\"",
+          "link": "https://www.elespanol.com/mundo/europa/20261226/cazas-polacos-interceptan-avion-militar-rusia-aguas-internacionales-baltico-rusos-vuelven-provocar/1003744507931_0.html",
+          "position": 50,
+          "focus": "Destaca la interceptación polaca y añade una cita que enmarca la acción rusa como 'provocación'"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Polonia intercepta un avión militar ruso sobre aguas internacionales del mar Báltico",
+          "link": "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html",
+          "position": 50,
+          "focus": "Describe de forma neutra la interceptación del avión ruso por Polonia sobre el Báltico, sin valoraciones adicionales"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
