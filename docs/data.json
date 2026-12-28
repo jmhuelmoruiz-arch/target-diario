@@ -1,153 +1,221 @@
 {
-  "fecha": "2026-12-27T11:24:40.379318+00:00",
+  "fecha": "2026-12-28T13:36:50.803304+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "Feijóo se pronuncia sobre el pacto con Vox, el papel de España en el PPE y la ronda de consultas del Rey",
-      "section": "Politica",
+      "neutral_headline": "Estados Unidos lanza un ataque militar contra objetivos en Cuba",
+      "section": "Internacional",
       "facts": [
-        "Vox afirma que es imposible dar una fecha para cerrar un acuerdo con el PP (El País)",
-        "Feijóo dice a sus socios del PPE que España debe influir tanto como Alemania (El Mundo)",
-        "Feijóo pide una 'reconsideración' a los partidos que no acudan a la ronda de consultas del Rey (La Vanguardia)",
-        "Feijóo pide a los partidos separatistas que no den plantón al Rey (El Español)",
-        "Feijóo pide a los partidos que no acudirán a la ronda del Rey que rectifiquen (20minutos)",
-        "Feijóo usa la expresión 'no se puede disfrazar de rebeldía la mala educación' (El Español, 20minutos)"
+        "Estados Unidos atacó objetivos en Cuba",
+        "Trump anunció el ataque como un \"ataque de precisión\"",
+        "El ataque se dirigió contra objetivos militares, según El Mundo y El País",
+        "El Español precisa que se atacaron dos centros militares para \"eliminar sus drones y misiles\"",
+        "La Vanguardia describe el ataque como un intento de forzar el colapso del régimen cubano",
+        "Abascal (Vox) apoyó el ataque y declaró que el régimen \"no sobrevivirá\" sin apoyo exterior, según ABC"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "ataque limitado y defensivo (precisión militar)",
+        "polo_b": "ataque como vía para derrocar al régimen",
+        "resumen": "Los medios difieren en si enmarcan el ataque como una acción militar acotada o como un movimiento orientado a provocar un cambio de régimen en Cuba."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+          "link": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+          "position": 20,
+          "focus": "Recoge la versión oficial de EE.UU. ('ataque de precisión') sin interpretar intenciones de cambio de régimen."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
+          "link": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
+          "position": 20,
+          "focus": "Atribuye el anuncio a Trump y repite el término 'ataque de precisión' contra objetivos militares, sin mencionar objetivo político."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Abascal apoya el ataque y cree que el régimen «no sobrevivirá» sin el apoyo exterior",
+          "link": "https://www.abc.es/espana/abascal-apoya-ataque-estados-unidos-cuba-cree-20261228125332-nt.html",
+          "position": 85,
+          "focus": "Centra el foco en la reacción política interna (Abascal) y en el juicio de que el régimen no sobrevivirá, introduciendo una lectura de cambio de régimen."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Estados Unidos ataca Cuba",
+          "link": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html",
+          "position": 50,
+          "focus": "Titular escueto y neutro, solo constata el hecho del ataque sin calificarlo ni interpretar objetivos."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "EE.UU. lanza un ataque militar para forzar el colapso del régimen de Cuba",
+          "link": "https://www.lavanguardia.com/internacional/20261228/11717962/estados-unidos-lanza-ataque-cuba.html",
+          "position": 90,
+          "focus": "Explicita que el objetivo del ataque es forzar el colapso del régimen cubano, una interpretación de intención política."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "EEUU lanza un ataque \"de precisión\" en Cuba contra dos centros militares para \"eliminar sus drones y misiles\"",
+          "link": "https://www.elespanol.com/mundo/20261228/trump-afirma-ejercito-estadounidense-lanzado-ataque-precision-cuba/1003744508433_0.html",
+          "position": 15,
+          "focus": "Detalla objetivos militares concretos (drones y misiles) reforzando la idea de un ataque técnico y limitado, no de cambio de régimen."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Trump ataca Cuba",
+          "link": "https://www.20minutos.es/internacional/trump-anuncia-un-ataque-contra-cuba-para-destruir-su-programa-drones-misiles_7078166_0.html",
+          "position": 50,
+          "focus": "Titular mínimo que solo identifica actor y acción, sin aportar interpretación sobre el objetivo del ataque."
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Reacciones políticas divididas en España y América Latina tras el ataque de EEUU a Cuba",
+      "section": "Internacional",
+      "facts": [
+        "Estados Unidos atacó Cuba",
+        "Según El País, Argentina y Colombia defienden el ataque mientras Brasil y México lo condenan",
+        "Feijóo pidió 'contención y respeto al Derecho Internacional' y una 'transición pacífica' hacia la democracia (El Mundo, El Español)",
+        "Abascal apoyó el ataque y declaró que el régimen 'no sobrevivirá' sin apoyo exterior (ABC)",
+        "Según La Vanguardia, Abascal justificó el ataque como forma de limitar la 'capacidad ofensiva' de Cuba",
+        "El PSOE expresó estar 'preocupado' por el ataque e invocó el 'No a la guerra' y la legalidad internacional (20minutos)"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "apoyo al ataque militar",
+        "polo_b": "condena o cautela ante el ataque",
+        "resumen": "Los medios reflejan posturas políticas opuestas en España sobre si el ataque de EEUU a Cuba es legítimo o debe condenarse por violar el derecho internacional"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
+          "link": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+          "position": 50,
+          "focus": "Describe la división regional en América Latina sin tomar postura propia, equilibrando ambos bandos"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Feijóo pide \"contención y respeto al Derecho Internacional\" para que haya una \"transición pacífica\" hacia una \"democracia plena\" en Cuba",
+          "link": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
+          "position": 62,
+          "focus": "Destaca el llamado de Feijóo a la legalidad internacional y la vía pacífica, sin mencionar apoyo al ataque"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Abascal apoya el ataque y cree que el régimen «no sobrevivirá» sin el apoyo exterior",
+          "link": "https://www.abc.es/espana/abascal-apoya-ataque-estados-unidos-cuba-cree-20261228125332-nt.html",
+          "position": 15,
+          "focus": "Resalta el respaldo explícito de Abascal al ataque y su pronóstico sobre la caída del régimen"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Abascal apoya el ataque de Estados Unidos en Cuba para limitar su “capacidad ofensiva”",
+          "link": "https://www.lavanguardia.com/politica/20261228/11718165/abascal-apoya-ataque-estados-unidos-cuba-limitar-capacidad-ofensiva.html",
+          "position": 20,
+          "focus": "Enfatiza la justificación estratégica de Abascal (limitar capacidad ofensiva), reforzando el apoyo militar"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "EEUU ataca Cuba, en directo | Feijóo pide \"respeto al derecho internacional\" tras el ataque de EEUU a Cuba y reclama \"una transición pacífica\" a la democracia",
+          "link": "https://www.elespanol.com/mundo/20261228/ultima-hora-cuba-directo-trump-asegura-eeuu-lanzado-ataque-precision-habana-amenaza-ofensiva-mayor/1003744508438_10.html",
+          "position": 62,
+          "focus": "Igual que El Mundo, centra el encuadre en la petición de Feijóo de respeto al derecho internacional"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El PSOE, \"preocupado\" por el ataque de EEUU a Cuba: \"Siempre vamos a estar en el 'No a la guerra' y en la legalidad internacional\"",
+          "link": "https://www.20minutos.es/nacional/psoe-preocupado-por-ataque-eeuu-cuba-siempre-vamos-estar-no-guerra-legalidad-internacional_7078214_0.html",
+          "position": 72,
+          "focus": "Prioriza la preocupación del PSOE y su rechazo a la guerra, encuadre más crítico con la acción militar"
+        }
+      ],
+      "rango": 57,
+      "discrepancia": "media",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El exilio cubano en Miami celebra un ataque de Trump a la isla con consignas contra la dictadura",
+      "section": "Internacional",
+      "facts": [
+        "Trump atacó Cuba, según recogen La Vanguardia y 20minutos",
+        "El exilio cubano se congregó en Miami para celebrar el ataque",
+        "Se corearon consignas como '¡Cuba libre!' y 'Patria y vida'",
+        "Hubo peticiones explícitas de que termine la dictadura, segun El Pais"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
-          "link": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+          "headline": "El exilio cubano en Miami celebra el ataque: “Que se vaya ya la dictadura”",
+          "link": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
           "position": 50,
-          "focus": "Destaca la cautela de Vox sobre los plazos de un posible acuerdo con el PP, sin entrar en el tema de la ronda de consultas del Rey."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Feijóo avisa a sus socios del PPE de que España debe influir tanto como Alemania: \"Vamos a tirar del carro\"",
-          "link": "https://www.elmundo.es/espana/2026/12/26/6b2fda7dfdddff380e8b45b0.html",
-          "position": 50,
-          "focus": "Centra la noticia en el discurso de Feijóo ante el PPE sobre el peso de España en Europa, un asunto distinto al de la ronda real."
+          "focus": "Centra el titular en la consigna política contra la dictadura, sin mencionar explícitamente el ataque de Trump"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Feijóo pide a los partidos que plantan al Rey en la ronda de consultas una “reconsideración”",
-          "link": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+          "headline": "“¡Cuba libre!”: el exilio cubano celebra en Miami el ataque de Trump a la isla",
+          "link": "https://www.lavanguardia.com/internacional/20261228/11718161/cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla.html",
           "position": 50,
-          "focus": "Usa un tono más institucional, hablando de 'reconsideración' sin citar directamente la frase sobre la 'mala educación'."
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
-          "link": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
-          "position": 50,
-          "focus": "Enfatiza la crítica directa de Feijóo a los partidos separatistas, citando textualmente su frase más dura."
+          "focus": "Combina el grito identitario '¡Cuba libre!' con la mención explícita del ataque de Trump"
         },
         {
           "outlet": "20minutos",
-          "headline": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
-          "link": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
+          "headline": "\"¡Cuba libre!\", \"Patria y vida\"... El exilio cubano toma las calles en Miami para celebrar el ataque",
+          "link": "https://www.20minutos.es/internacional/cuba-libre-patria-vida-exilio-cubano-toma-las-calles-miami-para-celebrar-ataque-isla_7078280_0.html",
           "position": 50,
-          "focus": "Reproduce la misma cita de Feijóo que El Español, con ligera variación en la paráfrasis, centrada en pedir rectificación."
+          "focus": "Enumera varias consignas y describe la acción colectiva de tomar las calles, mencionando el ataque"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
         "ABC",
+        "El Espanol",
+        "El Mundo",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Israel mata al jefe del Estado Mayor de Hizbulá en un bombardeo cerca de Beirut; el grupo confirma la muerte y Israel ataca de nuevo",
-      "section": "Internacional",
+      "neutral_headline": "Tres informaciones políticas distintas: operación en Cuba, consultas de Feijóo y postura de UPN",
+      "section": "Politica",
       "facts": [
-        "Israel realizó un bombardeo aéreo cerca de Beirut que, según Israel, acabó con la vida del jefe del Estado Mayor de Hizbulá",
-        "Hizbulá confirmó la muerte de su jefe del Estado Mayor",
-        "Tras la confirmación, Hizbulá levantó el bloqueo que mantenía sobre el aeropuerto de Beirut",
-        "Israel llevó a cabo nuevos ataques contra Líbano después de la muerte del jefe de Hizbulá",
-        "El Pais aborda, en una pieza distinta, denuncias sobre las condiciones de los presos palestinos en cárceles israelíes bajo el gobierno de Netanyahu"
-      ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
-          "link": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
-          "position": 50,
-          "focus": "Pieza sobre un tema distinto (condiciones carcelarias de presos palestinos), no reporta el mismo hecho que las demás"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
-          "link": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
-          "position": 50,
-          "focus": "Se centra en la escalada posterior: nuevos ataques israelíes tras la muerte del jefe de Hizbulá, dando por hecha su eliminación"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Hizbulá confirma el asesinato de su jefe del Estado Mayor y levanta el bloqueo del aeropuerto de Beirut",
-          "link": "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html",
-          "position": 50,
-          "focus": "Destaca la confirmación de Hizbulá y la consecuencia inmediata (fin del bloqueo del aeropuerto), con la noticia ya consolidada"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
-          "link": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html",
-          "position": 50,
-          "focus": "Reporta la confirmación de Hizbulá sobre la muerte de su jefe, en un momento similar de consolidación informativa"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Israel asegura que ha matado al jefe del Estado Mayor de Hezbolá en un bombardeo aéreo cerca de Beirut",
-          "link": "https://www.elespanol.com/mundo/oriente-proximo/20261226/israel-asegura-matado-jefe-mayor-hezbola-bombardeo-aereo-cerca-beirut/1003744507975_0.html",
-          "position": 50,
-          "focus": "Se basa en la versión israelí, usando 'asegura' para indicar que aún no hay confirmación independiente, reflejando una etapa más temprana"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "ABC"
-      ]
-    },
-    {
-      "neutral_headline": "Tensión militar entre EEUU y Cuba escala con movilizaciones y advertencias cruzadas",
-      "section": "Internacional",
-      "facts": [
-        "Trump ha incrementado la presión militar sobre Cuba",
-        "Se han restringido vuelos en el espacio aéreo del Caribe",
-        "Cuba ha movilizado tropas especiales",
-        "El presidente cubano ha respondido públicamente a las amenazas militares de EEUU afirmando que no habrá rendición",
-        "Existe oposición a una intervención militar en Cuba entre sectores republicanos en EEUU"
+        "Los demócratas critican la operación de Trump en Cuba por no contar con aval del Congreso",
+        "Feijóo acude a la ronda de consultas con el rey sin acuerdo cerrado con Vox",
+        "UPN confirma que votará a favor de Feijóo",
+        "UPN pide a Álvarez de Toledo que reconsidere el recorte a los grupos en el Congreso"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-          "link": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+          "headline": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
+          "link": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
           "position": 50,
-          "focus": "Se centra en la reacción política interna en EEUU, especialmente la resistencia republicana a una intervención militar."
+          "focus": "Se centra en la reacción demócrata a la operación militar de Trump en Cuba, sin detallar la operación en sí"
         },
         {
           "outlet": "eldiario.es",
-          "headline": "El presidente cubano responde a las amenazas militares de EEUU: \"No va a haber rendición, ni sorpresas\"",
-          "link": "https://www.eldiario.es/internacional/presidente-cubano-responde-amenazas-militares-eeuu-no-haber-rendicion-sorpresas_1_13760220.html",
+          "headline": "Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
+          "link": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
           "position": 50,
-          "focus": "Se centra en la respuesta del gobierno cubano ante las amenazas estadounidenses, citando directamente al presidente cubano."
+          "focus": "Describe la situación de Feijóo ante la ronda de consultas, destacando la falta de pacto con Vox"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Trump eleva la presión militar sobre Cuba y restringe el tráfico aéreo en el Caribe: La Habana moviliza a sus tropas especiales",
-          "link": "https://www.elespanol.com/mundo/america/20261227/trump-eleva-presion-militar-cuba-restringe-trafico-aereo-caribe-habana-moviliza-tropas-especiales/1003744507946_0.html",
+          "headline": "UPN confirma el voto a Feijóo pero le pide que Álvarez de Toledo  \"reconsidere\" el recorte a los grupos en el Congreso",
+          "link": "https://www.elespanol.com/espana/politica/20261228/upn-confirma-voto-feijoo-pide-alvarez-toledo-reconsidere-recorte-grupos-congreso/1003744508665_0.html",
           "position": 50,
-          "focus": "Se centra en las acciones concretas de escalada militar: restricciones aéreas y movilización de tropas cubanas."
+          "focus": "Informa sobre el apoyo de UPN a Feijóo y su petición concreta sobre el recorte a los grupos parlamentarios"
         }
       ],
       "rango": 0,
@@ -160,101 +228,44 @@
       ]
     },
     {
-      "neutral_headline": "Movimientos políticos en torno a Cataluña y el independentismo: Puigdemont, Junts, izquierdas y alianzas en el Senado",
-      "section": "Politica",
+      "neutral_headline": "Aerolíneas cancelan o evitan vuelos a Cuba tras un ataque de EEUU",
+      "section": "Internacional",
       "facts": [
-        "Puigdemont ha renovado su entorno cercano dentro de Junts (El País)",
-        "En el concierto navideño del Palau de la Música hubo gritos y esteladas en apoyo a Puigdemont (El Mundo)",
-        "Las izquierdas en Catalunya están moviéndose entre la posibilidad de un frente conjunto y la necesidad de acuerdos ante Feijóo (eldiario.es)",
-        "Albiol afirma que Catalunya tendrá una fórmula propia dentro del gobierno (La Vanguardia)",
-        "Bildu, ERC y BNG han sellado una alianza llamada 'Naciones por la Soberanía' como tercera fuerza en el Senado (El Español)"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Puigdemont escoge una nueva guardia pretoriana para reprogramar a Junts",
-          "link": "https://elpais.com/espana/catalunya/2026-12-27/puigdemont-escoge-una-nueva-guardia-pretoriana-para-reprogramar-a-junts.html",
-          "position": 50,
-          "focus": "Centra el foco en los cambios internos de Junts bajo el liderazgo de Puigdemont, sin relacionarlo con otros hechos del día."
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "El independentismo jalea a Puigdemont entre gritos y 'estelades' en el concierto navideño del Palau de la Música",
-          "link": "https://www.elmundo.es/cataluna/2026/12/26/6b30303721efa0e1068b4580.html",
-          "position": 50,
-          "focus": "Describe un acto cultural (concierto) como escenario de apoyo simbólico a Puigdemont, con énfasis en el ambiente y los símbolos independentistas."
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
-          "link": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
-          "position": 50,
-          "focus": "Analiza la estrategia de las izquierdas catalanas frente a un escenario político más amplio marcado por Feijóo."
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Albiol: “La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
-          "link": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html",
-          "position": 50,
-          "focus": "Recoge una declaración de Albiol sobre el tratamiento institucional de Catalunya en un futuro gobierno."
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "\"Naciones por la Soberanía\": Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
-          "link": "https://www.elespanol.com/espana/politica/20261227/naciones-soberania-eh-bildu-erc-bng-sellan-alianza-senado-tercera-fuerza-camara/1003744508048_0.html",
-          "position": 50,
-          "focus": "Informa sobre una alianza parlamentaria entre tres partidos nacionalistas/independentistas en el Senado."
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "20minutos",
-        "ABC"
-      ]
-    },
-    {
-      "neutral_headline": "Aumento de ciberataques afecta a instituciones y empresas en España",
-      "section": "Sociedad",
-      "facts": [
-        "Se ha producido una ola de ciberataques",
-        "El Gobierno cuenta con un 'escudo digital' que segun eldiario.es esta siendo desbordado",
-        "Segun La Vanguardia, los ciberataques en España se disparan por encima de la media de la UE",
-        "Un proveedor de la empresa de alarmas ADT sufrio un ciberataque que pone en riesgo datos y claves de seguridad de sus usuarios, segun El Espanol",
-        "Segun 20minutos, en la banca el dinero puede ser lo menos valioso ante un ciberataque"
+        "Air Europa cancela sus vuelos entre Madrid y La Habana del lunes y martes",
+        "American Airlines y Lufthansa también cancelan vuelos a Cuba, según La Vanguardia",
+        "La Agencia Europea de Seguridad Aérea recomienda a las aerolíneas de la UE no sobrevolar Cuba hasta el 4 de enero, según 20minutos",
+        "Las cancelaciones se producen tras un ataque de EEUU, según eldiario.es y El Español"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "eldiario.es",
-          "headline": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
-          "link": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
+          "headline": "Air Europa cancela sus vuelos entre Madrid y La Habana de este lunes y martes tras el ataque de EEUU",
+          "link": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-lunes-martes-ataque-eeuu_1_13762087.html",
           "position": 50,
-          "focus": "Centra el foco en la insuficiencia de la respuesta gubernamental ante la ola de ataques"
+          "focus": "Centra en Air Europa y la ruta Madrid-La Habana como caso concreto, atribuyendo la causa al ataque de EEUU"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Los ciberataques encienden la alerta: en España se disparan por encima de la UE",
-          "link": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
+          "headline": "Air Europa, American Airlines y Lufthansa cancelan los vuelos a Cuba por el ataque",
+          "link": "https://www.lavanguardia.com/economia/20261228/11718133/espana-limita-impacto-economico-conflicto-cuba-hoteleras-salieron-julio.html",
           "position": 50,
-          "focus": "Compara la situacion de España con el resto de la UE, destacando el aumento relativo"
+          "focus": "Amplía el foco a varias aerolíneas (Air Europa, American Airlines, Lufthansa) afectadas por el ataque"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Un ciberataque a un proveedor de la empresa de alarmas ADT pone en riesgo los datos y claves de seguridad de sus usuarios",
-          "link": "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html",
+          "headline": "Air Europa cancela sus vuelos a Cuba de este lunes y martes tras el ataque de EEUU",
+          "link": "https://www.elespanol.com/invertia/empresas/turismo/20261228/air-europa-mantiene-vuelos-semanales-cuba-ataque-eeuu-estudia-flexibilizar-reservas/1003744508619_0.html",
           "position": 50,
-          "focus": "Detalla un caso concreto: el ciberataque a un proveedor de ADT y el riesgo para los usuarios"
+          "focus": "Similar a eldiario.es, centra en Air Europa y las fechas concretas de cancelación"
         },
         {
           "outlet": "20minutos",
-          "headline": "En plena oleada de ciberataques, el dinero puede ser lo menos valioso de un banco",
-          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/plena-oleada-ciberataques-dinero-puede-ser-menos-valioso-un-banco_7077549_0.html",
+          "headline": "La Agencia Europea de Seguridad Aérea recomienda a las compañías de la UE no sobrevolar Cuba hasta el 4 de enero",
+          "link": "https://www.20minutos.es/nacional/agencia-europea-seguridad-aerea-recomienda-las-companias-ue-no-sobrevolar-cuba-hasta-4-enero_7078344_0.html",
           "position": 50,
-          "focus": "Pone el acento en el sector bancario y en que informacion o datos pueden ser mas valiosos que el dinero"
+          "focus": "Destaca la recomendación institucional de la EASA de evitar sobrevolar Cuba, con un marco regulatorio más amplio y sin mencionar aerolíneas concretas"
         }
       ],
       "rango": 0,
@@ -263,48 +274,6 @@
         "ABC",
         "El Mundo",
         "El Pais"
-      ]
-    },
-    {
-      "neutral_headline": "Rusia protagoniza dos incidentes militares distintos en el norte de Europa: un misil abatido en Finlandia y un avión interceptado en el Báltico",
-      "section": "Internacional",
-      "facts": [
-        "Finlandia abatió un misil ruso que, según El Mundo, estaba a tres minutos de un polvorín que arma a Ucrania",
-        "Cazas polacos interceptaron un avión militar ruso sobre aguas internacionales del mar Báltico, según El Español y 20minutos",
-        "El Español recoge una declaración calificando la acción rusa como una nueva 'provocación'"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Mundo",
-          "headline": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
-          "link": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html",
-          "position": 50,
-          "focus": "Se centra en el misil ruso derribado por Finlandia y su proximidad a un depósito de armamento para Ucrania; no menciona el incidente del avión en el Báltico"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Cazas polacos interceptan un avión militar de Rusia en aguas internacionales del Báltico: \"Los rusos vuelven a provocar\"",
-          "link": "https://www.elespanol.com/mundo/europa/20261226/cazas-polacos-interceptan-avion-militar-rusia-aguas-internacionales-baltico-rusos-vuelven-provocar/1003744507931_0.html",
-          "position": 50,
-          "focus": "Destaca la interceptación polaca y añade una cita que enmarca la acción rusa como 'provocación'"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Polonia intercepta un avión militar ruso sobre aguas internacionales del mar Báltico",
-          "link": "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html",
-          "position": 50,
-          "focus": "Describe de forma neutra la interceptación del avión ruso por Polonia sobre el Báltico, sin valoraciones adicionales"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
-        "El Pais",
-        "La Vanguardia",
-        "eldiario.es"
       ]
     }
   ]
