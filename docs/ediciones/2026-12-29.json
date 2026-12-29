@@ -1,0 +1,337 @@
+{
+  "fecha": "2026-12-29T12:58:24.275007+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Abascal comunica a Felipe VI su apoyo a la investidura de Feijóo y deja abierta la entrada de Vox en el Gobierno",
+      "section": "Politica",
+      "facts": [
+        "Abascal se reunió con el Rey Felipe VI en el marco de la ronda de consultas",
+        "Abascal confirmó que apoyará la investidura de Feijóo",
+        "Abascal afirmó que la investidura se producirá 'en cualquier circunstancia'",
+        "Abascal no confirmó si Vox entrará en el Gobierno",
+        "Abascal mencionó 'posiciones distantes' con el PP"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en cualquier circunstancia”",
+          "link": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+          "position": 50,
+          "focus": "Destaca la cita literal sobre la certeza de la investidura; omite el detalle sobre la incertidumbre en Vox"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+          "link": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+          "position": 50,
+          "focus": "Combina el apoyo confirmado con la incertidumbre explícita sobre la entrada de Vox en el Gobierno"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Abascal mantiene en el aire si estará en el Gobierno tras confirmar al Rey su apoyo a Feijóo",
+          "link": "https://www.abc.es/espana/abascal-mantiene-aire-gobierno-tras-confirmar-rey-20261229125705-nt.html",
+          "position": 50,
+          "focus": "Pone el foco en la indefinición sobre la participación de Vox en el Gobierno"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Abascal confirma que hará presidente a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza el día de la investidura\"",
+          "link": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
+          "position": 50,
+          "focus": "Usa una cita llamativa de Abascal para enfatizar su compromiso con la investidura"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Abascal traslada al Rey su apoyo a Feijóo y deja en el aire la posibilidad de entrar en el gobierno",
+          "link": "https://www.lavanguardia.com/politica/20261229/11718713/abascal-traslada-rey-apoyo-feijoo-reticencia-dilacion.html",
+          "position": 50,
+          "focus": "Resalta tanto el apoyo como la incógnita sobre la entrada en el gobierno"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Abascal apoyará la investidura de Feijóo, admite \"posiciones distantes\" con el PP y no aclara si Vox entrará en el Gobierno",
+          "link": "https://www.elespanol.com/espana/politica/20261229/abascal-comunica-rey-ronda-consultas-diputados-vox-apoyaran-investidura-feijoo/1003744509818_0.html",
+          "position": 50,
+          "focus": "Añade el matiz de 'posiciones distantes' con el PP junto a la incertidumbre sobre Vox en el Gobierno"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos"
+      ]
+    },
+    {
+      "neutral_headline": "Estados Unidos bombardea Cuba por primera vez desde 1959, generando incertidumbre en el régimen",
+      "section": "Internacional",
+      "facts": [
+        "Estados Unidos realizó un ataque militar/bombardeo contra Cuba",
+        "Es el primer ataque de este tipo desde el triunfo de la revolución castrista",
+        "El Mundo detalla que transcurrieron 32 minutos entre la orden y el impacto",
+        "El ataque genera un periodo de incertidumbre política en Cuba, según El País"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "foco en consecuencias para el régimen cubano",
+        "polo_b": "foco crítico hacia la figura de Trump/EEUU como agresor",
+        "resumen": "los medios difieren entre centrar el relato en el impacto político sobre Cuba o en un juicio crítico/satírico hacia la decisión de Trump de atacar"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
+          "link": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
+          "position": 45,
+          "focus": "Destaca las consecuencias internas en el régimen cubano; omite detalles del ataque en sí y no juzga la decisión de EEUU"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Los 32 minutos desde la orden hasta el impacto: así atacó Estados Unidos a Cuba",
+          "link": "https://www.elmundo.es/internacional/2026/12/29/6b3396f6e9cf4a202d8b458f.html",
+          "position": 50,
+          "focus": "Se centra en la cronología técnica y operativa del ataque, sin emitir juicio sobre motivos o legitimidad"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump contra Cuba: la Segunda Guerra de Epstein",
+          "link": "https://www.eldiario.es/internacional/trump-cuba-segunda-guerra-epstein_129_13762523.html",
+          "position": 90,
+          "focus": "Enmarca el ataque como una extensión satírica del escándalo Epstein, cuestionando implícitamente la racionalidad y motivos de Trump"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "“No era una bomba, era la guerra”: EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+          "link": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html",
+          "position": 65,
+          "focus": "Enfatiza la gravedad histórica del hecho mediante una cita directa que lo describe como guerra, resaltando la magnitud del acontecimiento"
+        }
+      ],
+      "rango": 45,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "Estados Unidos lleva a cabo una accion militar sobre Cuba en medio de reacciones politicas en EEUU y Espana",
+      "section": "Internacional",
+      "facts": [
+        "Estados Unidos realizo un ataque contra Cuba",
+        "El nuevo Congreso de EEUU discute medidas para limitar las acciones de Trump sobre Cuba e Iran",
+        "Marco Rubio negocia una salida del poder del castrismo",
+        "El ataque no dejo victimas, segun El Espanol",
+        "Feijoo y Abascal han fijado posiciones sobre politica exterior que son cuestionadas por eldiario.es"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "accion peligrosa que exige freno institucional",
+        "polo_b": "maniobra calculada y controlada sin victimas",
+        "resumen": "Los medios difieren en si el ataque se presenta como una amenaza que el Congreso debe contener o como una jugada estrategica e incruenta de Trump y Rubio"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El nuevo Congreso se prepara para pararle los pies a Trump en Cuba e Irán",
+          "link": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html",
+          "position": 30,
+          "focus": "Centra el relato en el Congreso como contrapeso institucional frente a Trump, sugiriendo riesgo que debe limitarse; omite detalles sobre el desarrollo del ataque en Cuba"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior",
+          "link": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
+          "position": 35,
+          "focus": "Usa el ataque como punto de partida para senalar contradicciones de la derecha espanola en politica exterior, sin valorar directamente la naturaleza del ataque"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Trump escenifica un ataque sin víctimas para amedrentar al castrismo mientras Rubio negocia su caída incruenta",
+          "link": "https://www.elespanol.com/mundo/america/20261229/trump-escenifica-ataque-sin-victimas-amedrentar-castrismo-rubio-negocia-caida-incruenta/1003744509052_0.html",
+          "position": 85,
+          "focus": "Presenta el ataque como una escenificacion sin victimas y una negociacion diplomatica para la caida del regimen, minimizando la violencia y resaltando el calculo estrategico de Trump y Rubio"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "El Supremo rechaza el recurso de Vox y confirma la victoria del PSOE en las elecciones del 29-N en Melilla",
+      "section": "Politica",
+      "facts": [
+        "El Tribunal Supremo rechazó el recurso presentado por Vox",
+        "El recurso buscaba la repetición de las elecciones en Melilla",
+        "El PSOE fue declarado ganador del 29-N en Melilla",
+        "No habrá repetición electoral"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El Supremo rechaza el recurso de Vox y valida la victoria del PSOE en Melilla el 29-N",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html",
+          "position": 50,
+          "focus": "Enfatiza el rechazo del recurso y la validación de la victoria del PSOE"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+          "link": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+          "position": 50,
+          "focus": "Enfatiza que no habrá repetición electoral, petición central de Vox"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "El Tribunal Supremo avala la victoria del PSOE en Melilla el 29-N",
+          "link": "https://www.lavanguardia.com/politica/20261229/11718716/tribunal-supremo-avala-victoria-psoe-melilla-29-n.html",
+          "position": 50,
+          "focus": "Enfatiza el aval judicial a la victoria del PSOE"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Tribunal Supremo rechaza el recurso de Vox por el resultado del 29-N en Melilla y no habrá repetición de las elecciones",
+          "link": "https://www.elespanol.com/espana/tribunales/20261229/tribunal-supremo-rechaza-recurso-electoral-vox-resultado-melilla/1003744509867_0.html",
+          "position": 50,
+          "focus": "Combina el rechazo del recurso con la confirmación de que no habrá repetición"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El Supremo rechaza el recurso de Vox y declara válidos los resultados del 29N en Melilla",
+          "link": "https://www.20minutos.es/nacional/supremo-rechaza-recurso-vox-declara-validos-los-resultados-29n-melilla_7078632_0.html",
+          "position": 50,
+          "focus": "Enfatiza el rechazo del recurso y la declaración de validez de los resultados"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Detenido un hombre por estrangular a una mujer en un hotel de Madrid",
+      "section": "Sociedad",
+      "facts": [
+        "Un hombre fue detenido por estrangular a una mujer en un hotel de Madrid",
+        "El Mundo identifica a la víctima como la pareja del detenido",
+        "El Espanol situa el hotel en el barrio de Tetuán",
+        "El Pais indica que la mujer quedo inconsciente",
+        "El Mundo indica que la mujer se encuentra en estado muy grave",
+        "El Espanol y 20minutos indican que la mujer se encuentra grave o gravemente herida",
+        "ABC describe el hecho como un intento de estrangulamiento"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Detenido un hombre por estrangular y dejar inconsciente a una mujer en un hotel en Madrid",
+          "link": "https://elpais.com/espana/madrid/2026-12-29/detenido-un-hombre-por-estrangular-y-dejar-inconsciente-a-una-mujer-en-un-hotel-en-madrid.html",
+          "position": 50,
+          "focus": "Destaca que la mujer quedo inconsciente tras el ataque; no precisa relacion con el agresor"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Detenido en Madrid por estrangular a su pareja en un hotel: la mujer se encuentra en estado muy grave",
+          "link": "https://www.elmundo.es/madrid/2026/12/29/6b3382dffc6c83ba668b458e.html",
+          "position": 50,
+          "focus": "Anade que la victima es pareja del detenido y precisa estado muy grave"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Detenido por intentar estrangular a una mujer en un hotel de Madrid",
+          "link": "https://www.abc.es/espana/madrid/policia-samur-reaniman-mujer-anos-tras-sufrir-20261229101111-nt.html",
+          "position": 50,
+          "focus": "Describe el hecho como intento de estrangulamiento, sin detallar estado de la victima"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Detenido un hombre por estrangular a una mujer en un hotel de Tetuán: la víctima se encuentra grave",
+          "link": "https://www.elespanol.com/madrid/sociedad/20261229/detenido-hombre-estrangular-mujer-hotel-tetuan-victima-encuentra-grave/1003744509727_0.html",
+          "position": 50,
+          "focus": "Ubica el suceso en el barrio de Tetuan y senala estado grave de la victima"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Detenido un hombre por estrangular y dejar gravemente herida a una mujer en un hotel de Madrid",
+          "link": "https://www.20minutos.es/madrid/detenido-un-hombre-por-estrangular-dejar-gravemente-herida-una-mujer-un-hotel-madrid_7078608_0.html",
+          "position": 50,
+          "focus": "Indica que la mujer resulto gravemente herida, sin mencionar relacion con el agresor"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Detienen a una tercera persona, una mujer de 24 años, por su relación con los objetos robados a la pianista Rosa Capilla, muerta en un atraco en Vilassar de Mar",
+      "section": "Sociedad",
+      "facts": [
+        "Rosa Capilla, pianista, murió en un robo en Vilassar de Mar",
+        "El robo ocurrió el día de Navidad",
+        "Fueron detenidos dos menores, de 15 y 17 años, por el robo",
+        "Fue detenida una mujer de 24 años por tener o usar objetos robados a la pianista"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Detenidos dos menores por la muerte de la pianista Rosa Capilla tras un robo en Vilassar de Mar",
+          "link": "https://elpais.com/espana/catalunya/2026-12-29/detenidos-dos-menores-por-la-muerte-de-la-pianista-rosa-capilla-tras-un-robo-en-vilassar-de-mar.html",
+          "position": 50,
+          "focus": "Informa de la detención inicial de los dos menores por el robo; no incluye aún la tercera detención"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales",
+          "link": "https://www.elmundo.es/cataluna/2026/12/29/6b339a42e4d4d8951d8b456e.html",
+          "position": 50,
+          "focus": "Amplía con la detención de la mujer de 24 años, distinguiendo su rol (enseres personales) del de los menores (robo)"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Detenido un segundo menor y una mujer por la muerte de la pianista Rosa Capilla en un atraco el día de Navidad",
+          "link": "https://www.abc.es/espana/cataluna/detenido-segundo-menor-muerte-pianista-rosa-capilla-20261229094852-nt.html",
+          "position": 50,
+          "focus": "Confirma la detención de un segundo menor y de la mujer, actualizando el número de implicados"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Detenida una tercera persona por la muerte de Rosa Capilla: tenía objetos robados a la pianista",
+          "link": "https://www.lavanguardia.com/sucesos/20261229/11718445/tarjeta-rosa-capilla-pianista-muerta-vilassar-delatan-menor-17-anos.html",
+          "position": 50,
+          "focus": "Se centra en la tercera detención y en que la persona tenía objetos robados a la víctima"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Detienen a una tercera persona por la muerte de la pianista Rosa Capilla: es una mujer de 24 años",
+          "link": "https://www.20minutos.es/cataluna/barcelona/detienen-una-tercera-persona-relacionada-con-muerte-pianista-rosa-capilla-vilassar-mar_7078725_0.html",
+          "position": 50,
+          "focus": "Destaca la identidad de la tercera detenida, una mujer de 24 años, como última novedad del caso"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
