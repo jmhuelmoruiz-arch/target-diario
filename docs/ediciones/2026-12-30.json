@@ -1,0 +1,692 @@
+{
+  "fecha": "2026-12-30T12:13:13.048999+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Trump se reúne con aliados latinoamericanos y economía española se resiente tras el ataque de EEUU a Cuba",
+      "section": "Internacional",
+      "facts": [
+        "Estados Unidos realizó un ataque contra Cuba",
+        "Trump se reunió con líderes de la ultraderecha latinoamericana tras el ataque",
+        "El Mundo señala una caída del 39% de las exportaciones españolas y la suspensión de operaciones de Meliá e Iberia",
+        "Trump declaró 'Nunca pediremos permiso por defendernos' según eldiario.es",
+        "20minutos reporta un aumento de la represión del régimen cubano tras el ataque",
+        "Trump reconoció contactos con La Habana sin dar detalles, según 20minutos",
+        "La Vanguardia describe una división entre los cubanos sobre resistir o cambiar"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "ataque de EEUU ilegítimo/criticado",
+        "polo_b": "régimen cubano responsable de la crisis",
+        "resumen": "Los medios difieren en si el foco de responsabilidad recae en la acción de EEUU o en la represión del gobierno cubano"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+          "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+          "position": 15,
+          "focus": "Destaca el carácter 'criticado' del ataque y el respaldo de la ultraderecha a Trump, omitiendo detalles económicos o internos de Cuba"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El ataque de EEUU a Cuba agrava la incertidumbre del negocio español en retirada: del cese de Meliá a la suspensión de Iberia y el desplome del 39% de las exportaciones",
+          "link": "https://www.elmundo.es/economia/2026/12/30/6b32456fe4d4d8c71a8b4577.html",
+          "position": 50,
+          "focus": "Se centra en las consecuencias económicas para empresas españolas, sin juzgar la legitimidad del ataque"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump se exhibe desafiante junto a sus aliados latinoamericanos tras el ataque ilegal a Cuba: \"Nunca pediremos permiso por defendernos\"",
+          "link": "https://www.eldiario.es/internacional/trump-exhibe-desafiante-aliados-latinoamericanos-ataque-ilegal-cuba-pediremos-permiso-defendernos_1_13765509.html",
+          "position": 10,
+          "focus": "Califica explícitamente el ataque de 'ilegal' y resalta la postura desafiante de Trump, citando su justificación de autodefensa"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Resistir o cambio, la agresión de EE.UU. divide a los cubanos",
+          "link": "https://www.lavanguardia.com/internacional/20261230/11719091/agresion-ee-uu-divide-cubanos-ganas-resistir-deseos-cambio.html",
+          "position": 50,
+          "focus": "Se enfoca en la división interna cubana ante la agresión, sin atribuir responsabilidad clara a EEUU o al régimen"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El régimen cubano aumenta la represión tras el ataque de EEUU mientras Trump reconoce contactos con La Habana sin desvelar detalles",
+          "link": "https://www.20minutos.es/internacional/regimen-cubano-aumenta-represion-tras-ataque-eeuu-mientras-trump-reconoce-contactos-con-habana-sin-desvelar-detalles_7079008_0.html",
+          "position": 70,
+          "focus": "Pone el acento en la represión del régimen cubano y la falta de transparencia de Trump sobre los contactos, desplazando el foco crítico hacia La Habana"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "Detenido en Barcelona un sospechoso del ciberataque que afectó a la DGT",
+      "section": "Sociedad",
+      "facts": [
+        "La Guardia Civil detuvo en Barcelona a un sospechoso del ciberataque contra la DGT",
+        "El Mundo y 20minutos precisan que el detenido tiene 21 años",
+        "eldiario.es, La Vanguardia y 20minutos identifican al detenido como de nacionalidad china",
+        "ABC afirma que el autor usó herramientas de inteligencia artificial para maximizar el daño del ataque",
+        "20minutos señala que el ciberataque paralizó las matriculaciones de vehículos",
+        "El Español informa de que la DGT ha retomado la matriculación de vehículos tras el ciberataque"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "retrato neutro del detenido",
+        "polo_b": "enfasis en nacionalidad del detenido",
+        "resumen": "Algunos medios mencionan explícitamente la nacionalidad china del detenido como rasgo destacado, mientras otros se centran en el hecho del arresto o en el método del ataque sin señalar el origen del sospechoso."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Detenido en Barcelona un veinteañero como presunto autor del ciberataque que afectó a la DGT",
+          "link": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+          "position": 15,
+          "focus": "Describe la detención de un 'veinteañero' sin mencionar nacionalidad ni edad exacta, centrado en el hecho policial"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
+          "link": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
+          "position": 20,
+          "focus": "Aporta la edad (21 años) pero omite la nacionalidad, manteniendo un tono descriptivo"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El autor del ciberataque a la DGT detenido en Barcelona usó herramientas de IA para maximizar el daño",
+          "link": "https://www.abc.es/economia/guardia-civil-detiene-barcelona-autor-ciberataque-dgt-20261230081018-nt.html",
+          "position": 25,
+          "focus": "Centra el encuadre en el uso de IA por el atacante, desplazando el foco de la identidad personal al método técnico"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
+          "link": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+          "position": 90,
+          "focus": "Destaca la nacionalidad china del hacker en el propio titular, vinculando origen y delito"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Detenido un hacker chino en Barcelona como sospechoso del ciberataque contra la DGT",
+          "link": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html",
+          "position": 90,
+          "focus": "Repite el énfasis en la nacionalidad china como rasgo principal del sospechoso"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "La DGT retoma la matriculación de vehículos tras el ciberataque",
+          "link": "https://www.elespanol.com/motor/20261230/dgt-retoma-matriculacion-vehiculos-ciberataque/1003744511024_0.html",
+          "position": 50,
+          "focus": "No trata sobre el detenido sino sobre la normalización del servicio, sin relación directa con el eje de nacionalidad"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Detenido en Barcelona un 'hacker' chino de 21 años por el ciberataque a la DGT, que paralizó las matriculaciones",
+          "link": "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
+          "position": 90,
+          "focus": "Combina edad, nacionalidad china y consecuencias del ataque (parálisis de matriculaciones), maximizando los datos identitarios"
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Feijóo avanza hacia su investidura mientras persiste la incógnita sobre la entrada de Vox en el Gobierno",
+      "section": "Politica",
+      "facts": [
+        "Feijóo tiene previsto fijar fecha para su investidura (El País, La Vanguardia la sitúan el día 13)",
+        "El Mundo informa de que Feijóo da un plazo de 15 días a Vox para decidir si entra en el Gobierno",
+        "Abascal no confirma que el acuerdo de Gobierno con PP sea inminente (El País, eldiario.es)",
+        "20minutos señala que Abascal no descarta un apoyo 'ley a ley' en lugar de coalición",
+        "El Español destaca gestos de acercamiento entre Feijóo y Abascal, incluyendo que Feijóo asume palabras de Abascal"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "tensión/incertidumbre sobre el acuerdo",
+        "polo_b": "optimismo/gestos hacia la coalición",
+        "resumen": "Los medios se dividen entre subrayar la incertidumbre y las reticencias de Abascal o destacar señales de acercamiento que apuntan a un pacto de coalición"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
+          "link": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+          "position": 35,
+          "focus": "Combina el avance de Feijóo con la ambigüedad de Abascal, inclinándose levemente hacia la incertidumbre"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+          "link": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+          "position": 50,
+          "focus": "Se centra en el dato factual del plazo de 15 días sin valorar el tono del acuerdo"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
+          "link": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
+          "position": 20,
+          "focus": "Enfatiza la presión de Feijóo y el enfriamiento explícito de Abascal, marcando tensión"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Feijóo será investido el día 13, pero aún no sabe si Vox estará en su Gobierno",
+          "link": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html",
+          "position": 45,
+          "focus": "Aporta la fecha concreta de investidura junto con la incógnita sobre Vox, con tono neutro"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Feijóo hace suyas palabras de Abascal y el líder de Vox le anticipa sus posiciones: gestos que auguran la coalición",
+          "link": "https://www.elespanol.com/espana/politica/20261230/feijoo-hace-palabras-abascal-lider-vox-anticipa-posiciones-gestos-auguran-coalicion/1003744510831_0.html",
+          "position": 85,
+          "focus": "Resalta gestos de convergencia entre Feijóo y Abascal como indicio claro de coalición"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
+          "link": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html",
+          "position": 25,
+          "focus": "Describe un terreno incierto y recoge la posibilidad de un apoyo parcial 'ley a ley', subrayando la falta de acuerdo"
+        }
+      ],
+      "rango": 65,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "Muere el actor Carlos Robles tras caer de un tejado en un accidente laboral",
+      "section": "Sociedad",
+      "facts": [
+        "Carlos Robles, actor conocido por 'Águila Roja' y 'El internado', murió tras caer desde un tejado en un accidente laboral",
+        "El Mundo precisa que el accidente ocurrió en el tejado de una nave en Pepino (Toledo) y que el actor tenía 46 años",
+        "Donnie Walsh, uno de los hermanos que inspiraron la creación de los Blues Brothers, falleció (hecho distinto reportado por ABC)",
+        "El portero del Santos (identificado por El Español como Diógenes Vinícius) desapareció en un accidente de lancha en Brasil",
+        "La Vanguardia añade que en ese mismo accidente náutico murieron el bebé del portero, su madre y la niñera"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
+          "link": "https://elpais.com/cultura/2026-12-30/muere-carlos-robles-actor-de-aguila-roja-o-el-internado-tras-caer-desde-un-tejado-en-un-accidente-laboral.html",
+          "position": 50,
+          "focus": "Centra el titular en la identidad del actor y sus papeles conocidos, sin precisar lugar ni edad."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Muere a los 46 años el actor Carlos Robles tras precipitarse del tejado de una nave en Pepino (Toledo)",
+          "link": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html",
+          "position": 50,
+          "focus": "Añade datos concretos (edad 46 años, ubicación en Pepino, Toledo) que los demás no incluyen."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Muere Donnie Walsh, uno de los hermanos que inspiraron la creación de los Blues Brothers",
+          "link": "https://www.abc.es/cultura/musica/muere-donnie-walsh-hermanos-inspiraron-creacion-blues-20261230114407-nt.html",
+          "position": 50,
+          "focus": "Trata un suceso completamente distinto: la muerte de Donnie Walsh, vinculado a los Blues Brothers."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Desaparece el portero del Santos y mueren su bebé, su madre y la niñera en un accidente de lancha",
+          "link": "https://www.lavanguardia.com/deportes/20261230/11719261/portero-santos-diogenes-vinicius-muere-familia-accidente-lancha-brasil.html",
+          "position": 50,
+          "focus": "Informa de un accidente náutico en Brasil, destacando que murieron también el bebé, la madre y la niñera, sin nombrar al portero."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Tragedia en Brasil: desaparece Diógenes Vinícius, portero y compañero de Neymar en el Santos, en un accidente náutico",
+          "link": "https://www.elespanol.com/deportes/futbol/20261230/tragedia-brasil-desaparece-diogenes-vinicius-portero-companero-neymar-santos-accidente-nautico/1003744511029_0.html",
+          "position": 50,
+          "focus": "Identifica al portero desaparecido como Diógenes Vinícius y lo vincula a Neymar, sin mencionar a las otras víctimas."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Muere el actor Carlos Robles ('Águila Roja') tras caer desde un tejado mientras trabajaba",
+          "link": "https://www.20minutos.es/gente/muere-actor-carlos-robles-aguila-roja-tras-caer-desde-un-tejado-mientras-trabajaba_7078948_0.html",
+          "position": 50,
+          "focus": "Repite la información básica de la muerte de Robles, centrada en su papel en 'Águila Roja' y la caída mientras trabajaba."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Distintos hechos informativos del día: proceso judicial a Begoña Gómez, recorte a grupos parlamentarios, petición fiscal contra empresario, restricción de atribuciones del Gobierno en funciones",
+      "section": "Politica",
+      "facts": [
+        "El juez Ignacio de Torres Guajardo preside el juicio contra Begoña Gómez",
+        "De Torres Guajardo es karateka de cinturón negro, según El País",
+        "Álvarez de Toledo mantiene un recorte a los grupos parlamentarios pese a protestas",
+        "Grupos minoritarios protestan por un recorte económico impulsado por PP y Vox",
+        "La Fiscalía pide cuatro años de cárcel para el empresario José Elías",
+        "Se le acusa de construcción ilegal de su vivienda",
+        "Feijóo plantea restringir atribuciones al Gobierno en funciones",
+        "Esas restricciones afectarían a indultos y compromisos de gasto"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El juez Ignacio de Torres Guajardo, un karateka de cinturón negro al frente del juicio contra Begoña Gómez",
+          "link": "https://elpais.com/espana/2026-12-30/el-juez-ignacio-de-torres-guajardo-un-karateka-de-cinturon-negro-al-frente-del-juicio-contra-begona-gomez.html",
+          "position": 50,
+          "focus": "Describe al juez del caso Begoña Gómez destacando un rasgo biográfico (karateka); no hay otro medio que cubra el mismo hecho para comparar encuadre."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Álvarez de Toledo se reafirma en el recorte a los grupos parlamentarios pese a las protestas",
+          "link": "https://www.elmundo.es/espana/2026/12/30/6b33fedde4d4d882318b457c.html",
+          "position": 50,
+          "focus": "Centra la noticia en la postura de Álvarez de Toledo manteniendo el recorte a grupos parlamentarios pese a las protestas."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La Fiscalía pide cuatro años de cárcel para el empresario José Elías por la presunta construcción ilegal de su vivienda",
+          "link": "https://www.abc.es/espana/cataluna/fiscalia-pide-cuatro-anos-carcel-empresario-jose-20261230120255-nt.html",
+          "position": 50,
+          "focus": "Informa sobre la petición fiscal de cárcel contra José Elías por construcción ilegal, sin que otro medio aborde el mismo caso."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
+          "link": "https://www.eldiario.es/politica/grupos-minoritarios-estallan-hachazo-economico-pp-vox-motosierra_1_13765096.html",
+          "position": 50,
+          "focus": "Recoge la reacción de los grupos minoritarios contra lo que llaman 'hachazo económico' de PP y Vox; podría solaparse temáticamente con la pieza 1, pero no hay suficiente evidencia textual para confirmar que es el mismo hecho exacto ni para construir un eje sin especular."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Feijóo sugiere que restringirá atribuciones al Gobierno en funciones para no aprobar indultos ni comprometer gasto",
+          "link": "https://www.elespanol.com/espana/politica/20261230/feijoo-sugiere-restringira-atribuciones-gobierno-funciones-no-apruebe-indultos-comprometa-gasto/1003744510739_0.html",
+          "position": 50,
+          "focus": "Reporta la propuesta de Feijóo de limitar atribuciones al Gobierno en funciones, un hecho distinto sin medio comparativo en este lote."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Sánchez visita la tumba de Manuel Azaña en Francia antes de dejar la presidencia",
+      "section": "Politica",
+      "facts": [
+        "Pedro Sánchez viaja a Francia para visitar la tumba de Manuel Azaña",
+        "El Mundo y La Vanguardia señalan que se trata de una ofrenda floral",
+        "El Mundo indica que sería previsiblemente su último viaje como presidente",
+        "eldiario.es sitúa la visita a pocos días de que Sánchez abandone la Moncloa",
+        "20minutos sitúa la visita a dos semanas de que Sánchez abandone la Moncloa",
+        "El Español enmarca el viaje como un paralelismo entre la caída de la Segunda República y la derrota electoral del 29-N"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "relato protocolario/factual",
+        "polo_b": "lectura simbólico-política",
+        "resumen": "Algunos medios narran el viaje como un acto protocolario de agenda, mientras otros lo cargan de significado simbólico sobre el fin del sanchismo."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
+          "link": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
+          "position": 15,
+          "focus": "Describe el viaje como reanudación de la agenda pública tras una ausencia, sin connotaciones sobre el fin del mandato."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
+          "link": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
+          "position": 30,
+          "focus": "Detalla la ofrenda floral y añade que sería su último viaje como presidente, introduciendo una lectura de cierre de etapa."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Sánchez despide el año con un homenaje en la tumba de Azaña en Francia",
+          "link": "https://www.abc.es/espana/sanchez-despide-ano-homenaje-tumba-manuel-azana-20261230114703-nt.html",
+          "position": 20,
+          "focus": "Enfoca el hecho como cierre simbólico del año, sin vincularlo explícitamente a la pérdida del poder."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
+          "link": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
+          "position": 30,
+          "focus": "Sitúa la visita en el contexto temporal de la salida de la Moncloa, con tono informativo y cercano al hecho político."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña",
+          "link": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html",
+          "position": 15,
+          "focus": "Reporta la ofrenda floral de forma aséptica, sin mencionar el contexto de fin de mandato."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Sánchez se despide del poder ante la tumba de Azaña estimulando el paralelismo entre la caída de la República y su derrota electoral en el 29-N",
+          "link": "https://www.elespanol.com/espana/politica/20261230/sanchez-viaja-francia-despide-moncloa-tumba-azana-dia-despues-encargo-rey-feijoo/1003744511165_0.html",
+          "position": 90,
+          "focus": "Construye explícitamente un paralelismo histórico-simbólico entre la caída de la República y la derrota electoral de Sánchez, cargando el hecho de significado político."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Sánchez visita hoy la tumba de Manuel Azaña en Francia a dos semanas de abandonar la Moncloa",
+          "link": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html",
+          "position": 25,
+          "focus": "Informa del viaje con un marco temporal distinto (dos semanas) pero sin interpretación añadida sobre su significado."
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "La inflación se sitúa en torno al 3,5%-3,6% al cierre de 2026",
+      "section": "Economia",
+      "facts": [
+        "El Pais sitúa la inflación de diciembre en el 3,5%, atribuyéndolo a la bajada del precio de los carburantes",
+        "eldiario.es sitúa el cierre de 2026 en el 3,5%, atribuyéndolo a la caída de los precios de gasolina y diésel",
+        "El Espanol sitúa los precios de 2026 en un aumento del 3,6%, calificándolo como el mayor en cuatro años",
+        "20minutos sitúa la subida de precios en 2026 en el 3,6%, un punto más que el año anterior, atribuyéndolo a un shock energético por la guerra en Irán"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "inflación se modera",
+        "polo_b": "inflación se dispara",
+        "resumen": "Unos medios enmarcan el dato como un alivio por la caída de carburantes, otros como un repunte histórico causado por un shock energético bélico"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+          "link": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+          "position": 10,
+          "focus": "Destaca el retroceso de la inflación y la bajada de carburantes como causa; omite cualquier mención a tensiones geopolíticas"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La inflación cierra 2026 en el 3,5%, frenada por la caída de los precios de gasolina y diésel",
+          "link": "https://www.eldiario.es/economia/inflacion-cierra-2027-3-5-frenada-caida-precios-gasolina-diesel_1_13765590.html",
+          "position": 15,
+          "focus": "Enfatiza el frenazo de la inflación por la caída de gasolina y diésel; coincide con un marco de alivio económico"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Los precios se disparan un 3,6% en 2026, el mayor aumento de la inflación en cuatro años",
+          "link": "https://www.elespanol.com/invertia/economia/20261230/inflacion-modera-diciembre-cierra-ano-bajada-precios-carburantes/1003744510905_0.html",
+          "position": 90,
+          "focus": "Resalta el disparo de precios y lo sitúa como máximo histórico en cuatro años; omite la bajada de carburantes"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Los precios suben este año un 3,6%, un punto más que el año pasado, debido al shock energético por la guerra en Irán",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-cerrara-media-3-6-este-ano-por-shock-energetico-provocado-por-guerra-iran_7078954_0.html",
+          "position": 85,
+          "focus": "Vincula la subida de precios a la guerra en Irán y un shock energético, enmarcando el alza como consecuencia geopolítica"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "El jefe de IA de Meta hace declaraciones sobre los humanos y el futuro de la tecnología",
+      "section": "Sociedad",
+      "facts": [
+        "El máximo responsable de IA de Meta hizo declaraciones públicas calificando a los humanos",
+        "El Pais y eldiario.es citan la palabra 'retrasados'",
+        "ABC cita las palabras 'retrasados' y 'estúpidos'",
+        "El Espanol cita la palabra 'imbéciles'",
+        "El Pais y El Espanol señalan que vaticinó que la tecnología terminará sustituyendo a los humanos",
+        "eldiario.es señala que vaticinó que los gigantes tecnológicos dominarán la economía"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "sustitución humana por la IA",
+        "polo_b": "dominio económico de las grandes tecnológicas",
+        "resumen": "Los medios difieren en si el foco de la declaración es el reemplazo de los humanos por la tecnología o el control económico que lograrán las empresas tecnológicas."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+          "link": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+          "position": 15,
+          "focus": "Destaca la cita 'retrasados' y la predicción de que la tecnología suplantará a los humanos, centrando el relato en la sustitución humana."
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El máximo responsable de IA en Meta llama «retrasados» y «estúpidos» a los humanos",
+          "link": "https://www.abc.es/tecnologia/maximo-responsable-ia-meta-llama-retrasados-estupidos-20261230103157-nt.html",
+          "position": 50,
+          "focus": "Se centra únicamente en las palabras insultantes ('retrasados', 'estúpidos') sin mencionar la consecuencia económica o de sustitución."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El jefe de IA de Meta llama \"retrasados\" a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
+          "link": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html",
+          "position": 85,
+          "focus": "Cita 'retrasados' pero pone el énfasis en que los gigantes tecnológicos dominarán la economía, desplazando el foco hacia el poder corporativo."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El jefe de IA de Meta llama \"imbéciles\" a los humanos y opina que la tecnología los acabará sustituyendo",
+          "link": "https://www.elespanol.com/omicrono/20261230/jefe-ia-meta-llama-imbeciles-humanos-opina-tecnologia-acabara-sustituyendo/1003744510925_0.html",
+          "position": 15,
+          "focus": "Usa la cita 'imbéciles' y resalta que la tecnología acabará sustituyendo a los humanos, igual que El Pais centrado en la sustitución."
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Tres hechos distintos de política internacional: retirada de misiles turcos, ataque en Kursk e intercambio de prisioneros",
+      "section": "Internacional",
+      "facts": [
+        "Turquía comunicó a EEUU que los misiles S-400 rusos salieron de su territorio",
+        "Rusia afirma que Ucrania atacó la región de Kursk, matando al menos a 10 personas y hiriendo a 27, según El Mundo",
+        "Ucrania y Rusia canjearán 700 soldados por bando a lo largo de dos días en Bielorrusia"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Turquía comunica a Estados Unidos que los misiles rusos S-400 ya han salido de su territorio",
+          "link": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
+          "position": 50,
+          "focus": "Informa sobre la retirada de misiles S-400 de territorio turco, comunicada a EEUU"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Rusia dice que Ucrania ha atacado la región de Kursk y ha matado al menos a 10 personas y herido a otras 27",
+          "link": "https://www.elmundo.es/internacional/2026/12/30/6b34e17ee4d4d8bd5e8b4570.html",
+          "position": 50,
+          "focus": "Recoge la versión rusa sobre un ataque ucraniano en Kursk con víctimas mortales y heridos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Ucrania y Rusia canjearán a lo largo de dos días en Bielorrusia a 700 soldados por bando",
+          "link": "https://www.20minutos.es/internacional/ucrania-rusia-canjean-largo-dos-dias-bielorrusia-700-soldados-por-bando_7078967_0.html",
+          "position": 50,
+          "focus": "Detalla el intercambio de prisioneros de guerra entre Ucrania y Rusia en Bielorrusia"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "España presenta su candidatura a la gigafactoría europea de IA en Móra la Nova",
+      "section": "Economia",
+      "facts": [
+        "España ha presentado ante la UE una candidatura para albergar la gigafactoría europea de IA en Móra la Nova",
+        "En la candidatura participan el Gobierno y empresas del Ibex, según ABC",
+        "ABC afirma que Madrid queda fuera del proyecto",
+        "eldiario.es señala que la posibilidad de una sede compartida con Madrid queda sin resolver",
+        "La Vanguardia no menciona la situacion de Madrid en su titular",
+        "El Pais informa, en una pieza sobre otro asunto, que las acciones de Kering subieron en bolsa tras unas declaraciones de Luca de Meo sobre clientes ricos"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Madrid excluida del proyecto",
+        "polo_b": "cuestion de Madrid no es relevante o esta abierta",
+        "resumen": "Los medios difieren en si Madrid queda definitivamente fuera de la gigafactoria o si esa cuestion sigue sin decidirse, mientras otro medio ni la menciona"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
+          "position": 50,
+          "focus": "Esta pieza trata un hecho distinto (reaccion bursatil de Kering) y no participa del eje de la gigafactoria de IA, por lo que no se le asigna inclinacion"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Gobierno e Ibex se presentan a la gigafactoría europea de IA y dejan fuera del proyecto a Madrid",
+          "link": "https://www.abc.es/economia/gobierno-ibex-presentan-gigafactoria-europea-ia-dejan-20261230115313-nt.html",
+          "position": 10,
+          "focus": "Enfatiza que Madrid queda fuera del proyecto y pone el foco en el reparto territorial, presentandolo como un hecho consumado"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
+          "link": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html",
+          "position": 40,
+          "focus": "Reconoce la centralidad de Mora la Nova pero matiza que la sede compartida con Madrid sigue sin resolverse, sin darla por descartada"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "España presenta ante la UE la candidatura para la gigafactoría de IA en Móra la Nova",
+          "link": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html",
+          "position": 65,
+          "focus": "Se centra solo en la presentacion de la candidatura de Mora la Nova ante la UE y omite cualquier mencion al papel de Madrid"
+        }
+      ],
+      "rango": 55,
+      "discrepancia": "media",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "Balances de fin/inicio de año sobre ciencia y tecnología",
+      "section": "Cultura",
+      "facts": [
+        "El Pais publica un listado de 42 'buenas noticias' para iniciar 2027 con optimismo",
+        "El Mundo relaciona la evolucion de las matematicas con la aparicion de ChatGPT, citando a Pitagoras como referencia historica",
+        "eldiario.es titula su balance de ciencia de 2026 mencionando los terminos 'superinteligencia' y 'Superniño'"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "optimismo/progreso",
+        "polo_b": "amenaza/incertidumbre",
+        "resumen": "Los medios difieren en si presentan el avance cientifico-tecnologico como motivo de esperanza o como fuente de riesgo e incertidumbre"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
+          "link": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
+          "position": 10,
+          "focus": "Enfatiza el progreso global y acumula hechos positivos, omitiendo riesgos o problemas pendientes"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "De Pitágoras a ChatGPT: el año que cambiaron para siempre las matemáticas",
+          "link": "https://www.elmundo.es/ciencia/2026/12/29/6b32b6afe85ece593d8b4581.html",
+          "position": 50,
+          "focus": "Se centra en la transformacion de una disciplina concreta (matematicas) por la IA, sin emitir juicio explicito sobre si es positivo o negativo"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La ciencia en 2026: atrapados entre la ‘superinteligencia’ y el ‘Superniño’",
+          "link": "https://www.eldiario.es/sociedad/ciencia-2026-atrapados-superinteligencia-supernino_129_13761947.html",
+          "position": 70,
+          "focus": "Plantea la ciencia de 2026 como tension entre una promesa (superinteligencia) y una amenaza (fenomeno climatico Superniño), sugiriendo un balance mas ambivalente o de riesgo"
+        }
+      ],
+      "rango": 60,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Tres noticias distintas sin relación entre sí: traslado de un preso, plan de la DGT sobre matriculaciones y operación de tráfico de Navidad",
+      "section": "Sociedad",
+      "facts": [
+        "Interior trasladó a Sito Miñanco de la cárcel de A Lama (Pontevedra) a la de Córdoba",
+        "La DGT lanzó un plan para reactivar 60.000 matriculaciones pendientes por un ciberataque",
+        "La DGT activó la segunda fase de la operación de Navidad para Nochevieja y Año Nuevo"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Interior traslada a Sito Miñanco desde la cárcel pontevedresa de A Lama a la de Córdoba",
+          "link": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html",
+          "position": 50,
+          "focus": "Informa sobre el traslado penitenciario de un preso conocido, sin relación con los otros hechos"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
+          "link": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
+          "position": 50,
+          "focus": "Informa sobre una medida administrativa de la DGT tras un ciberataque"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La DGT activa la segunda fase de la operación de Navidad por Nochevieja y Año Nuevo",
+          "link": "https://www.abc.es/motor/reportajes/dgt-activa-segunda-fase-operacion-navidad-nochevieja-20261230124700-nt.html",
+          "position": 50,
+          "focus": "Informa sobre un dispositivo de tráfico para las fiestas de fin de año"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
