@@ -1,0 +1,328 @@
+{
+  "fecha": "2026-12-31T12:40:03.492001+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Agencias de inteligencia de EE.UU. desmienten la afirmacion de Trump sobre capacidad armamentistica cubana",
+      "section": "Internacional",
+      "facts": [
+        "El Pais, El Mundo, eldiario.es y 20minutos afirman que la CIA concluyo que los drones cubanos no podian alcanzar territorio estadounidense",
+        "Trump habia afirmado previamente que los drones cubanos si podian alcanzar EEUU",
+        "La Vanguardia atribuye la conclusion a 'la inteligencia de EE.UU.' (sin especificar CIA) y la refiere a misiles, no a drones",
+        "La Vanguardia afirma que Trump dijo que Cuba desarrolla misiles"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+          "link": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+          "position": 50,
+          "focus": "Destaca que la CIA desmiente directamente a Trump; precisa que el objeto es drones cubanos"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "La CIA concluye que los drones cubanos no podían alcanzar el territorio estadounidense como dijo Trump",
+          "link": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
+          "position": 50,
+          "focus": "Reporta la conclusion de la CIA sobre drones cubanos sin usar el verbo 'desmentir', mas descriptivo"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "La CIA contradice a Trump y niega que los drones cubanos pudieran alcanzar EEUU",
+          "link": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html",
+          "position": 50,
+          "focus": "Enfatiza la contradiccion directa de la CIA hacia Trump sobre drones"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La inteligencia de EE.UU. rechaza que Cuba desarrolle misiles como dice Trump",
+          "link": "https://www.lavanguardia.com/internacional/20261231/11720053/inteligencia-ee-uu-rechaza-cuba-desarrolle-misiles-dice-trump.html",
+          "position": 50,
+          "focus": "Habla de 'inteligencia de EE.UU.' de forma generica y cambia el objeto a misiles en vez de drones"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La CIA contradice a Trump y concluye que los drones cubanos no podían alcanzar territorio estadounidense",
+          "link": "https://www.20minutos.es/internacional/cia-contradice-trump-concluye-que-los-drones-cubanos-no-podian-alcanzar-territorio-estadounidense_7079351_0.html",
+          "position": 50,
+          "focus": "Igual que eldiario.es, enfatiza la contradiccion de la CIA sobre drones"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol"
+      ]
+    },
+    {
+      "neutral_headline": "Trump prohíbe la venta de vehículos chinos en EEUU durante 15 años, hasta 2042",
+      "section": "Economia",
+      "facts": [
+        "Trump firma una ley que prohíbe la venta de vehículos chinos en EEUU",
+        "La prohibición tiene una duración de 15 años",
+        "La medida se extiende hasta el año 2042",
+        "El Español indica que la ley apela a la 'seguridad nacional' como justificación"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+          "link": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+          "position": 50,
+          "focus": "Destaca la duración hasta 2042, sin mencionar el mecanismo legal ni la justificación"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Trump firma la ley que prohíbe la venta de  vehículos chinos en EEUU durante 15 años",
+          "link": "https://www.elmundo.es/economia/2026/12/31/6b3627e3e9cf4ac7388b4589.html",
+          "position": 50,
+          "focus": "Subraya el acto formal de firma de la ley y su marco temporal de 15 años"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
+          "link": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
+          "position": 50,
+          "focus": "Usa el término 'veta' y la fecha límite 2042, estilo similar a El País"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Trump impone un bloqueo de 15 años a los vehículos chinos en EEUU con una ley que apela a la \"seguridad nacional\"",
+          "link": "https://www.elespanol.com/mundo/america/eeuu/20261231/trump-impone-bloqueo-anos-vehiculos-chinos-eeuu-nueva-ley-frenar-expansion/1003744512183_0.html",
+          "position": 50,
+          "focus": "Añade la justificación oficial de 'seguridad nacional', aportando un matiz adicional no presente en otros"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Trump veta la compra de coches chinos en EEUU por los próximos 15 años",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html",
+          "position": 50,
+          "focus": "Enfatiza la prohibición de compra más que de venta, mismo plazo de 15 años"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Adif limita la velocidad de los trenes de alta velocidad en un tramo de la línea Madrid-Sevilla",
+      "section": "Sociedad",
+      "facts": [
+        "Adif limita la velocidad en un tramo de la línea de alta velocidad Madrid-Sevilla (también llamada Madrid-Andalucía)",
+        "El Mundo, eldiario.es, El Español y 20minutos sitúan el límite en 120 km/h",
+        "El Mundo, eldiario.es, El Español y 20minutos indican que el tramo afectado es de 20 kilómetros",
+        "ABC indica que el tramo afectado es de 23 kilómetros",
+        "El País y La Vanguardia, citando a la SER, atribuyen la medida al 'estado de la vía'",
+        "ABC también menciona el 'estado de la vía' como causa, entre comillas"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
+          "link": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
+          "position": 50,
+          "focus": "Cita a la SER como fuente de la causa; no precisa cifra de velocidad ni longitud del tramo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Adif limita la velocidad a 120 km/h en un tramo de  20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+          "link": "https://www.elmundo.es/economia/2026/12/31/6b36396021efa00e778b4599.html",
+          "position": 50,
+          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); no menciona causa"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Adif limita la velocidad en 23 kilómetros de la línea Madrid - Sevilla por «el estado de la vía»",
+          "link": "https://www.abc.es/espana/andalucia/adif-limita-velocidad-kilometros-linea-madrid-sevilla-20261231094109-nts.html",
+          "position": 50,
+          "focus": "Da una cifra distinta de longitud (23 km) y menciona la causa entre comillas"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+          "link": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
+          "position": 50,
+          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); no menciona causa"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Adif limita la velocidad en un tramo de la línea Madrid-Sevilla por el “estado de la vía”",
+          "link": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html",
+          "position": 50,
+          "focus": "Cita el 'estado de la vía' como causa; no precisa cifras concretas"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+          "link": "https://www.elespanol.com/invertia/observatorios/movilidad/20261231/adif-limita-velocidad-kmh-kilometros-linea-alta-madrid-andalucia/1003744512575_0.html",
+          "position": 50,
+          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); no menciona causa"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Adif limita a 120 km/h la velocidad de los trenes de Alta Velocidad en un tramo de 20 kilómetros de la línea Madrid-Sevilla",
+          "link": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html",
+          "position": 50,
+          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); especifica que afecta a trenes de Alta Velocidad"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Avalancha de nieve deja decenas de muertos en la Cachemira india",
+      "section": "Internacional",
+      "facts": [
+        "Se produjo una avalancha de nieve en la Cachemira india",
+        "El Pais reporta al menos 65 muertos",
+        "ABC reporta al menos 60 muertos y decenas de desaparecidos",
+        "20minutos reporta al menos 60 muertos",
+        "El Mundo reporta decenas de muertos"
+      ],
+      "tipo_divergencia": "cronologica",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
+          "link": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+          "position": 50,
+          "focus": "Cifra mas alta de muertos (65), posiblemente actualizacion posterior"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Decenas de muertos por un alud de nieve en la Cachemira india",
+          "link": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
+          "position": 50,
+          "focus": "Cifra generica 'decenas', sin precisar numero exacto"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+          "link": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
+          "position": 50,
+          "focus": "Cifra de 60 muertos mas mencion de desaparecidos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Alud mortal en la Cachemira india: al menos 60 muertos",
+          "link": "https://www.20minutos.es/internacional/menos-40-muertos-por-un-alud-cachemira-administrada-por-india_7079454_0.html",
+          "position": 50,
+          "focus": "Cifra de 60 muertos sin mencion de desaparecidos"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Detenido un hombre de 41 años en Zuera (Zaragoza) por acoso continuado a 33 niñas, grabaciones y amenazas a los padres",
+      "section": "Sociedad",
+      "facts": [
+        "Detenido un hombre en Zuera, Zaragoza",
+        "El detenido tiene 41 años, según El Mundo y 20minutos",
+        "Se le acusa de acoso continuado a 33 niñas o menores",
+        "Según La Vanguardia y 20minutos, grababa a las menores con un móvil",
+        "Según 20minutos, también usaba gafas inteligentes para grabar",
+        "Según El Mundo y La Vanguardia, además profirió amenazas de muerte contra los padres de las menores"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Detenido un hombre por acoso continuado a 33 niñas en Zuera (Zaragoza)",
+          "link": "https://elpais.com/sociedad/2026-12-31/detenido-un-hombre-por-acoso-continuado-a-33-ninas-en-zuera-zaragoza.html",
+          "position": 50,
+          "focus": "Se centra en el hecho central: detención por acoso a 33 niñas, sin mencionar edad del detenido ni las amenazas"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Detenido un hombre de 41 años en Zaragoza por el acoso continuado a 33 menores y amenazas de muerte a sus padres",
+          "link": "https://www.elmundo.es/aragon/2026/12/31/6b361c67e4d4d88d708b45a3.html",
+          "position": 50,
+          "focus": "Añade la edad del detenido y las amenazas de muerte a los padres como elemento agravante"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Detenido por grabar y acosar a 33 niñas y amenazar a sus padres en Zuera, Zaragoza",
+          "link": "https://www.lavanguardia.com/sucesos/20261231/11720090/detenido-grabar-acosar-menores-zuera-zaragoza-padres.html",
+          "position": 50,
+          "focus": "Destaca el método (grabación) y las amenazas a los padres, sin mencionar la edad del detenido"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
+          "link": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html",
+          "position": 50,
+          "focus": "Incluye la edad del detenido y detalla el método tecnológico (móvil y gafas inteligentes), sin mencionar las amenazas"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Anthropic bloquea intentos de ciberataque mientras persisten incidencias por el hackeo a la DGT",
+      "section": "Internacional",
+      "facts": [
+        "Anthropic detuvo una tentativa de ciberataque poco después del robo de código sufrido por la IA de Google",
+        "Los intentos de hackeo contra Anthropic no tuvieron éxito",
+        "El robo de código a Google y los intentos de hackeo a Anthropic ocurrieron casi al mismo tiempo",
+        "Hasta 60.000 coches permanecen pendientes de matricular en España a causa de un ciberataque a la DGT"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+          "link": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+          "position": 50,
+          "focus": "Destaca la respuesta exitosa de Anthropic al frenar el ataque, vinculándolo temporalmente al caso Google; no menciona la DGT."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Hasta 60.000 coches pendientes de matricular por el ciberataque a la DGT",
+          "link": "https://www.lavanguardia.com/vida/20261231/11720128/dgt-ciberataque-hackeo-matricular-coches-concesionario.html",
+          "position": 50,
+          "focus": "Centra el foco en el impacto administrativo en España (matriculaciones), sin relación con el caso Anthropic/Google."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Anthropic sufrió intentos de hackeos fallidos casi al mismo tiempo que la brecha de seguridad de Google",
+          "link": "https://www.elespanol.com/omicrono/20261231/anthropic-sufrio-intentos-hackeos-fallidos-mismo-tiempo-brecha-seguridad-google/1003744512199_0.html",
+          "position": 50,
+          "focus": "Resalta que los hackeos a Anthropic fracasaron, situándolos en paralelo temporal con la brecha de Google; no trata el caso DGT."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
