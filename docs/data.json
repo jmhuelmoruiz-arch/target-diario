@@ -1,276 +1,200 @@
 {
-  "fecha": "2026-12-31T12:40:03.492001+00:00",
+  "fecha": "2027-01-01T13:06:43.948601+00:00",
   "esquema": 2,
   "historias": [
     {
-      "neutral_headline": "Agencias de inteligencia de EE.UU. desmienten la afirmacion de Trump sobre capacidad armamentistica cubana",
+      "neutral_headline": "Cuba conmemora el aniversario de la Revolución mientras Trump lanza declaraciones sobre el futuro del régimen castrista",
       "section": "Internacional",
       "facts": [
-        "El Pais, El Mundo, eldiario.es y 20minutos afirman que la CIA concluyo que los drones cubanos no podian alcanzar territorio estadounidense",
-        "Trump habia afirmado previamente que los drones cubanos si podian alcanzar EEUU",
-        "La Vanguardia atribuye la conclusion a 'la inteligencia de EE.UU.' (sin especificar CIA) y la refiere a misiles, no a drones",
-        "La Vanguardia afirma que Trump dijo que Cuba desarrolla misiles"
+        "Cuba cumple 68 años de Revolución",
+        "Según una encuesta citada por El Mundo, el 69% cree que el castrismo caerá por la presión de EEUU",
+        "Según la misma encuesta de El Mundo, solo el 25% defiende apoyar a Trump",
+        "Trump declaró que 'todas las opciones están abiertas' respecto a Cuba, según La Vanguardia",
+        "Raúl Castro rompió su silencio, según La Vanguardia",
+        "Trump afirmó 'Creo que se acabarán yendo de Cuba' refiriéndose al clan Castro, según 20minutos"
       ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Cuba/pueblo cubano como protagonista",
+        "polo_b": "Trump como protagonista y amenaza",
+        "resumen": "Los medios difieren en si centran la historia en la resistencia o el sentir interno cubano o en las declaraciones y presión de Trump sobre el régimen"
+      },
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
-          "link": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
-          "position": 50,
-          "focus": "Destaca que la CIA desmiente directamente a Trump; precisa que el objeto es drones cubanos"
+          "headline": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+          "link": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+          "position": 10,
+          "focus": "Destaca el aniversario revolucionario, la incertidumbre interna y la voz del pueblo cubano ('merecemos vivir mejor'); omite detalles concretos de las declaraciones de Trump"
         },
         {
           "outlet": "El Mundo",
-          "headline": "La CIA concluye que los drones cubanos no podían alcanzar el territorio estadounidense como dijo Trump",
-          "link": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
-          "position": 50,
-          "focus": "Reporta la conclusion de la CIA sobre drones cubanos sin usar el verbo 'desmentir', mas descriptivo"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "La CIA contradice a Trump y niega que los drones cubanos pudieran alcanzar EEUU",
-          "link": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html",
-          "position": 50,
-          "focus": "Enfatiza la contradiccion directa de la CIA hacia Trump sobre drones"
+          "headline": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+          "link": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html",
+          "position": 35,
+          "focus": "Centra el relato en la opinión pública cubana medida por encuesta, matizando el respaldo a Trump; mezcla perspectiva interna con la presión externa"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "La inteligencia de EE.UU. rechaza que Cuba desarrolle misiles como dice Trump",
-          "link": "https://www.lavanguardia.com/internacional/20261231/11720053/inteligencia-ee-uu-rechaza-cuba-desarrolle-misiles-dice-trump.html",
-          "position": 50,
-          "focus": "Habla de 'inteligencia de EE.UU.' de forma generica y cambia el objeto a misiles en vez de drones"
+          "headline": "Trump asegura que en Cuba “todas las opciones están abiertas” y Raúl Castro rompe su silencio",
+          "link": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html",
+          "position": 60,
+          "focus": "Equilibra la declaración de Trump ('todas las opciones abiertas') con la respuesta de Raúl Castro, dando protagonismo compartido a ambos actores"
         },
         {
           "outlet": "20minutos",
-          "headline": "La CIA contradice a Trump y concluye que los drones cubanos no podían alcanzar territorio estadounidense",
-          "link": "https://www.20minutos.es/internacional/cia-contradice-trump-concluye-que-los-drones-cubanos-no-podian-alcanzar-territorio-estadounidense_7079351_0.html",
-          "position": 50,
-          "focus": "Igual que eldiario.es, enfatiza la contradiccion de la CIA sobre drones"
+          "headline": "Trump lanza una amenaza al clan de los Castro: \"Creo que se acabarán yendo de Cuba\"",
+          "link": "https://www.20minutos.es/internacional/trump-lanza-una-amenaza-clan-los-castro-creo-que-se-acabaran-yendo-cuba_7079588_0.html",
+          "position": 85,
+          "focus": "Pone el foco exclusivamente en la amenaza de Trump hacia el clan Castro, omitiendo la perspectiva o reacción cubana"
         }
       ],
-      "rango": 0,
-      "discrepancia": "baja",
+      "rango": 75,
+      "discrepancia": "alta",
       "silenciosos": [
         "ABC",
-        "El Espanol"
-      ]
-    },
-    {
-      "neutral_headline": "Trump prohíbe la venta de vehículos chinos en EEUU durante 15 años, hasta 2042",
-      "section": "Economia",
-      "facts": [
-        "Trump firma una ley que prohíbe la venta de vehículos chinos en EEUU",
-        "La prohibición tiene una duración de 15 años",
-        "La medida se extiende hasta el año 2042",
-        "El Español indica que la ley apela a la 'seguridad nacional' como justificación"
-      ],
-      "tipo_divergencia": "ninguna",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-          "link": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-          "position": 50,
-          "focus": "Destaca la duración hasta 2042, sin mencionar el mecanismo legal ni la justificación"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Trump firma la ley que prohíbe la venta de  vehículos chinos en EEUU durante 15 años",
-          "link": "https://www.elmundo.es/economia/2026/12/31/6b3627e3e9cf4ac7388b4589.html",
-          "position": 50,
-          "focus": "Subraya el acto formal de firma de la ley y su marco temporal de 15 años"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "headline": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
-          "link": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
-          "position": 50,
-          "focus": "Usa el término 'veta' y la fecha límite 2042, estilo similar a El País"
-        },
-        {
-          "outlet": "El Espanol",
-          "headline": "Trump impone un bloqueo de 15 años a los vehículos chinos en EEUU con una ley que apela a la \"seguridad nacional\"",
-          "link": "https://www.elespanol.com/mundo/america/eeuu/20261231/trump-impone-bloqueo-anos-vehiculos-chinos-eeuu-nueva-ley-frenar-expansion/1003744512183_0.html",
-          "position": 50,
-          "focus": "Añade la justificación oficial de 'seguridad nacional', aportando un matiz adicional no presente en otros"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Trump veta la compra de coches chinos en EEUU por los próximos 15 años",
-          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html",
-          "position": 50,
-          "focus": "Enfatiza la prohibición de compra más que de venta, mismo plazo de 15 años"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": [
-        "ABC",
+        "El Espanol",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Adif limita la velocidad de los trenes de alta velocidad en un tramo de la línea Madrid-Sevilla",
+      "neutral_headline": "Distintos medios cubren la Nochevieja: el vestido de Cristina Pedroche en las Campanadas y los carteles del programa 'Cachitos'",
       "section": "Sociedad",
       "facts": [
-        "Adif limita la velocidad en un tramo de la línea de alta velocidad Madrid-Sevilla (también llamada Madrid-Andalucía)",
-        "El Mundo, eldiario.es, El Español y 20minutos sitúan el límite en 120 km/h",
-        "El Mundo, eldiario.es, El Español y 20minutos indican que el tramo afectado es de 20 kilómetros",
-        "ABC indica que el tramo afectado es de 23 kilómetros",
-        "El País y La Vanguardia, citando a la SER, atribuyen la medida al 'estado de la vía'",
-        "ABC también menciona el 'estado de la vía' como causa, entre comillas"
+        "Cristina Pedroche presentó las Campanadas 2025-2026 con un vestido iluminado",
+        "El Espanol y 20minutos señalan que el vestido incorporaba 250 metros de fibra óptica",
+        "ABC describe el vestido como 'lumínico' sin precisar cifras técnicas",
+        "La Vanguardia se refiere a Pedroche con la expresión 'mujer-lámpara' y menciona también un 'trío parlanchín' en su cobertura",
+        "El Pais recoge carteles humorísticos mostrados durante el programa 'Cachitos' de Nochevieja, sin mencionar el vestido de Pedroche"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
-          "link": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
+          "headline": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
+          "link": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html",
           "position": 50,
-          "focus": "Cita a la SER como fuente de la causa; no precisa cifra de velocidad ni longitud del tramo"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Adif limita la velocidad a 120 km/h en un tramo de  20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-          "link": "https://www.elmundo.es/economia/2026/12/31/6b36396021efa00e778b4599.html",
-          "position": 50,
-          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); no menciona causa"
+          "focus": "Destaca el humor de los carteles del programa 'Cachitos' durante la Nochevieja, sin referirse al vestido de Pedroche"
         },
         {
           "outlet": "ABC",
-          "headline": "Adif limita la velocidad en 23 kilómetros de la línea Madrid - Sevilla por «el estado de la vía»",
-          "link": "https://www.abc.es/espana/andalucia/adif-limita-velocidad-kilometros-linea-madrid-sevilla-20261231094109-nts.html",
+          "headline": "Pedroche brilla con un vestido lumínico",
+          "link": "https://www.abc.es/estilo/moda/cristina-pedroche-brilla-vestido-luminico-campanadas-2026-20270101235958-nt.html",
           "position": 50,
-          "focus": "Da una cifra distinta de longitud (23 km) y menciona la causa entre comillas"
-        },
-        {
-          "outlet": "eldiario.es",
-          "headline": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-          "link": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
-          "position": 50,
-          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); no menciona causa"
+          "focus": "Se centra en el aspecto lumínico del vestido de Pedroche, sin dar detalles técnicos"
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Adif limita la velocidad en un tramo de la línea Madrid-Sevilla por el “estado de la vía”",
-          "link": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html",
+          "headline": "La mujer-lámpara y el trío parlanchín",
+          "link": "https://www.lavanguardia.com/television/20270101/11720457/mujer-lampara-trio-parlanchin.html",
           "position": 50,
-          "focus": "Cita el 'estado de la vía' como causa; no precisa cifras concretas"
+          "focus": "Usa una metáfora ('mujer-lámpara') para describir a Pedroche y añade referencia a otros presentadores ('trío parlanchín'), sin datos técnicos del vestido"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-          "link": "https://www.elespanol.com/invertia/observatorios/movilidad/20261231/adif-limita-velocidad-kmh-kilometros-linea-alta-madrid-andalucia/1003744512575_0.html",
+          "headline": "Cristina Pedroche, un rayo de luz en las Campanadas 2026: su rompedor diseño luciérnaga de 250 metros de fibra óptica",
+          "link": "https://www.elespanol.com/corazon/famosos/20270101/cristina-pedroche-rayo-luz-campanadas-rompedor-diseno-luciernaga-metros-fibra-optica/1003744510450_0.html",
           "position": 50,
-          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); no menciona causa"
+          "focus": "Detalla el diseño del vestido como 'luciérnaga' con 250 metros de fibra óptica, resaltando el aspecto innovador del diseño"
         },
         {
           "outlet": "20minutos",
-          "headline": "Adif limita a 120 km/h la velocidad de los trenes de Alta Velocidad en un tramo de 20 kilómetros de la línea Madrid-Sevilla",
-          "link": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html",
+          "headline": "Cristina Pedroche es la reina de las Campanadas con un vestido iluminado por 250 metros de fibra óptica",
+          "link": "https://www.20minutos.es/mujer/moda/cristina-pedroche-campanadas-2026-vestido-iluminado-250-metros-fibra-optica_7079124_0.html",
           "position": 50,
-          "focus": "Detalla velocidad (120 km/h) y longitud (20 km); especifica que afecta a trenes de Alta Velocidad"
-        }
-      ],
-      "rango": 0,
-      "discrepancia": "baja",
-      "silenciosos": []
-    },
-    {
-      "neutral_headline": "Avalancha de nieve deja decenas de muertos en la Cachemira india",
-      "section": "Internacional",
-      "facts": [
-        "Se produjo una avalancha de nieve en la Cachemira india",
-        "El Pais reporta al menos 65 muertos",
-        "ABC reporta al menos 60 muertos y decenas de desaparecidos",
-        "20minutos reporta al menos 60 muertos",
-        "El Mundo reporta decenas de muertos"
-      ],
-      "tipo_divergencia": "cronologica",
-      "eje": null,
-      "frames": [
-        {
-          "outlet": "El Pais",
-          "headline": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-          "link": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-          "position": 50,
-          "focus": "Cifra mas alta de muertos (65), posiblemente actualizacion posterior"
-        },
-        {
-          "outlet": "El Mundo",
-          "headline": "Decenas de muertos por un alud de nieve en la Cachemira india",
-          "link": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
-          "position": 50,
-          "focus": "Cifra generica 'decenas', sin precisar numero exacto"
-        },
-        {
-          "outlet": "ABC",
-          "headline": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
-          "link": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
-          "position": 50,
-          "focus": "Cifra de 60 muertos mas mencion de desaparecidos"
-        },
-        {
-          "outlet": "20minutos",
-          "headline": "Alud mortal en la Cachemira india: al menos 60 muertos",
-          "link": "https://www.20minutos.es/internacional/menos-40-muertos-por-un-alud-cachemira-administrada-por-india_7079454_0.html",
-          "position": 50,
-          "focus": "Cifra de 60 muertos sin mencion de desaparecidos"
+          "focus": "Resalta a Pedroche como protagonista de la noche y especifica los 250 metros de fibra óptica del vestido"
         }
       ],
       "rango": 0,
       "discrepancia": "baja",
       "silenciosos": [
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Un incendio en Benetússer deja cinco heridos por inhalación de humo y un niño muere al caer a una piscina en Alicante",
+      "section": "Sociedad",
+      "facts": [
+        "Un incendio en Benetússer (Valencia) provocó cinco heridos por inhalación de humo, según El País y El Mundo",
+        "Entre los heridos por el incendio en Benetússer hay dos bebés, según El País y El Mundo",
+        "Un niño de 18 meses murió tras caer a una piscina privada en Alicante, según ABC"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Dos bebés, entre los cinco heridos por inhalación de humo en un incendio en la localidad valenciana de Benetússer",
+          "link": "https://elpais.com/espana/comunidad-valenciana/2027-01-01/dos-bebes-entre-los-cinco-heridos-por-inhalacion-de-humo-en-un-incendio-en-la-localidad-valenciana-de-benetusser.html",
+          "position": 50,
+          "focus": "Describe el incendio en Benetússer y destaca que dos bebés están entre los cinco heridos por inhalación de humo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer (Valencia)",
+          "link": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html",
+          "position": 50,
+          "focus": "Describe el mismo incendio en Benetússer con idéntico dato de heridos y bebés afectados"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Muere un niño de 18 meses al caer a una piscina privada en Alicante",
+          "link": "https://www.abc.es/espana/comunidad-valenciana/alicante/muere-nino-meses-caer-piscina-privada-alicante-20270101121628-nt.html",
+          "position": 50,
+          "focus": "Informa de un suceso distinto: la muerte de un niño de 18 meses al caer a una piscina privada en Alicante"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
         "El Espanol",
         "La Vanguardia",
         "eldiario.es"
       ]
     },
     {
-      "neutral_headline": "Detenido un hombre de 41 años en Zuera (Zaragoza) por acoso continuado a 33 niñas, grabaciones y amenazas a los padres",
-      "section": "Sociedad",
+      "neutral_headline": "La reforma de pensiones eleva la edad de jubilación a 67 años y fija los años de cotización exigidos a partir de 2027",
+      "section": "Economia",
       "facts": [
-        "Detenido un hombre en Zuera, Zaragoza",
-        "El detenido tiene 41 años, según El Mundo y 20minutos",
-        "Se le acusa de acoso continuado a 33 niñas o menores",
-        "Según La Vanguardia y 20minutos, grababa a las menores con un móvil",
-        "Según 20minutos, también usaba gafas inteligentes para grabar",
-        "Según El Mundo y La Vanguardia, además profirió amenazas de muerte contra los padres de las menores"
+        "La edad legal de jubilación sube a 67 años en 2027",
+        "Para jubilarse a los 65 años se exigirán determinados años de cotización (La Vanguardia)",
+        "Se requerirán 37 años cotizados para cobrar el 100% de la pensión (20minutos)",
+        "A partir del 1 de enero de 2027 se fijan las cuantías de las pensiones mínimas, máxima y no contributivas (eldiario.es)",
+        "La reforma culmina un proceso iniciado hace tres lustros (El País)"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Detenido un hombre por acoso continuado a 33 niñas en Zuera (Zaragoza)",
-          "link": "https://elpais.com/sociedad/2026-12-31/detenido-un-hombre-por-acoso-continuado-a-33-ninas-en-zuera-zaragoza.html",
+          "headline": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+          "link": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
           "position": 50,
-          "focus": "Se centra en el hecho central: detención por acoso a 33 niñas, sin mencionar edad del detenido ni las amenazas"
+          "focus": "Pone el foco en el proceso histórico de la reforma y su larga tramitación, sin detallar cifras concretas."
         },
         {
-          "outlet": "El Mundo",
-          "headline": "Detenido un hombre de 41 años en Zaragoza por el acoso continuado a 33 menores y amenazas de muerte a sus padres",
-          "link": "https://www.elmundo.es/aragon/2026/12/31/6b361c67e4d4d88d708b45a3.html",
+          "outlet": "eldiario.es",
+          "headline": "Así quedan todas las pensiones a partir del 1 de enero de 2027: mínimas, máxima y no contributivas",
+          "link": "https://www.eldiario.es/economia/quedan-pensiones-partir-1-enero-2027-minimas-maxima-no-contributivas_1_13764105.html",
           "position": 50,
-          "focus": "Añade la edad del detenido y las amenazas de muerte a los padres como elemento agravante"
+          "focus": "Detalla las cuantías económicas resultantes de la reforma (mínimas, máxima, no contributivas), centrándose en el impacto en las pensiones."
         },
         {
           "outlet": "La Vanguardia",
-          "headline": "Detenido por grabar y acosar a 33 niñas y amenazar a sus padres en Zuera, Zaragoza",
-          "link": "https://www.lavanguardia.com/sucesos/20261231/11720090/detenido-grabar-acosar-menores-zuera-zaragoza-padres.html",
+          "headline": "La jubilación cambia desde hoy: los años que tendrás que cotizar para retirarte a los 65",
+          "link": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html",
           "position": 50,
-          "focus": "Destaca el método (grabación) y las amenazas a los padres, sin mencionar la edad del detenido"
+          "focus": "Explica los requisitos de cotización para poder jubilarse antes de los 67, en concreto a los 65 años."
         },
         {
           "outlet": "20minutos",
-          "headline": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
-          "link": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html",
+          "headline": "La edad de jubilación sube a 67 años en 2027 y será necesario cotizar 37 para cobrar toda la pensión",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-sube-67-anos-2027-sera-necesario-cotizar-37-para-cobrar-toda-pension_7079481_0.html",
           "position": 50,
-          "focus": "Incluye la edad del detenido y detalla el método tecnológico (móvil y gafas inteligentes), sin mencionar las amenazas"
+          "focus": "Combina la subida de la edad legal con el requisito de años cotizados para la pensión completa, dando una visión global de la reforma."
         }
       ],
       "rango": 0,
@@ -278,41 +202,50 @@
       "silenciosos": [
         "ABC",
         "El Espanol",
-        "eldiario.es"
+        "El Mundo"
       ]
     },
     {
-      "neutral_headline": "Anthropic bloquea intentos de ciberataque mientras persisten incidencias por el hackeo a la DGT",
-      "section": "Internacional",
+      "neutral_headline": "El calendario laboral de 2027 establece nueve festivos comunes en toda España y varios fines de semana largos",
+      "section": "Sociedad",
       "facts": [
-        "Anthropic detuvo una tentativa de ciberataque poco después del robo de código sufrido por la IA de Google",
-        "Los intentos de hackeo contra Anthropic no tuvieron éxito",
-        "El robo de código a Google y los intentos de hackeo a Anthropic ocurrieron casi al mismo tiempo",
-        "Hasta 60.000 coches permanecen pendientes de matricular en España a causa de un ciberataque a la DGT"
+        "El calendario laboral de 2027 incluye nueve festivos comunes en toda España (El Mundo, eldiario.es, El Español)",
+        "El calendario recoge 14 días festivos en total según El Español",
+        "Habra varios fines de semana largos (El Pais, El Mundo)",
+        "El Pais senala dos fines de semana largos y un posible superpuente",
+        "eldiario.es cuenta cuatro puentes en toda España",
+        "El Pais menciona que varios festivos caeran en sabado"
       ],
       "tipo_divergencia": "ninguna",
       "eje": null,
       "frames": [
         {
           "outlet": "El Pais",
-          "headline": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
-          "link": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+          "headline": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+          "link": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
           "position": 50,
-          "focus": "Destaca la respuesta exitosa de Anthropic al frenar el ataque, vinculándolo temporalmente al caso Google; no menciona la DGT."
+          "focus": "Destaca los fines de semana largos, el posible superpuente y los festivos que caen en sabado; omite el numero total de festivos"
         },
         {
-          "outlet": "La Vanguardia",
-          "headline": "Hasta 60.000 coches pendientes de matricular por el ciberataque a la DGT",
-          "link": "https://www.lavanguardia.com/vida/20261231/11720128/dgt-ciberataque-hackeo-matricular-coches-concesionario.html",
+          "outlet": "El Mundo",
+          "headline": "El calendario laboral de 2027 recoge 9 festivos comunes en toda España, con varios fines de semana largos",
+          "link": "https://www.elmundo.es/economia/2027/01/01/6b377929e85ece8b2d8b4582.html",
           "position": 50,
-          "focus": "Centra el foco en el impacto administrativo en España (matriculaciones), sin relación con el caso Anthropic/Google."
+          "focus": "Destaca el numero de festivos comunes (nueve) y los fines de semana largos; no menciona puentes especificos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El calendario laboral de 2027: nueve festivos para todas las comunidades y cuatro puentes en toda España",
+          "link": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
+          "position": 50,
+          "focus": "Destaca los nueve festivos comunes y cuantifica cuatro puentes en total; no menciona fines de semana largos especificos"
         },
         {
           "outlet": "El Espanol",
-          "headline": "Anthropic sufrió intentos de hackeos fallidos casi al mismo tiempo que la brecha de seguridad de Google",
-          "link": "https://www.elespanol.com/omicrono/20261231/anthropic-sufrio-intentos-hackeos-fallidos-mismo-tiempo-brecha-seguridad-google/1003744512199_0.html",
+          "headline": "El calendario laboral de 2027 recoge 14 días festivos y nueve de ellos son comunes en todo el territorio nacional",
+          "link": "https://www.elespanol.com/invertia/economia/empleo/20270101/calendario-laboral-recoge-dias-festivos-comunes-pais/1003744513380_0.html",
           "position": 50,
-          "focus": "Resalta que los hackeos a Anthropic fracasaron, situándolos en paralelo temporal con la brecha de Google; no trata el caso DGT."
+          "focus": "Destaca el total de 14 festivos y precisa que nueve son comunes; no menciona puentes ni fines de semana largos"
         }
       ],
       "rango": 0,
@@ -320,7 +253,103 @@
       "silenciosos": [
         "20minutos",
         "ABC",
-        "El Mundo",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Varias comunidades autónomas registran a sus primeros bebés nacidos en 2027",
+      "section": "Sociedad",
+      "facts": [
+        "Una niña llamada Vera nació en Madrid y fue registrada como primera bebé en esa comunidad",
+        "El Mundo y El Español señalan a Vera, nacida en Madrid, como la primera bebé de España en 2027",
+        "El Español precisa que Vera nació en un hospital público madrileño a las 00:00 horas",
+        "20minutos señala a Vera (Madrid) y a Aitana Alejandra (Valencia) como las primeras bebés de 2027",
+        "ABC menciona varios bebés nacidos el primer día del año en distintas comunidades: Vera, Aitana Alejandra, Suihuan, Pablo y Malen"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Madrid como referencia única de 'la primera bebé de España'",
+        "polo_b": "pluralidad territorial de primeros bebés por comunidad",
+        "resumen": "Los medios difieren en si existe una única 'primera bebé de España' (Madrid) o si cada comunidad autónoma tiene su propio primer nacimiento, todos igualmente relevantes"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+          "link": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html",
+          "position": 10,
+          "focus": "Presenta a Vera, nacida en Madrid, como LA primera bebé española de 2027, sin mencionar otros nacimientos en otras comunidades"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Vera, Aitana Alejandra, Suihuan, Pablo, Malen... los primeros bebés del año en España",
+          "link": "https://www.abc.es/sociedad/vera-aitana-alejandra-suihuan-pablo-malen-primeros-20270101104808-nt.html",
+          "position": 85,
+          "focus": "Enumera varios bebés nacidos en distintas comunidades autónomas sin jerarquizar cuál es 'la' primera de España, reflejando pluralidad territorial"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Vera, la primera bebé nacida de España en 2027, llegó al mundo justo a las 00.00 horas en un hospital público madrileño",
+          "link": "https://www.elespanol.com/madrid/sociedad/20270101/vera-primera-bebe-nacida-madrid-llego-mundo-justo-horas-hospital-publico/1003744513403_0.html",
+          "position": 5,
+          "focus": "Refuerza con detalle (hospital público madrileño, hora exacta) que Vera es la única primera bebé de España, centrando el relato en Madrid"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Vera y Aitana Alejandra, dos niñas nacidas en Madrid y Valencia, se convierten en las primeras bebés de 2027",
+          "link": "https://www.20minutos.es/nacional/vera-primera-bebe-nacida-2027-espana_7079595_0.html",
+          "position": 65,
+          "focus": "Reconoce dos primeras bebés, una en Madrid y otra en Valencia, matizando la exclusividad madrileña pero sin la pluralidad completa de ABC"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El Barça de baloncesto destituye a Sekulic tras la crisis de resultados y prepara el fichaje de Galbati",
+      "section": "Deportes",
+      "facts": [
+        "El Barça de baloncesto ha destituido a su entrenador Aleksander Sekulic",
+        "El despido se produce en el contexto de una crisis de resultados del equipo",
+        "El cese se hizo efectivo el día 1 de enero (Día de Año Nuevo), según El Mundo",
+        "El club ya contempla la llegada de Paolo Galbati/Galbiati como sustituto, según El Espanol y 20minutos"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "La crisis del Barça se lleva por delante a su entrenador: Sekulic, despedido el Día de Año Nuevo",
+          "link": "https://www.elmundo.es/deportes/baloncesto/2027/01/01/6b3793ace85ececb738b4593.html",
+          "position": 50,
+          "focus": "Pone el foco en el momento simbólico del despido (Año Nuevo) como muestra de la gravedad de la crisis; no menciona al sustituto"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Barça de basket destituye a Aleksander Sekulic en plena crisis y ya espera la llegada de Paolo Galbati",
+          "link": "https://www.elespanol.com/deportes/baloncesto/20270101/barca-basket-destituye-aleksander-sekulic-plena-crisis-espera-llegada-paolo-galbati/1003744513426_0.html",
+          "position": 50,
+          "focus": "Combina el despido con el anuncio del sustituto, Paolo Galbati, dando igual peso a ambos hechos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Terremoto en el Barcelona: despiden a Sekulic tras la brutal crisis de resultados y su sustituto será el Galbiati",
+          "link": "https://www.20minutos.es/deportes/baloncesto/terremoto-barcelona-despiden-sekulic-tras-brutal-crisis-resultados-su-sustituto-sera-italiano-paolo-galbiati_7079626_0.html",
+          "position": 50,
+          "focus": "Enfatiza la magnitud de la crisis ('terremoto', 'brutal crisis de resultados') e incluye también el nombre del sustituto, aunque con una grafía distinta (Galbiati)"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Pais",
+        "La Vanguardia",
         "eldiario.es"
       ]
     }

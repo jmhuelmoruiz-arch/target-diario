@@ -1,0 +1,357 @@
+{
+  "fecha": "2027-01-01T13:06:43.948601+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "Cuba conmemora el aniversario de la Revolución mientras Trump lanza declaraciones sobre el futuro del régimen castrista",
+      "section": "Internacional",
+      "facts": [
+        "Cuba cumple 68 años de Revolución",
+        "Según una encuesta citada por El Mundo, el 69% cree que el castrismo caerá por la presión de EEUU",
+        "Según la misma encuesta de El Mundo, solo el 25% defiende apoyar a Trump",
+        "Trump declaró que 'todas las opciones están abiertas' respecto a Cuba, según La Vanguardia",
+        "Raúl Castro rompió su silencio, según La Vanguardia",
+        "Trump afirmó 'Creo que se acabarán yendo de Cuba' refiriéndose al clan Castro, según 20minutos"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Cuba/pueblo cubano como protagonista",
+        "polo_b": "Trump como protagonista y amenaza",
+        "resumen": "Los medios difieren en si centran la historia en la resistencia o el sentir interno cubano o en las declaraciones y presión de Trump sobre el régimen"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+          "link": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+          "position": 10,
+          "focus": "Destaca el aniversario revolucionario, la incertidumbre interna y la voz del pueblo cubano ('merecemos vivir mejor'); omite detalles concretos de las declaraciones de Trump"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+          "link": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html",
+          "position": 35,
+          "focus": "Centra el relato en la opinión pública cubana medida por encuesta, matizando el respaldo a Trump; mezcla perspectiva interna con la presión externa"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Trump asegura que en Cuba “todas las opciones están abiertas” y Raúl Castro rompe su silencio",
+          "link": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html",
+          "position": 60,
+          "focus": "Equilibra la declaración de Trump ('todas las opciones abiertas') con la respuesta de Raúl Castro, dando protagonismo compartido a ambos actores"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Trump lanza una amenaza al clan de los Castro: \"Creo que se acabarán yendo de Cuba\"",
+          "link": "https://www.20minutos.es/internacional/trump-lanza-una-amenaza-clan-los-castro-creo-que-se-acabaran-yendo-cuba_7079588_0.html",
+          "position": 85,
+          "focus": "Pone el foco exclusivamente en la amenaza de Trump hacia el clan Castro, omitiendo la perspectiva o reacción cubana"
+        }
+      ],
+      "rango": 75,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Distintos medios cubren la Nochevieja: el vestido de Cristina Pedroche en las Campanadas y los carteles del programa 'Cachitos'",
+      "section": "Sociedad",
+      "facts": [
+        "Cristina Pedroche presentó las Campanadas 2025-2026 con un vestido iluminado",
+        "El Espanol y 20minutos señalan que el vestido incorporaba 250 metros de fibra óptica",
+        "ABC describe el vestido como 'lumínico' sin precisar cifras técnicas",
+        "La Vanguardia se refiere a Pedroche con la expresión 'mujer-lámpara' y menciona también un 'trío parlanchín' en su cobertura",
+        "El Pais recoge carteles humorísticos mostrados durante el programa 'Cachitos' de Nochevieja, sin mencionar el vestido de Pedroche"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
+          "link": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html",
+          "position": 50,
+          "focus": "Destaca el humor de los carteles del programa 'Cachitos' durante la Nochevieja, sin referirse al vestido de Pedroche"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Pedroche brilla con un vestido lumínico",
+          "link": "https://www.abc.es/estilo/moda/cristina-pedroche-brilla-vestido-luminico-campanadas-2026-20270101235958-nt.html",
+          "position": 50,
+          "focus": "Se centra en el aspecto lumínico del vestido de Pedroche, sin dar detalles técnicos"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La mujer-lámpara y el trío parlanchín",
+          "link": "https://www.lavanguardia.com/television/20270101/11720457/mujer-lampara-trio-parlanchin.html",
+          "position": 50,
+          "focus": "Usa una metáfora ('mujer-lámpara') para describir a Pedroche y añade referencia a otros presentadores ('trío parlanchín'), sin datos técnicos del vestido"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Cristina Pedroche, un rayo de luz en las Campanadas 2026: su rompedor diseño luciérnaga de 250 metros de fibra óptica",
+          "link": "https://www.elespanol.com/corazon/famosos/20270101/cristina-pedroche-rayo-luz-campanadas-rompedor-diseno-luciernaga-metros-fibra-optica/1003744510450_0.html",
+          "position": 50,
+          "focus": "Detalla el diseño del vestido como 'luciérnaga' con 250 metros de fibra óptica, resaltando el aspecto innovador del diseño"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Cristina Pedroche es la reina de las Campanadas con un vestido iluminado por 250 metros de fibra óptica",
+          "link": "https://www.20minutos.es/mujer/moda/cristina-pedroche-campanadas-2026-vestido-iluminado-250-metros-fibra-optica_7079124_0.html",
+          "position": 50,
+          "focus": "Resalta a Pedroche como protagonista de la noche y especifica los 250 metros de fibra óptica del vestido"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Un incendio en Benetússer deja cinco heridos por inhalación de humo y un niño muere al caer a una piscina en Alicante",
+      "section": "Sociedad",
+      "facts": [
+        "Un incendio en Benetússer (Valencia) provocó cinco heridos por inhalación de humo, según El País y El Mundo",
+        "Entre los heridos por el incendio en Benetússer hay dos bebés, según El País y El Mundo",
+        "Un niño de 18 meses murió tras caer a una piscina privada en Alicante, según ABC"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Dos bebés, entre los cinco heridos por inhalación de humo en un incendio en la localidad valenciana de Benetússer",
+          "link": "https://elpais.com/espana/comunidad-valenciana/2027-01-01/dos-bebes-entre-los-cinco-heridos-por-inhalacion-de-humo-en-un-incendio-en-la-localidad-valenciana-de-benetusser.html",
+          "position": 50,
+          "focus": "Describe el incendio en Benetússer y destaca que dos bebés están entre los cinco heridos por inhalación de humo"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer (Valencia)",
+          "link": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html",
+          "position": 50,
+          "focus": "Describe el mismo incendio en Benetússer con idéntico dato de heridos y bebés afectados"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Muere un niño de 18 meses al caer a una piscina privada en Alicante",
+          "link": "https://www.abc.es/espana/comunidad-valenciana/alicante/muere-nino-meses-caer-piscina-privada-alicante-20270101121628-nt.html",
+          "position": 50,
+          "focus": "Informa de un suceso distinto: la muerte de un niño de 18 meses al caer a una piscina privada en Alicante"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "El Espanol",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "La reforma de pensiones eleva la edad de jubilación a 67 años y fija los años de cotización exigidos a partir de 2027",
+      "section": "Economia",
+      "facts": [
+        "La edad legal de jubilación sube a 67 años en 2027",
+        "Para jubilarse a los 65 años se exigirán determinados años de cotización (La Vanguardia)",
+        "Se requerirán 37 años cotizados para cobrar el 100% de la pensión (20minutos)",
+        "A partir del 1 de enero de 2027 se fijan las cuantías de las pensiones mínimas, máxima y no contributivas (eldiario.es)",
+        "La reforma culmina un proceso iniciado hace tres lustros (El País)"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+          "link": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+          "position": 50,
+          "focus": "Pone el foco en el proceso histórico de la reforma y su larga tramitación, sin detallar cifras concretas."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Así quedan todas las pensiones a partir del 1 de enero de 2027: mínimas, máxima y no contributivas",
+          "link": "https://www.eldiario.es/economia/quedan-pensiones-partir-1-enero-2027-minimas-maxima-no-contributivas_1_13764105.html",
+          "position": 50,
+          "focus": "Detalla las cuantías económicas resultantes de la reforma (mínimas, máxima, no contributivas), centrándose en el impacto en las pensiones."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La jubilación cambia desde hoy: los años que tendrás que cotizar para retirarte a los 65",
+          "link": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html",
+          "position": 50,
+          "focus": "Explica los requisitos de cotización para poder jubilarse antes de los 67, en concreto a los 65 años."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La edad de jubilación sube a 67 años en 2027 y será necesario cotizar 37 para cobrar toda la pensión",
+          "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-sube-67-anos-2027-sera-necesario-cotizar-37-para-cobrar-toda-pension_7079481_0.html",
+          "position": 50,
+          "focus": "Combina la subida de la edad legal con el requisito de años cotizados para la pensión completa, dando una visión global de la reforma."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "El Mundo"
+      ]
+    },
+    {
+      "neutral_headline": "El calendario laboral de 2027 establece nueve festivos comunes en toda España y varios fines de semana largos",
+      "section": "Sociedad",
+      "facts": [
+        "El calendario laboral de 2027 incluye nueve festivos comunes en toda España (El Mundo, eldiario.es, El Español)",
+        "El calendario recoge 14 días festivos en total según El Español",
+        "Habra varios fines de semana largos (El Pais, El Mundo)",
+        "El Pais senala dos fines de semana largos y un posible superpuente",
+        "eldiario.es cuenta cuatro puentes en toda España",
+        "El Pais menciona que varios festivos caeran en sabado"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+          "link": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
+          "position": 50,
+          "focus": "Destaca los fines de semana largos, el posible superpuente y los festivos que caen en sabado; omite el numero total de festivos"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "El calendario laboral de 2027 recoge 9 festivos comunes en toda España, con varios fines de semana largos",
+          "link": "https://www.elmundo.es/economia/2027/01/01/6b377929e85ece8b2d8b4582.html",
+          "position": 50,
+          "focus": "Destaca el numero de festivos comunes (nueve) y los fines de semana largos; no menciona puentes especificos"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "El calendario laboral de 2027: nueve festivos para todas las comunidades y cuatro puentes en toda España",
+          "link": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
+          "position": 50,
+          "focus": "Destaca los nueve festivos comunes y cuantifica cuatro puentes en total; no menciona fines de semana largos especificos"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El calendario laboral de 2027 recoge 14 días festivos y nueve de ellos son comunes en todo el territorio nacional",
+          "link": "https://www.elespanol.com/invertia/economia/empleo/20270101/calendario-laboral-recoge-dias-festivos-comunes-pais/1003744513380_0.html",
+          "position": 50,
+          "focus": "Destaca el total de 14 festivos y precisa que nueve son comunes; no menciona puentes ni fines de semana largos"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Varias comunidades autónomas registran a sus primeros bebés nacidos en 2027",
+      "section": "Sociedad",
+      "facts": [
+        "Una niña llamada Vera nació en Madrid y fue registrada como primera bebé en esa comunidad",
+        "El Mundo y El Español señalan a Vera, nacida en Madrid, como la primera bebé de España en 2027",
+        "El Español precisa que Vera nació en un hospital público madrileño a las 00:00 horas",
+        "20minutos señala a Vera (Madrid) y a Aitana Alejandra (Valencia) como las primeras bebés de 2027",
+        "ABC menciona varios bebés nacidos el primer día del año en distintas comunidades: Vera, Aitana Alejandra, Suihuan, Pablo y Malen"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Madrid como referencia única de 'la primera bebé de España'",
+        "polo_b": "pluralidad territorial de primeros bebés por comunidad",
+        "resumen": "Los medios difieren en si existe una única 'primera bebé de España' (Madrid) o si cada comunidad autónoma tiene su propio primer nacimiento, todos igualmente relevantes"
+      },
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+          "link": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html",
+          "position": 10,
+          "focus": "Presenta a Vera, nacida en Madrid, como LA primera bebé española de 2027, sin mencionar otros nacimientos en otras comunidades"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Vera, Aitana Alejandra, Suihuan, Pablo, Malen... los primeros bebés del año en España",
+          "link": "https://www.abc.es/sociedad/vera-aitana-alejandra-suihuan-pablo-malen-primeros-20270101104808-nt.html",
+          "position": 85,
+          "focus": "Enumera varios bebés nacidos en distintas comunidades autónomas sin jerarquizar cuál es 'la' primera de España, reflejando pluralidad territorial"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Vera, la primera bebé nacida de España en 2027, llegó al mundo justo a las 00.00 horas en un hospital público madrileño",
+          "link": "https://www.elespanol.com/madrid/sociedad/20270101/vera-primera-bebe-nacida-madrid-llego-mundo-justo-horas-hospital-publico/1003744513403_0.html",
+          "position": 5,
+          "focus": "Refuerza con detalle (hospital público madrileño, hora exacta) que Vera es la única primera bebé de España, centrando el relato en Madrid"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Vera y Aitana Alejandra, dos niñas nacidas en Madrid y Valencia, se convierten en las primeras bebés de 2027",
+          "link": "https://www.20minutos.es/nacional/vera-primera-bebe-nacida-2027-espana_7079595_0.html",
+          "position": 65,
+          "focus": "Reconoce dos primeras bebés, una en Madrid y otra en Valencia, matizando la exclusividad madrileña pero sin la pluralidad completa de ABC"
+        }
+      ],
+      "rango": 80,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "El Barça de baloncesto destituye a Sekulic tras la crisis de resultados y prepara el fichaje de Galbati",
+      "section": "Deportes",
+      "facts": [
+        "El Barça de baloncesto ha destituido a su entrenador Aleksander Sekulic",
+        "El despido se produce en el contexto de una crisis de resultados del equipo",
+        "El cese se hizo efectivo el día 1 de enero (Día de Año Nuevo), según El Mundo",
+        "El club ya contempla la llegada de Paolo Galbati/Galbiati como sustituto, según El Espanol y 20minutos"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Mundo",
+          "headline": "La crisis del Barça se lleva por delante a su entrenador: Sekulic, despedido el Día de Año Nuevo",
+          "link": "https://www.elmundo.es/deportes/baloncesto/2027/01/01/6b3793ace85ececb738b4593.html",
+          "position": 50,
+          "focus": "Pone el foco en el momento simbólico del despido (Año Nuevo) como muestra de la gravedad de la crisis; no menciona al sustituto"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "El Barça de basket destituye a Aleksander Sekulic en plena crisis y ya espera la llegada de Paolo Galbati",
+          "link": "https://www.elespanol.com/deportes/baloncesto/20270101/barca-basket-destituye-aleksander-sekulic-plena-crisis-espera-llegada-paolo-galbati/1003744513426_0.html",
+          "position": 50,
+          "focus": "Combina el despido con el anuncio del sustituto, Paolo Galbati, dando igual peso a ambos hechos"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Terremoto en el Barcelona: despiden a Sekulic tras la brutal crisis de resultados y su sustituto será el Galbiati",
+          "link": "https://www.20minutos.es/deportes/baloncesto/terremoto-barcelona-despiden-sekulic-tras-brutal-crisis-resultados-su-sustituto-sera-italiano-paolo-galbiati_7079626_0.html",
+          "position": 50,
+          "focus": "Enfatiza la magnitud de la crisis ('terremoto', 'brutal crisis de resultados') e incluye también el nombre del sustituto, aunque con una grafía distinta (Galbiati)"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Pais",
+        "La Vanguardia",
+        "eldiario.es"
+      ]
+    }
+  ]
+}
