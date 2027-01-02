@@ -1,0 +1,443 @@
+{
+  "fecha": "2027-01-02T11:43:14.061693+00:00",
+  "esquema": 2,
+  "historias": [
+    {
+      "neutral_headline": "EEUU e Israel atacan Irán; Teherán responde con el lanzamiento de misiles",
+      "section": "Internacional",
+      "facts": [
+        "EEUU e Israel lanzaron un nuevo ataque contra Irán",
+        "Irán respondió con el lanzamiento de misiles contra territorio israelí (El País, El Mundo)",
+        "El Español califica el ataque de 'sin precedentes' e incluye misiles y drones",
+        "El Español afirma que Trump desveló un plan para asesinar a un líder iraní",
+        "20minutos describe el objetivo como 'descabezar al régimen de los ayatolás' mediante una guerra a gran escala"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "ataque militar convencional",
+        "polo_b": "intento de cambio de régimen/eliminación del líder",
+        "resumen": "Algunos medios describen el hecho como una escalada militar recíproca, mientras otros enmarcan la acción como un intento explícito de derrocar o asesinar al liderazgo iraní."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Irán responde a los ataques de EE UU e Israel con el lanzamiento de misiles en Oriente Próximo",
+          "link": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html",
+          "position": 50,
+          "focus": "Describe el ataque y la respuesta iraní de forma factual, sin atribuir intenciones de cambio de régimen."
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "EEUU e Israel atacan de nuevo Irán, que dispara misiles contra territorio israelí",
+          "link": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html",
+          "position": 50,
+          "focus": "Se centra en la secuencia acción-reacción militar entre EEUU/Israel e Irán, sin mencionar objetivos políticos."
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán",
+          "link": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
+          "position": 50,
+          "focus": "Usa un lenguaje neutro ('nueva oleada de bombardeos') sin señalar un objetivo más allá del militar."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Estados Unidos e Israel vuelven a atacar Irán",
+          "link": "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html",
+          "position": 50,
+          "focus": "Titular escueto que solo confirma la reanudación del ataque, sin detalles adicionales sobre motivaciones."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "EEUU e Israel lanzan un ataque \"sin precedentes\" contra Irán con misiles y drones: Trump desvela un plan para asesinarle",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20270102/unidos-israel-lanzan-nuevos-ataques-iran-suenan-sirenas-antiaereas-jerusalen/1003744513716_0.html",
+          "position": 80,
+          "focus": "Destaca el carácter 'sin precedentes' del ataque y revela un plan de asesinato, sugiriendo un objetivo más allá de lo militar convencional."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Trump e Israel retoman la guerra contra Irán a gran escala para descabezar al régimen de los ayatolás",
+          "link": "https://www.20minutos.es/internacional/eeuu-israel-lanzan-nuevos-ataques-gran-escala-contra-iran_7079705_0.html",
+          "position": 90,
+          "focus": "Enmarca explícitamente la ofensiva como un intento de derrocar al régimen iraní, centrando el relato en el cambio de poder más que en el enfrentamiento militar."
+        }
+      ],
+      "rango": 40,
+      "discrepancia": "media",
+      "silenciosos": [
+        "ABC"
+      ]
+    },
+    {
+      "neutral_headline": "EEUU e Israel atacan Irán con el líder supremo Jameneí como objetivo",
+      "section": "Internacional",
+      "facts": [
+        "El líder supremo iraní Mojtaba Jameneí fue señalado como objetivo del ataque",
+        "El ataque fue llevado a cabo por EEUU e Israel",
+        "El Mundo indica que también se atacaron instalaciones de enriquecimiento de uranio y nucleares",
+        "eldiario.es señala que EEUU e Israel desconocen el resultado del ataque contra Jameneí"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo del nuevo ataque de EE UU contra Irán",
+          "link": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html",
+          "position": 50,
+          "focus": "Centra el titular en que Jameneí era el objetivo del ataque, sin detalles adicionales sobre otros blancos ni resultado"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Los objetivos en Irán del nuevo ataque de EEUU e Israel: un búnker vinculado al Líder Supremo e instalaciones de enriquecimiento de uranio y nucleares",
+          "link": "https://www.elmundo.es/internacional/2027/01/02/6b38be7afc6c83af6f8b4571.html",
+          "position": 50,
+          "focus": "Amplía el foco incluyendo además instalaciones nucleares y de enriquecimiento como objetivos del ataque"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Última hora del ataque a Irán, en directo | EEUU e Israel confirman que intentaron matar al líder supremo iraní pero desconocen el resultado del ataque",
+          "link": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-e-israel-iran-directo_133_13769820.html",
+          "position": 50,
+          "focus": "Destaca la incertidumbre sobre el resultado del intento de asesinato, en formato de cobertura en directo"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Mojtaba Jamenei, líder supremo de Irán, el objetivo del ataque de EEUU e Israel que ha gobernado el país desde las sombras",
+          "link": "https://www.elespanol.com/mundo/asia/20270102/mojtaba-jamenei-objetivo-eeuu-israel-heredo-poder-padre-gobernado-sombras/1003744513734_0.html",
+          "position": 50,
+          "focus": "Añade contexto biográfico sobre el papel histórico de Jameneí como líder en la sombra"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Estados Unidos lanza la bomba GBU-57 'madre de todas las bombas' contra Irán",
+      "section": "Internacional",
+      "facts": [
+        "Estados Unidos lanzó la bomba conocida como 'la madre de todas las bombas' contra Irán",
+        "Es el arma no nuclear más poderosa del arsenal estadounidense",
+        "Según eldiario.es, pesa casi 10 toneladas y mide 9 metros",
+        "Según El Español, contiene nueve toneladas de explosivo",
+        "Según ABC, previamente solo había sido usada en Afganistán",
+        "20minutos reporta la existencia de un vídeo del ataque"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Estados Unidos lanza la “madre de todas las bombas” contra Irán",
+          "link": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html",
+          "position": 50,
+          "focus": "Menciona al actor (EE.UU.) y el objetivo (Irán) sin detalles técnicos adicionales"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Trump lanza \"la madre de todas las bombas\", el arma no nuclear más poderosa del arsenal estadounidense",
+          "link": "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html",
+          "position": 50,
+          "focus": "Atribuye la acción a Trump como figura política y describe el arma como la más poderosa no nuclear"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "La 'madre de todas las bombas': el potente artefacto que EE.UU. sólo había usado en Afganistán",
+          "link": "https://www.abc.es/internacional/eeuu-utilizo-moab-mayor-bomba-convencional-nuevos-20270102051826-nt.html",
+          "position": 50,
+          "focus": "Contextualiza el arma con su único uso previo en Afganistán"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Así es \"la madre de todas las bombas\" que EEUU ha lanzado sobre Irán: un gigante de casi 10 toneladas y 9 metros",
+          "link": "https://www.eldiario.es/internacional/eeuu-lanza-madre-bombas-iran-gigante-10-toneladas-9-metros_1_13769856.html",
+          "position": 50,
+          "focus": "Detalla especificaciones técnicas: peso (10 toneladas) y tamaño (9 metros)"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "EE.UU. lanzó en Irán la conocida como 'la madre de todas las bombas'",
+          "link": "https://www.lavanguardia.com/internacional/20270102/11720827/ee-uu-lanzo-iran-conocida-madre-todas-bombas.html",
+          "position": 50,
+          "focus": "Describe el hecho de forma escueta, centrado en la denominación del arma"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Nueve toneladas de explosivo y una onda devastadora: así es la 'madre de todas las bombas' que EEUU ha usado en Irán",
+          "link": "https://www.elespanol.com/observatorio-defensa/20270102/toneladas-explosivo-onda-devastadora-madre-todas-bombas-eeuu-usado-iran/1003744513753_0.html",
+          "position": 50,
+          "focus": "Detalla el explosivo (nueve toneladas) y menciona el efecto de onda devastadora"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "El vídeo de EEUU atacando Irán con 'la madre de todas las bombas', su munición no nuclear más potente",
+          "link": "https://www.20minutos.es/internacional/eeuu-utiliza-contra-iran-madre-todas-bombas-municion-no-nuclear-mas-potente_7079717_0.html",
+          "position": 50,
+          "focus": "Destaca la existencia de un vídeo del ataque y reitera que es el arma no nuclear más potente"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": []
+    },
+    {
+      "neutral_headline": "Trump ataca Irán y expone sus justificaciones sobre armas químicas y fentanilo",
+      "section": "Internacional",
+      "facts": [
+        "Trump justifica un ataque contra Irán",
+        "Trump acusa a Irán de desarrollar armas químicas",
+        "Trump menciona la amenaza de fentanilo aerosolizado como justificación adicional"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "justificaciones presentadas como válidas",
+        "polo_b": "justificaciones cuestionadas como incoherentes",
+        "resumen": "Los medios difieren en si presentan las razones de Trump de forma neutral o las califican de incoherentes y ligadas a su debilidad política interna"
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+          "link": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
+          "position": 20,
+          "focus": "Expone las justificaciones de Trump (armas químicas) sin cuestionarlas, centrado en la acusación contra Irán"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Las justificaciones de Trump para la 'nueva' guerra con Irán: la amenaza de armas químicas y fentanilo aerosolizado",
+          "link": "https://www.elmundo.es/internacional/2027/01/02/6b38c8b5fdddff532d8b4579.html",
+          "position": 25,
+          "focus": "Detalla ambas justificaciones (armas químicas y fentanilo) de forma descriptiva, entrecomillando 'nueva' guerra pero sin juicio explícito"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Trump arremete contra Irán con fuego y justificaciones incoherentes mientras su poder se debilita en casa",
+          "link": "https://www.eldiario.es/internacional/theguardian/trump-arremete-iran-fuego-justificaciones-incoherentes-debilita-casa_129_13769885.html",
+          "position": 90,
+          "focus": "Califica las justificaciones de 'incoherentes' y las vincula al debilitamiento del poder de Trump en el plano interno, introduciendo un juicio crítico explícito"
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Espanol",
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Múltiples muertos y heridos en la escalada de ataques entre Estados Unidos, Israel e Irán",
+      "section": "Internacional",
+      "facts": [
+        "El Pais reporta decenas de muertos y heridos en países de la región afectados por el intercambio de misiles entre Estados Unidos, Israel e Irán",
+        "La Vanguardia reporta al menos 58 muertos, entre ellos nueve menores, en ataques de Estados Unidos e Israel",
+        "El Espanol reporta al menos 32 muertos y 138 heridos en una represalia iraní contra aliados de EEUU en Oriente Próximo"
+      ],
+      "tipo_divergencia": "editorial",
+      "eje": {
+        "polo_a": "Responsabilidad de EEUU/Israel",
+        "polo_b": "Responsabilidad de Irán",
+        "resumen": "Los medios difieren en qué actor señalan como causante directo de las víctimas: los ataques de Estados Unidos e Israel o la represalia iraní contra sus aliados."
+      },
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Decenas de muertos y heridos en los países de la región atrapados por el intercambio de misiles entre Estados Unidos, Israel e Irán",
+          "link": "https://elpais.com/internacional/2027-01-02/decenas-de-muertos-y-heridos-en-los-paises-de-la-region-atrapados-por-el-intercambio-de-misiles-entre-estados-unidos-israel-e-iran.html",
+          "position": 50,
+          "focus": "Describe un intercambio de misiles entre las tres potencias sin atribuir la autoría de las víctimas a un solo bando; omite cifras concretas."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Conflicto en Irán, en directo | Al menos 58 muertos, entre ellos nueve menores, en los ataques de Estados Unidos e Israel",
+          "link": "https://www.lavanguardia.com/internacional/20270102/11720833/conflicto-iran-directo-iran-lanza-misiles-drones-objetivos-ee-uu-e-israel.html",
+          "position": 15,
+          "focus": "Atribuye las muertes directamente a los ataques de Estados Unidos e Israel, destacando la cifra de 58 muertos y la presencia de menores; omite la narrativa de represalia iraní."
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Al menos 32 muertos y 138 heridos en la represalia iraní contra los aliados de EEUU en Oriente Próximo",
+          "link": "https://www.elespanol.com/mundo/oriente-proximo/20270102/muertos-heridos-represalia-irani-aliados-eeuu-oriente-proximo/1003744513747_0.html",
+          "position": 85,
+          "focus": "Enmarca las víctimas como resultado de una represalia iraní contra los aliados de EEUU, con cifras propias de 32 muertos y 138 heridos; omite el papel causal de los ataques estadounidenses o israelíes."
+        }
+      ],
+      "rango": 70,
+      "discrepancia": "alta",
+      "silenciosos": [
+        "20minutos",
+        "ABC",
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Muere el actor y cómico Raúl Cimas a los 50 años",
+      "section": "Cultura",
+      "facts": [
+        "Raúl Cimas ha muerto a los 50 años",
+        "Era actor y cómico/humorista",
+        "Varios medios señalan que la muerte fue repentina",
+        "ABC indica que trabajó en la serie 'Poquita fe'"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Muere Raúl Cimas, cómico y actor, repentinamente a los 50 años",
+          "link": "https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html",
+          "position": 50,
+          "focus": "Informa la muerte repentina y su profesión como cómico y actor"
+        },
+        {
+          "outlet": "El Mundo",
+          "headline": "Muere Raúl Cimas a los 50 años, el genio que cambió la forma de reír de un país",
+          "link": "https://www.elmundo.es/cultura/2027/01/02/6b38d9cbe4d4d8fd698b459a.html",
+          "position": 50,
+          "focus": "Añade una valoración elogiosa sobre su impacto en la comedia del país"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "Muere repentinamente Raúl Cimas, actor de 'Poquita fe', a los 50 años",
+          "link": "https://www.abc.es/play/series/noticias/muere-raul-cimas-actor-poquita-anos-20270102120906-nt.html",
+          "position": 50,
+          "focus": "Vincula la noticia a su papel en la serie 'Poquita fe' y señala que fue repentino"
+        },
+        {
+          "outlet": "eldiario.es",
+          "headline": "Muere el actor y cómico Raúl Cimas a los 50 años",
+          "link": "https://www.eldiario.es/cultura/muere-actor-raul-cimas-50-anos_1_13770061.html",
+          "position": 50,
+          "focus": "Informa escuetamente su muerte y profesión, sin detalles adicionales"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Muere el actor y humorista Raúl Cimas a los 50 años",
+          "link": "https://www.elespanol.com/el-cultural/cine/20270102/muere-humorista-raul-cimas-anos/1003744513839_0.html",
+          "position": 50,
+          "focus": "Describe su profesión como actor y humorista, sin mencionar lo repentino"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Muere Raúl Cimas a los 50 años de manera repentina",
+          "link": "https://www.20minutos.es/gente/muere-raul-cimas-anos-manera-repentina_7079753_0.html",
+          "position": 50,
+          "focus": "Destaca el carácter repentino de la muerte, sin detallar su obra"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "La Vanguardia"
+      ]
+    },
+    {
+      "neutral_headline": "Antena 3 recupera el liderazgo de audiencia de las Campanadas de Nochevieja frente a La 1",
+      "section": "Cultura",
+      "facts": [
+        "Antena 3, con Cristina Pedroche y Alberto Chicote, lidero la audiencia de las Campanadas de Nochevieja",
+        "La 1 fue la principal competidora en esta franja",
+        "El Pais y La Vanguardia describen el resultado como un margen ajustado o escaso",
+        "ABC vincula la victoria al sorteo de 100.000 euros realizado durante el programa",
+        "El Espanol senala que Antena 3 no lideraba esta franja desde hace dos anos"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "El Pais",
+          "headline": "Pedroche y Chicote vuelven a reinar: Antena 3 recupera el liderazgo de las campanadas de Nochevieja en un ajustado duelo con La 1",
+          "link": "https://elpais.com/television/2027-01-02/antena-3-recupera-el-liderazgo-de-las-campanadas-de-nochevieja-en-un-ajustado-duelo-con-la-1.html",
+          "position": 50,
+          "focus": "Destaca el regreso al liderazgo y subraya que el duelo fue ajustado con La 1"
+        },
+        {
+          "outlet": "ABC",
+          "headline": "El sorteo de los 100.000 euros de Pedroche y Chicote da a Antena 3 la victoria en las Campanadas",
+          "link": "https://www.abc.es/play/television/noticias/audiencias-sorteo-100000-euros-pedroche-chicote-antena-20270102081413-nt.html",
+          "position": 50,
+          "focus": "Atribuye la victoria al sorteo de los 100.000 euros como elemento distintivo del programa"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "Antena 3, con Pedroche y Chicote, arrebata el liderazgo de las Campanadas a La 1 por un escaso margen",
+          "link": "https://www.lavanguardia.com/television/20270102/11720837/antena-3-arrebata-liderazgo-campanadas-1-margen-minimo.html",
+          "position": 50,
+          "focus": "Enfatiza que Antena 3 arrebato el liderazgo a La 1 por un margen escaso"
+        },
+        {
+          "outlet": "El Espanol",
+          "headline": "Pedroche y Chicote devuelven a Antena 3 el liderazgo de las campanadas dos años después: se imponen al trío de TVE",
+          "link": "https://www.elespanol.com/corazon/bluper/20270102/pedroche-chicote-devuelven-antena-liderazgo-campanadas-anos-despues-imponen-trio-tve/1003744513746_0.html",
+          "position": 50,
+          "focus": "Resalta el regreso del liderazgo tras dos anos y compara directamente con el trio de TVE"
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "Cristina Pedroche y Alberto Chicote devuelven a Antena 3 el liderazgo de las campanadas",
+          "link": "https://www.20minutos.es/television/cristina-pedroche-alberto-chicote-devuelven-antena-3-liderazgo-campanadas-tras-dos-anos-detras-tve_7079730_0.html",
+          "position": 50,
+          "focus": "Informa de forma neutra el hecho del liderazgo recuperado por Antena 3"
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "El Mundo",
+        "eldiario.es"
+      ]
+    },
+    {
+      "neutral_headline": "Desalojo en Lújar por incendio en Vélez de Benaudalla y borrasca Eric activa avisos en gran parte de España",
+      "section": "Sociedad",
+      "facts": [
+        "Se desalojó la localidad granadina de Lújar",
+        "El incendio se originó en Vélez de Benaudalla",
+        "eldiario.es señala que es el primer incendio del año en Andalucía",
+        "La borrasca Eric afecta a casi toda España",
+        "Se prevén viento, oleaje, lluvia y nieve por la borrasca Eric",
+        "La Vanguardia y 20minutos coinciden en describir el alcance geográfico y los fenómenos asociados a la borrasca"
+      ],
+      "tipo_divergencia": "ninguna",
+      "eje": null,
+      "frames": [
+        {
+          "outlet": "eldiario.es",
+          "headline": "Desalojan la localidad granadina de Lújar por el incendio de Vélez de Benaudalla, el primero del año en Andalucía",
+          "link": "https://www.eldiario.es/andalucia/granada/desalojan-localidad-granadina-lujar-incendio-velez-benaudalla-ano-andalucia_1_13769855.html",
+          "position": 50,
+          "focus": "Informa sobre un hecho distinto (incendio forestal y desalojo en Granada), sin relación directa con la borrasca Eric; no hay divergencia editorial con las otras piezas porque tratan hechos diferentes."
+        },
+        {
+          "outlet": "La Vanguardia",
+          "headline": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+          "link": "https://www.lavanguardia.com/natural/20270102/11720846/borrasca-eric-pone-aviso-toda-espana-viento-oleaje-lluvia-nieve.html",
+          "position": 50,
+          "focus": "Describe el alcance nacional de la borrasca Eric y los fenómenos meteorológicos previstos, usando el término 'aviso'."
+        },
+        {
+          "outlet": "20minutos",
+          "headline": "La borrasca Eric pone en alerta a casi toda España por viento, oleaje, lluvia y nieve",
+          "link": "https://www.20minutos.es/nacional/borrasca-eric-pone-alerta-casi-toda-espana-por-viento-oleaje-lluvia-nieve-estas-son-las-zonas-con-avisos_7079741_0.html",
+          "position": 50,
+          "focus": "Describe el mismo alcance y fenómenos de la borrasca Eric, usando el término 'alerta', sin diferencias sustanciales de enfoque respecto a La Vanguardia."
+        }
+      ],
+      "rango": 0,
+      "discrepancia": "baja",
+      "silenciosos": [
+        "ABC",
+        "El Espanol",
+        "El Mundo",
+        "El Pais"
+      ]
+    }
+  ]
+}
